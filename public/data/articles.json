@@ -1,5 +1,334 @@
 [
  {
+  "id": "rss-81a93093d56a",
+  "title": "Our solar system may have gotten a big jump-start from magnetism",
+  "title_ko": "",
+  "source": "Science News Explores",
+  "source_url": "https://www.snexplores.org/article/magnetic-field-start-solar-system",
+  "published_at": "2026-11-30",
+  "category": "과학",
+  "level": "LEVEL 2",
+  "cover_color": "blue",
+  "reading_minutes": 6,
+  "excerpt": "Roughly 4.5-billion-year-old meteorites reveal that a powerful magnetic field may have helped fuel our sun’s early growth and kick off the solar system.",
+  "content": "More than 4.5 billion years ago, the planets in our solar system did not yet exist. Even the sun was not fully formed. But tiny bits of rock were already recording magnetic forces present in the sun’s neighborhood. Now, scientists have learned how to read that record. Gravity, it suggests, may not have acted alone to build the sun.\n\nThe same might be true for other planetary systems in the Milky Way and beyond.\n\nAt its birth, our solar system was just a turbulent cloud of gas and dust. Data from ancient rocks now show that a powerful magnetic field was present in this cloud. These data might help answer a long-standing scientific debate: Did gravity alone create the sun — or did a magnetic field help?\n\nLet’s learn about meteorites\n\nPrevious studies had suggested a magnetic field existed in the solar system. This was right after the sun formed. But was that field present earlier, as the sun was growing? That’s been hard to figure out, says Cauê Borlina. He works at Purdue University in West Lafayette, Ind. There, he studies how planets are born.\n\nTo solve this cosmic mystery, Borlina and his team turned to meteorites. These bits of space rock are left over from the formation of the solar system.\n\nMeteorites found on Earth allow scientists to study these time capsules of ancient material. Some meteorites have speckly mineral inclusions that are especially useful in turning back the clock. Those inclusions solidified more than 4.5 billion years ago. That’s before the sun and planets were fully formed, Borlina notes. So they formed “before everything else.”\n\nA rock of ages\n\nBorlina was part of a team that studied a meteorite that fell to Earth in 2008. They focused on five inclusions with iron in them.\n\nSome electrons in iron atoms rearrange themselves when there’s a magnetic field around. Those rearrangements serve as a record of the field that made them. The team used an instrument called a magnetometer (Mag-nuh-TOM-eh-tur) to read that record. It pointed to a magnetic field several times stronger than Earth’s current one.\n\nModels of how planet systems form predict that such a strong field could have affected how the sun grew. That magnetism would have pulled gas toward growing stars, Borlina says. Some models even suggest that early in our sun’s life, it could have gobbled up gas each year equal to more than 30 times the mass of the Earth.\n\nSo magnetism could have helped fuel the sun’s early feeding frenzy. That eating spree would have built up the star we know today. Concludes Borlina, “You can’t ignore the contribution of magnetism.”\n\nHis team shared its findings on August 24 in the Proceedings of the National Academy of Sciences.\n\nThese results provide a view from the solar system’s very beginnings, says Indrani Das. “This is one of the first measurements that has been done of [the sun’s earliest stages].” Das is a theoretical astrophysicist. She works at the Academia Sinica Institute of Astronomy and Astrophysics. That’s in Taipei, Taiwan.\n\nScientists now need to look at more meteorites to make sure the results are true, Das says. “We need a bigger sample size.” Fortunately for us, meteorites are falling to Earth all the time!",
+  "summary": "",
+  "words": [
+   {
+    "word": "scientist",
+    "meaning": "과학자",
+    "example": "Now, scientists have learned how to read that record."
+   },
+   {
+    "word": "billion",
+    "meaning": "10억",
+    "example": "5 billion years ago, the planets in our solar system did not yet exist."
+   },
+   {
+    "word": "present",
+    "meaning": "발표하다; 현재의",
+    "example": "But tiny bits of rock were already recording magnetic forces present in the sun’s neighborhood."
+   },
+   {
+    "word": "suggest",
+    "meaning": "제안하다",
+    "example": "Gravity, it suggests, may not have acted alone to build the sun."
+   },
+   {
+    "word": "ancient",
+    "meaning": "고대의",
+    "example": "Data from ancient rocks now show that a powerful magnetic field was present in this cloud."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "Now, scientists have learned how to read that record.",
+    "focus": "have learned"
+   },
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "There, he studies how planets are born.",
+    "focus": "are born"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "Gravity, it suggests, may not have acted alone to build the sun.",
+    "focus": "may not have"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-01",
+  "terms": [
+   {
+    "term": "gravity",
+    "ko": "중력",
+    "note": "물체를 서로 끌어당기는 힘이에요. 우리가 땅에 붙어 있는 이유예요."
+   },
+   {
+    "term": "atom",
+    "ko": "원자",
+    "note": "모든 물질을 이루는 아주 작은 기본 알갱이예요."
+   },
+   {
+    "term": "Proceedings of the National Academy of Sciences",
+    "ko": "미국국립과학원회보(PNAS)",
+    "note": "과학자들이 새 연구 결과를 발표하는 유명한 과학 학술지예요."
+   }
+  ],
+  "created_at": "2026-11-30T15:30:39.862Z"
+ },
+ {
+  "id": "rss-5a7368d3b1a5",
+  "title": "Scientists Say: Allotrope",
+  "title_ko": "",
+  "source": "Science News Explores",
+  "source_url": "https://www.snexplores.org/article/scientists-say-allotrope-definition-pronunciation",
+  "published_at": "2026-11-30",
+  "category": "과학",
+  "level": "LEVEL 2",
+  "cover_color": "blue",
+  "reading_minutes": 4,
+  "excerpt": "Diamonds are hard and glittery. Graphite is flaky and dark. Yet, both consist of pure carbon. The difference lies in how atoms are arranged.",
+  "content": "Allotrope (noun, “AL-oh-trohp”)\n\nAllotropes are pure forms of same element with different arrangements of atoms.\n\nGraphite and diamond both consist of carbon atoms. However, these materials differ greatly in their properties. Diamond is hard and translucent. Graphite is dark and flakes apart easily.\n\nCarbon atoms arrange very differently in these two materials. In diamond, carbon atoms create a strong 3-D network. This structure makes diamond very hard.\n\nGraphite, by contrast, consists of slippery, fragile carbon sheets. These sheets stack on top of one another. They slide around like pieces of paper. Graphite can crumble into tiny, black flakes. That is why it’s used to make pencil “lead.” The black carbon flakes cling to paper, creating dark marks. Carbon can also form hollow tubes called nanotubes and spheres called fullerenes.\n\nThe word allotrope typically refers to materials of the same state of matter. Diamond and graphite are both solids, for instance. But allotropes occur in all types of matter.\n\nOxygen offers a familiar example of gaseous allotropes. Pairs of oxygen atoms buddy up to form oxygen gas, or O2. This is the gas we breathe. However, oxygen atoms can also bond in triplets. This is called ozone, or O3. And breathing it is unhealthy.\n\nIn ozone, the third oxygen atom binds loosely. It can break away from the other two atoms and go rogue. Free, roaming oxygen atoms can damage living tissues. So while we need O2 gas to survive, O3 can be harmful.\n\nAllotropes show us that the type of element making up something is only part of what gives materials their unique properties. The arrangement of those atoms is also crucial.\n\nIn a sentence\n\nDiamond, a carbon allotrope, gets its smooth protective surface thanks to the crystal arrangement of its atoms.\n\nCheck out the full list of Scientists Say.",
+  "summary": "",
+  "words": [
+   {
+    "word": "material",
+    "meaning": "재료, 자료",
+    "example": "However, these materials differ greatly in their properties."
+   },
+   {
+    "word": "breathe",
+    "meaning": "숨 쉬다",
+    "example": "This is the gas we breathe."
+   },
+   {
+    "word": "carbon",
+    "meaning": "탄소",
+    "example": "Graphite and diamond both consist of carbon atoms."
+   },
+   {
+    "word": "create",
+    "meaning": "창조하다, 만들다",
+    "example": "In diamond, carbon atoms create a strong 3-D network."
+   },
+   {
+    "word": "oxygen",
+    "meaning": "산소",
+    "example": "Oxygen offers a familiar example of gaseous allotropes."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "This is called ozone, or O3.",
+    "focus": "is called"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "Graphite can crumble into tiny, black flakes.",
+    "focus": "can crumble"
+   },
+   {
+    "title": "과거시제",
+    "explanation": "이미 끝난 과거의 일을 말할 때 동사의 과거형을 써요. 규칙 동사는 -ed를 붙이고, 불규칙 동사는 형태가 바뀌어요.",
+    "example": "So while we need O2 gas to survive, O3 can be harmful.",
+    "focus": "we need"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-01",
+  "terms": [
+   {
+    "term": "atom",
+    "ko": "원자",
+    "note": "모든 물질을 이루는 아주 작은 기본 알갱이예요."
+   }
+  ],
+  "created_at": "2026-11-30T15:30:39.862Z"
+ },
+ {
+  "id": "rss-6bc8db8d029f",
+  "title": "Spotlight on Plants",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/k1/spotlight-on-plants-k1/",
+  "published_at": "2026-10-16",
+  "category": "환경",
+  "level": "LEVEL 1",
+  "cover_color": "sage",
+  "reading_minutes": 2,
+  "excerpt": "Plants are living things. Like animals, they grow and change. Plants can move, too. They move differently from how we move. Read on to learn about plants. Plants move. Their roots move to find water.",
+  "content": "Plants are living things. Like animals, they grow and change. Plants can move, too. They move differently from how we move. Read on to learn about plants. Plants move.\n\nTheir roots move to find water. Their flowers turn toward the sun. This is a queen of the night. It closes to protect itself from the sun. Plants need energy.\n\nThey do not eat. They make their own food. This is called photosynthesis. They use sunlight, water, and air. Plants grow. They get bigger over time. Some plants get very big. This is a sapling. It will grow into a tall oak tree. Plants reproduce.\n\nPlants grow from seeds. Apple trees blossom. The flowers turn into fruit. There are seeds inside. These can grow new trees.",
+  "summary": "",
+  "words": [
+   {
+    "word": "protect",
+    "meaning": "보호하다",
+    "example": "It closes to protect itself from the sun."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "This is called photosynthesis.",
+    "focus": "is called"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "Plants can move, too.",
+    "focus": "can move"
+   },
+   {
+    "title": "There is / There are",
+    "explanation": "\"~이 있다\"라는 뜻이에요. 뒤에 오는 명사가 단수면 is, 복수면 are를 써요.",
+    "example": "There are seeds inside.",
+    "focus": "There are"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-01",
+  "terms": [
+   {
+    "term": "photosynthesis",
+    "ko": "광합성",
+    "note": "식물이 햇빛을 이용해 물과 이산화탄소로 양분과 산소를 만드는 과정이에요."
+   }
+  ],
+  "created_at": "2026-11-30T15:30:39.862Z"
+ },
+ {
+  "id": "rss-e7c79bc7135e",
+  "title": "Civics Spotlight",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g34/civics-spotlight/",
+  "published_at": "2026-10-21",
+  "category": "생활",
+  "level": "LEVEL 2",
+  "cover_color": "peach",
+  "reading_minutes": 3,
+  "excerpt": "Peter Daniell, a 14-year-old from Broomfield, Colorado, is the 2026 National Civics Bee champion. The annual competition tests students on U.S. civics.",
+  "content": "Peter Daniell, a 14-year-old from Broomfield, Colorado, is the 2026 National Civics Bee champion. S. civics. C. To win, Peter had to advance through four phases of competition: an essay contest, a small-scale civics quiz event, Colorado state finals, and the national championship. He competed with 51 other finalists during the national championship. Similar to a spelling bee, the championship was a fast-paced competition that tested participants’ knowledge of topics including “American government, the Constitution, and the civic challenges facing their communities,” a press release says.\n\nPeter took the top prize, which includes a $100,000 contribution to his future education. Peter chose food insecurity for his essay topic. “One of the things I learned from the National Civics Bee is that most challenges don’t have simple answers,” he says in the press release. Peter also emphasizes the importance of “researching issues, listening to different perspectives, and thinking through ideas” when solving community problems such as hunger.\n\nS. Chamber of Commerce Foundation, which hosts the bee. “Twenty thousand students entered this year’s National Civics Bee in 240 communities across the country,” he says, in the press release. “These students aren’t waiting until they’re old enough to make a difference. They already do.”",
+  "summary": "",
+  "words": [
+   {
+    "word": "championship",
+    "meaning": "선수권 대회",
+    "example": "To win, Peter had to advance through four phases of competition: an essay contest, a small-scale civics quiz event, Colorado state finals, and the national championship."
+   },
+   {
+    "word": "competition",
+    "meaning": "대회, 경쟁",
+    "example": "To win, Peter had to advance through four phases of competition: an essay contest, a small-scale civics quiz event, Colorado state finals, and the national championship."
+   },
+   {
+    "word": "challenge",
+    "meaning": "도전; 도전하다",
+    "example": "“One of the things I learned from the National Civics Bee is that most challenges don’t have simple answers,” he says in the press release."
+   },
+   {
+    "word": "community",
+    "meaning": "지역 사회, 공동체",
+    "example": "Peter also emphasizes the importance of “researching issues, listening to different perspectives, and thinking through ideas” when solving community problems such as hunger."
+   },
+   {
+    "word": "national",
+    "meaning": "국가의",
+    "example": "Peter Daniell, a 14-year-old from Broomfield, Colorado, is the 2026 National Civics Bee champion."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "Peter took the top prize, which includes a $100,000 contribution to his future education.",
+    "focus": "prize, which includes"
+   },
+   {
+    "title": "접속사 because / when / if",
+    "explanation": "because는 이유(~ 때문에), when은 때(~할 때), if는 조건(만약 ~라면)을 나타내며 두 문장을 이어 줘요.",
+    "example": "Peter also emphasizes the importance of “researching issues, listening to different perspectives, and thinking through ideas” when solving community problems such as hunger.",
+    "focus": "when solving"
+   },
+   {
+    "title": "과거시제",
+    "explanation": "이미 끝난 과거의 일을 말할 때 동사의 과거형을 써요. 규칙 동사는 -ed를 붙이고, 불규칙 동사는 형태가 바뀌어요.",
+    "example": "To win, Peter had to advance through four phases of competition: an essay contest, a small-scale civics quiz event, Colorado state finals, and the national championship.",
+    "focus": "Peter had"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-01",
+  "terms": [
+   {
+    "term": "constitution",
+    "ko": "헌법",
+    "note": "나라를 운영하는 가장 기본이 되는 법이에요."
+   }
+  ],
+  "created_at": "2026-11-30T15:30:39.862Z"
+ },
+ {
+  "id": "rss-0db85c621268",
+  "title": "The Cat is Back",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g2/the-cat-is-back-g2/",
+  "published_at": "2026-10-16",
+  "category": "문화",
+  "level": "LEVEL 1",
+  "cover_color": "lilac",
+  "reading_minutes": 1,
+  "excerpt": "Things get out of hand in The Cat in the Hat, now in theaters. The new adventure is based on the beloved Dr. Seuss characters. In the movie, Sebastian and his sister, Gabby, move to a new town.",
+  "content": "Things get out of hand in The Cat in the Hat, now in theaters. The new adventure is based on the beloved Dr. Seuss characters. In the movie, Sebastian and his sister, Gabby, move to a new town. Gabby has a hard time adjusting. So the Cat is sent in to help.\n\nTIAGO MARTINEZ voices Sebastian. He is a “very positive energetic kid,” Tiago told TFK Kid Reporter Adam Sadi. He tries to cheer up his sister. So does the Cat, with his signature mayhem. Tiago says the new film “has moments for everyone.”",
+  "summary": "",
+  "words": [
+   {
+    "word": "adventure",
+    "meaning": "모험",
+    "example": "The new adventure is based on the beloved Dr."
+   },
+   {
+    "word": "positive",
+    "meaning": "긍정적인",
+    "example": "He is a “very positive energetic kid,” Tiago told TFK Kid Reporter Adam Sadi."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "The new adventure is based on the beloved Dr.",
+    "focus": "is based"
+   },
+   {
+    "title": "to부정사 (동사 + to + 동사원형)",
+    "explanation": "want, need, hope, plan, try 같은 동사 뒤에 to + 동사원형이 와서 \"~하기를, ~하는 것을\"이라는 뜻이 돼요.",
+    "example": "He tries to cheer up his sister.",
+    "focus": "tries to cheer"
+   },
+   {
+    "title": "과거시제",
+    "explanation": "이미 끝난 과거의 일을 말할 때 동사의 과거형을 써요. 규칙 동사는 -ed를 붙이고, 불규칙 동사는 형태가 바뀌어요.",
+    "example": "He is a “very positive energetic kid,” Tiago told TFK Kid Reporter Adam Sadi.",
+    "focus": "Tiago told"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-01",
+  "terms": [],
+  "created_at": "2026-11-30T15:30:39.862Z"
+ },
+ {
   "id": "rss-613e860f6b71",
   "title": "Shapes in Nature",
   "title_ko": "",
