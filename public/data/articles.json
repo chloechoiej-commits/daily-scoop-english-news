@@ -1,5 +1,354 @@
 [
  {
+  "id": "rss-613e860f6b71",
+  "title": "Shapes in Nature",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/k1/shapes-in-nature-k1/",
+  "published_at": "2026-10-23",
+  "category": "환경",
+  "level": "LEVEL 1",
+  "cover_color": "sage",
+  "reading_minutes": 1,
+  "excerpt": "Shapes are everywhere. Many things in nature have simple shapes. Step outside. Look around. See what can be found. Hexagon Bees make honeycombs (above). These are made up of hexagons.",
+  "content": "Shapes are everywhere. Many things in nature have simple shapes. Step outside. Look around. See what can be found.\n\nHexagon\n\nBees make honeycombs (above). These are made up of hexagons. Each cell has six sides.\n\nSemicircle\n\nA semicircle is half a circle. Rainbows form semicircles. Can you see a second rainbow?\n\nStar\n\nMost stars have five points. This is a starfish. It is also called a sea star. Can you guess why?\n\nOval\n\nOvals look like circles. But they are less round. They look like a long circle. Eggs are oval.",
+  "summary": "",
+  "words": [
+   {
+    "word": "nature",
+    "meaning": "자연",
+    "example": "Many things in nature have simple shapes."
+   },
+   {
+    "word": "cell",
+    "meaning": "세포",
+    "example": "Each cell has six sides."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "See what can be found.",
+    "focus": "be found"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "Can you see a second rainbow?",
+    "focus": "Can you"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-11-30",
+  "terms": [],
+  "created_at": "2026-11-30T00:17:49.476Z"
+ },
+ {
+  "id": "rss-07457f45a35e",
+  "title": "Starship in Orbit",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g34/starship-in-orbit/",
+  "published_at": "2026-10-27",
+  "category": "과학",
+  "level": "LEVEL 2",
+  "cover_color": "blue",
+  "reading_minutes": 1,
+  "excerpt": "SpaceX’s Starship reached orbit for the first time on September 28, marking a milestone for the rocket. While in orbit, it released 26 Starlink satellites, which provide Internet service.",
+  "content": "SpaceX’s Starship reached orbit for the first time on September 28, marking a milestone for the rocket. While in orbit, it released 26 Starlink satellites, which provide Internet service. An engine problem prompted leaders to end the planned 10-hour mission early. About three hours after liftoff, Starship splashed down in the Pacific Ocean, near Hawaii. Despite the mishap, NASA administrator Jared Isaacman congratulated SpaceX on its “inspirational” achievement.",
+  "summary": "",
+  "words": [
+   {
+    "word": "achievement",
+    "meaning": "업적, 성취",
+    "example": "Despite the mishap, NASA administrator Jared Isaacman congratulated SpaceX on its “inspirational” achievement."
+   },
+   {
+    "word": "release",
+    "meaning": "풀어 주다, 발표하다",
+    "example": "While in orbit, it released 26 Starlink satellites, which provide Internet service."
+   },
+   {
+    "word": "provide",
+    "meaning": "제공하다",
+    "example": "While in orbit, it released 26 Starlink satellites, which provide Internet service."
+   },
+   {
+    "word": "mission",
+    "meaning": "임무",
+    "example": "An engine problem prompted leaders to end the planned 10-hour mission early."
+   },
+   {
+    "word": "leader",
+    "meaning": "지도자",
+    "example": "An engine problem prompted leaders to end the planned 10-hour mission early."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "While in orbit, it released 26 Starlink satellites, which provide Internet service.",
+    "focus": "satellites, which provide"
+   },
+   {
+    "title": "과거시제",
+    "explanation": "이미 끝난 과거의 일을 말할 때 동사의 과거형을 써요. 규칙 동사는 -ed를 붙이고, 불규칙 동사는 형태가 바뀌어요.",
+    "example": "SpaceX’s Starship reached orbit for the first time on September 28, marking a milestone for the rocket.",
+    "focus": "Starship reached"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-11-30",
+  "terms": [
+   {
+    "term": "orbit",
+    "ko": "궤도",
+    "note": "행성이나 위성이 다른 천체 주위를 도는 길이에요."
+   },
+   {
+    "term": "satellite",
+    "ko": "인공위성",
+    "note": "지구 주위를 돌며 사진을 찍거나 통신을 돕는 기계예요."
+   },
+   {
+    "term": "NASA",
+    "ko": "미국 항공우주국",
+    "note": "미국 정부의 우주 탐사 기관이에요."
+   }
+  ],
+  "created_at": "2026-11-30T00:17:49.476Z"
+ },
+ {
+  "id": "rss-5d70679fcded",
+  "title": "Star Power: Anirudh Rao",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g34/service-stars-star-power-anirudh-rao/",
+  "published_at": "2026-10-23",
+  "category": "생활",
+  "level": "LEVEL 2",
+  "cover_color": "peach",
+  "reading_minutes": 4,
+  "excerpt": "Meet Service Star Anirudh Rao, 14. Anirudh organizes educational workshops for kids. These workshops combine STEM and history, and emphasize the importance of kindness.",
+  "content": "Meet Service Star Anirudh Rao, 14. Anirudh organizes educational workshops for kids. These workshops combine STEM and history, and emphasize the importance of kindness. TFK reader Shrinika Kalbhavi spoke with Anirudh about how he encourages kids to stay curious and make a difference. What inspired you to start organizing educational workshops for kids? A few years ago, a tornado destroyed a friend’s home in Nashville, Tennessee.\n\nThat experience inspired me to use science to solve real-world problems. I also realized that ideas from history can inspire inventions. I love sharing what I learn with younger students because I believe I learn from them, too. Why do you think it’s important for kids to learn about science, history, and kindness together? Those three subjects help build future leaders.\n\nHistory teaches us how people solved problems in the past. Science helps us create new solutions. Kindness gives us the empathy to use those solutions to help others. Together, they prepare students to make a positive impact. What challenges have you faced while leading workshops and community projects? When I first started teaching, I was only 6 or 7 years old, so many people thought I was too young.\n\nI also had to learn how to make STEM topics engaging. What does kindness mean to you? To me, kindness means the future. If we teach values like honesty, respect, responsibility, and empathy early, we can build a generation that cares for people, animals, and the planet. If a kid wanted to make a difference in their community, what advice would you give them?\n\nJust start. If you begin something, commit to finishing it. My dad always says, “If you have more, you give more.” If you already have the passion to help others, trust yourself and take that first step. This interview has been edited for length and clarity.",
+  "summary": "",
+  "words": [
+   {
+    "word": "difference",
+    "meaning": "차이",
+    "example": "TFK reader Shrinika Kalbhavi spoke with Anirudh about how he encourages kids to stay curious and make a difference."
+   },
+   {
+    "word": "community",
+    "meaning": "지역 사회, 공동체",
+    "example": "What challenges have you faced while leading workshops and community projects?"
+   },
+   {
+    "word": "organize",
+    "meaning": "정리하다, 조직하다",
+    "example": "Anirudh organizes educational workshops for kids."
+   },
+   {
+    "word": "solution",
+    "meaning": "해결책",
+    "example": "Science helps us create new solutions."
+   },
+   {
+    "word": "history",
+    "meaning": "역사",
+    "example": "These workshops combine STEM and history, and emphasize the importance of kindness."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "This interview has been edited for length and clarity.",
+    "focus": "has been"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "I also realized that ideas from history can inspire inventions.",
+    "focus": "can inspire"
+   },
+   {
+    "title": "to부정사 (동사 + to + 동사원형)",
+    "explanation": "want, need, hope, plan, try 같은 동사 뒤에 to + 동사원형이 와서 \"~하기를, ~하는 것을\"이라는 뜻이 돼요.",
+    "example": "If a kid wanted to make a difference in their community, what advice would you give them?",
+    "focus": "wanted to make"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-11-30",
+  "terms": [],
+  "created_at": "2026-11-30T00:17:49.476Z"
+ },
+ {
+  "id": "rss-5a42f0ad61bf",
+  "title": "Baseball Queens",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g2/baseball-queens-g2/",
+  "published_at": "2026-10-16",
+  "category": "문화",
+  "level": "LEVEL 1",
+  "cover_color": "lilac",
+  "reading_minutes": 2,
+  "excerpt": "The Los Angeles Queens are the Women’s Professional Baseball League champions. They won the 2026 Championship on September 22. That makes them the first winners of the league.",
+  "content": "The Los Angeles Queens are the Women’s Professional Baseball League champions. They won the 2026 Championship on September 22. That makes them the first winners of the league.\n\nThe Los Angeles Queens battled the San Francisco Firebells. They played a best-of-five series. It was held at Robin Roberts Stadium. That’s in Springfield, Illinois. The series went down to the fifth and final game.\n\nThe Queens won 2–0 in a shutout. Their pitcher was Ayami Sato. She allowed no runs and only five hits. She was awarded Most Valuable Player. Sato addressed the crowd through a translator. “My mind and my pitching connected successfully,” she said. “And we won.”",
+  "summary": "",
+  "words": [
+   {
+    "word": "league",
+    "meaning": "리그, 연맹",
+    "example": "The Los Angeles Queens are the Women’s Professional Baseball League champions."
+   },
+   {
+    "word": "series",
+    "meaning": "시리즈, 연속",
+    "example": "They played a best-of-five series."
+   },
+   {
+    "word": "professional",
+    "meaning": "전문적인; 프로의",
+    "example": "The Los Angeles Queens are the Women’s Professional Baseball League champions."
+   },
+   {
+    "word": "championship",
+    "meaning": "선수권 대회",
+    "example": "They won the 2026 Championship on September 22."
+   },
+   {
+    "word": "champion",
+    "meaning": "챔피언, 우승자",
+    "example": "The Los Angeles Queens are the Women’s Professional Baseball League champions."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "It was held at Robin Roberts Stadium.",
+    "focus": "was held"
+   },
+   {
+    "title": "과거시제",
+    "explanation": "이미 끝난 과거의 일을 말할 때 동사의 과거형을 써요. 규칙 동사는 -ed를 붙이고, 불규칙 동사는 형태가 바뀌어요.",
+    "example": "They won the 2026 Championship on September 22.",
+    "focus": "They won"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-11-30",
+  "terms": [],
+  "created_at": "2026-11-30T00:17:49.476Z"
+ },
+ {
+  "id": "rss-661ee3f5e138",
+  "title": "TFK Explains: Midterm Elections",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g34/tfk-explains-midterm-elections-g3/",
+  "published_at": "2026-10-26",
+  "category": "세상",
+  "level": "LEVEL 1",
+  "cover_color": "coral",
+  "reading_minutes": 4,
+  "excerpt": "Election Day is November 3. Here’s why the midterm elections are important, and why Americans are eager to cast their votes. What is a midterm election?",
+  "content": "Election Day is November 3. Here’s why the midterm elections are important, and why Americans are eager to cast their votes.\n\nWhat is a midterm election?\n\nMidterms are held almost halfway through a president’s term. They’re held to elect members of the U.S. Congress. This year, 470 seats in Congress are up for election. All 435 seats in the House of Representatives are on the ballot. So are 35 of 100 Senate seats. Voters in many states will choose governors and other state officials. They might also vote on local issues. What’s at stake?\n\nMidterm elections decide which political party has the majority in Congress. The party with the most seats in the House or Senate has an advantage when deciding which bills to consider and pass. Republicans now control both chambers of Congress. Democrats hope to change that. President Donald Trump is a Republican. He’s serving his second term. The midterm results will help determine how much Congress supports his plans during his term’s last two years.\n\nHow many people will vote?\n\nPresidential elections usually see more voters than midterms do. In the 2022 midterms, voter turnout reached about 46%. In comparison, voter turnout reached about 64% in the 2024 presidential election. What is early voting?\n\nElection Day is November 3. In most states, people can vote before then, in person or by mail. Early voting gives voters flexibility. It also shortens lines on Election Day. What’s the biggest issue this year?\n\nAccording to polls, the biggest issue is the economy. That includes the cost of everyday items, such as food and gas. An October Pew Research Center survey found that 84% of registered voters said economic issues are “very important” to how they cast their vote. “It is the top issue among voters” of both parties, the survey authors write. Stop and Think! WHAT numbers do you see in this article? How do numbers help us understand elections? Which other numbers would you like to see?",
+  "summary": "",
+  "words": [
+   {
+    "word": "president",
+    "meaning": "대통령",
+    "example": "Midterms are held almost halfway through a president’s term."
+   },
+   {
+    "word": "decide",
+    "meaning": "결정하다",
+    "example": "Midterm elections decide which political party has the majority in Congress."
+   },
+   {
+    "word": "survey",
+    "meaning": "설문 조사",
+    "example": "An October Pew Research Center survey found that 84% of registered voters said economic issues are “very important” to how they cast their vote."
+   },
+   {
+    "word": "issue",
+    "meaning": "문제, 쟁점",
+    "example": "They might also vote on local issues."
+   },
+   {
+    "word": "reach",
+    "meaning": "도달하다",
+    "example": "In the 2022 midterms, voter turnout reached about 46%."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "Midterms are held almost halfway through a president’s term.",
+    "focus": "are held"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "Midterm elections decide which political party has the majority in Congress.",
+    "focus": "decide which political"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "They might also vote on local issues.",
+    "focus": "might also vote"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-11-30",
+  "terms": [
+   {
+    "term": "election",
+    "ko": "선거",
+    "note": "투표로 대표자를 뽑는 일이에요."
+   },
+   {
+    "term": "Congress",
+    "ko": "미국 의회",
+    "note": "미국의 법을 만드는 기관이에요. 상원과 하원으로 나뉘어요."
+   },
+   {
+    "term": "House of Representatives",
+    "ko": "하원",
+    "note": "미국 의회의 두 기관 중 하나로, 인구에 비례해 뽑힌 의원으로 이루어져요."
+   },
+   {
+    "term": "ballot",
+    "ko": "투표용지",
+    "note": "투표할 때 선택을 표시하는 종이예요."
+   },
+   {
+    "term": "Senate",
+    "ko": "상원",
+    "note": "미국 의회의 두 기관 중 하나로, 각 주에서 2명씩 뽑힌 의원으로 이루어져요."
+   },
+   {
+    "term": "governor",
+    "ko": "주지사",
+    "note": "미국에서 각 주를 이끄는 최고 책임자예요."
+   },
+   {
+    "term": "economy",
+    "ko": "경제",
+    "note": "물건과 서비스를 만들고 사고파는 모든 활동이에요."
+   }
+  ],
+  "created_at": "2026-11-30T00:17:49.476Z"
+ },
+ {
   "id": "rss-16546d86f76e",
   "title": "Peru’s penguins are in trouble. A super El Niño could worsen things",
   "title_ko": "",
