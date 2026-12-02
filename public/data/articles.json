@@ -1,5 +1,335 @@
 [
  {
+  "id": "rss-b8979c5ae249",
+  "title": "Short-term help from AI can come with longer-term costs",
+  "title_ko": "",
+  "source": "Science News Explores",
+  "source_url": "https://www.snexplores.org/article/ai-help-long-term-costs",
+  "published_at": "2026-12-02",
+  "category": "과학",
+  "level": "LEVEL 2",
+  "cover_color": "blue",
+  "reading_minutes": 8,
+  "excerpt": "Using AI for easy shortcuts makes it harder to later complete tasks without help — and more likely we’ll just give up.",
+  "content": "AI assistants can make problem-solving fast and easy. But using chatbots for as little as 10 minutes makes it harder to solve problems on our own, a new study finds. And more worrying, it also makes us less likely to try.\n\nGrace Liu reported her findings on October 8 at the 2026 Conference on Language Modeling in San Francisco, Calif.\n\nAs ChatGPT and other AI assistants have become more widespread, people have been turning to them more often. That includes Liu, a machine-learning researcher at Carnegie Mellon University in Pittsburgh, Pa. She and her coworkers often use AI to help write computer code or research papers.\n\n“We’ve noticed that if we use AI to code or to write, then it becomes harder to code or write ourselves,” she says. And that got Liu wondering: Does using AI actually make it harder to do those tasks?\n\nShe designed an experiment to find out.\n\nLiu gave some adults a series of math problems involving fractions. Some were easy, others more difficult. About half of the participants were given an AI assistant and told they could use it however they liked. The others had no access to AI; they had to solve the problems on their own. Everyone was told there would be no penalty for wrong answers. And they could skip a question if they didn’t want to keep working on it.\n\nThe AI group had access to the assistant for the first 12 problems. Then the chatbot unexpectedly disappeared. Afterward, these participants received three more problems. This would test how they would perform on their own after first relying on AI. The no-AI group also answered 15 questions. Liu used only those last three problems to compare each group’s performance.\n\nPeople who used AI only did so for about 10 minutes. But compared with the no-AI group, they did poorly on their own after the assistant disappeared. They also were more likely to skip problems, rather than taking time to figure out the answers.\n\nThe same was true in a separate experiment on reading comprehension. Liu was surprised how quickly performance and persistence decreased for both math and language questions. Now she wonders if these effects might build over time, the longer people use AI.\n\nMake AI work for you\n\nToday’s teens tend to be “savvy about the use of AI tools,” says Megan Moreno. That’s why, she says, “many adolescents would not be surprised by the findings from this study.” Moreno is an adolescent-medicine physician and researcher at the University of Wisconsin–Madison. She did not work on the new study.\n\nMost teens have noticed AI can make “work easier in the short term but harder in the long term,” Moreno suspects. Indeed, one recent study showed high-achieving math students had concluded just that.\n\nDoes using AI have to make the work harder in the long term? Liu doesn’t think so. It comes down to how and when you use this powerful tool.\n\nNot everyone in the AI group did worse on the final three test questions, Liu points out. People who asked AI for answers showed the biggest drop during the “test” portion (those last three problems). They also were more likely to skip questions. But about one in four people in this group had used AI only to get hints or to clarify questions. These people did just as well on the test questions as did those in the no-AI group.\n\n“The way that you use AI really matters,” Liu says. “Using it to help aid understanding, rather than using it to solve the problem for you, seems to be a positive way.” Instead of losing important skills, AI can help you gain them.\n\nIt’s also important to decide which skills you find important.\n\n“I think it’s about protecting the [mental] skills that we care about,” Liu notes. “I’m not super invested in my ability to code by hand. So I don’t have many qualms about using AI to help with coding. But I do prefer to keep my writing abilities intact.” Why? “Because I feel like writing is so close to thinking and communicating.”\n\nDuring the teen years, we build skills that will be beneficial for years to come. Being wise about AI tool use can help someone reach their full potential.",
+  "summary": "",
+  "words": [
+   {
+    "word": "performance",
+    "meaning": "공연, 성과",
+    "example": "Liu used only those last three problems to compare each group’s performance."
+   },
+   {
+    "word": "researcher",
+    "meaning": "연구원",
+    "example": "That includes Liu, a machine-learning researcher at Carnegie Mellon University in Pittsburgh, Pa."
+   },
+   {
+    "word": "experiment",
+    "meaning": "실험",
+    "example": "She designed an experiment to find out."
+   },
+   {
+    "word": "disappear",
+    "meaning": "사라지다",
+    "example": "Then the chatbot unexpectedly disappeared."
+   },
+   {
+    "word": "language",
+    "meaning": "언어",
+    "example": "Grace Liu reported her findings on October 8 at the 2026 Conference on Language Modeling in San Francisco, Calif."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "Most teens have noticed AI can make “work easier in the short term but harder in the long term,” Moreno suspects.",
+    "focus": "have noticed"
+   },
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "About half of the participants were given an AI assistant and told they could use it however they liked.",
+    "focus": "were given"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "People who used AI only did so for about 10 minutes.",
+    "focus": "People who used"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-03",
+  "terms": [],
+  "created_at": "2026-12-02T17:23:55.708Z"
+ },
+ {
+  "id": "rss-9f276290632c",
+  "title": "Sending An Unblockable Message With Gravity",
+  "title_ko": "",
+  "source": "NewsForKids.net",
+  "source_url": "https://newsforkids.net/articles/2026/12/02/sending-an-unblockable-message-with-gravity/",
+  "published_at": "2026-12-02",
+  "category": "과학",
+  "level": "LEVEL 3",
+  "cover_color": "blue",
+  "reading_minutes": 1,
+  "excerpt": "Scientists in Australia have discovered a surprising way to send messages: by using gravity.",
+  "content": "Scientists in Australia have discovered a surprising way to send messages: by using gravity. In a recent experiment, researchers proved they could move information through a solid brick wall without using any wires or radio waves.",
+  "summary": "",
+  "words": [
+   {
+    "word": "information",
+    "meaning": "정보",
+    "example": "In a recent experiment, researchers proved they could move information through a solid brick wall without using any wires or radio waves."
+   },
+   {
+    "word": "experiment",
+    "meaning": "실험",
+    "example": "In a recent experiment, researchers proved they could move information through a solid brick wall without using any wires or radio waves."
+   },
+   {
+    "word": "researcher",
+    "meaning": "연구원",
+    "example": "In a recent experiment, researchers proved they could move information through a solid brick wall without using any wires or radio waves."
+   },
+   {
+    "word": "scientist",
+    "meaning": "과학자",
+    "example": "Scientists in Australia have discovered a surprising way to send messages: by using gravity."
+   },
+   {
+    "word": "discover",
+    "meaning": "발견하다",
+    "example": "Scientists in Australia have discovered a surprising way to send messages: by using gravity."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "Scientists in Australia have discovered a surprising way to send messages: by using gravity.",
+    "focus": "have discovered"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "In a recent experiment, researchers proved they could move information through a solid brick wall without using any wires or radio waves.",
+    "focus": "could move"
+   }
+  ],
+  "content_kind": "rss_excerpt",
+  "collection_day": "2026-12-03",
+  "terms": [
+   {
+    "term": "gravity",
+    "ko": "중력",
+    "note": "물체를 서로 끌어당기는 힘이에요. 우리가 땅에 붙어 있는 이유예요."
+   }
+  ],
+  "created_at": "2026-12-02T17:23:55.708Z"
+ },
+ {
+  "id": "rss-59dfb3ca28bf",
+  "title": "Fungus",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/k1/fungus-k1/",
+  "published_at": "2026-10-16",
+  "category": "환경",
+  "level": "LEVEL 1",
+  "cover_color": "sage",
+  "reading_minutes": 1,
+  "excerpt": "Fungus is a living thing. Some fungus looks like a plant. It is not. Fungus is its own group. Mold and mushrooms are two types. Fungus grows in damp places (above). Most fungi do not grow tall.",
+  "content": "Fungus is a living thing. Some fungus looks like a plant. It is not. Fungus is its own group. Mold and mushrooms are two types.\n\nFungus grows in damp places (above). Most fungi do not grow tall. But they can grow deep underground. Fungus moves under the Earth’s surface. These white strands are called mycelium. They spread deep and wide.\n\nFungus reproduces with spores. They are like tiny seeds. Fungi release clouds of spores. New fungi can grow where these land.",
+  "summary": "",
+  "words": [
+   {
+    "word": "surface",
+    "meaning": "표면",
+    "example": "Fungus moves under the Earth’s surface."
+   },
+   {
+    "word": "release",
+    "meaning": "풀어 주다, 발표하다",
+    "example": "Fungi release clouds of spores."
+   },
+   {
+    "word": "spread",
+    "meaning": "퍼지다, 퍼뜨리다",
+    "example": "They spread deep and wide."
+   },
+   {
+    "word": "damp",
+    "meaning": "축축한",
+    "example": "Fungus grows in damp places (above)."
+   },
+   {
+    "word": "tiny",
+    "meaning": "아주 작은",
+    "example": "They are like tiny seeds."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "These white strands are called mycelium.",
+    "focus": "are called"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "But they can grow deep underground.",
+    "focus": "can grow"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-03",
+  "terms": [],
+  "created_at": "2026-12-02T17:23:55.708Z"
+ },
+ {
+  "id": "rss-6f98f03c8f44",
+  "title": "Mission: Promote Wellness",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g34/service-stars-promote-wellness/",
+  "published_at": "2026-10-16",
+  "category": "생활",
+  "level": "LEVEL 1",
+  "cover_color": "peach",
+  "reading_minutes": 4,
+  "excerpt": "Join a community of kids who are making the world a better and brighter place. TFK Service Stars know that even the smallest actions can make a big impact.",
+  "content": "Join a community of kids who are making the world a better and brighter place. TFK Service Stars know that even the smallest actions can make a big impact. Mission of the Month We all struggle with health issues sometimes, from inconvenient colds to more-serious conditions. When a person is feeling unwell, physically or mentally, even a small gesture of care can mean the world.\n\nWe want to feature kids who are helping others feel better. How will you make an impact? You don’t have to become a surgeon or develop a lifesaving medicine to make a big difference to someone in need. Need Inspiration? Reach out to a friend or classmate who seems lonely. How can you help them feel connected?\n\nCollect toys and donate them to a children’s hospital. What toys will you get? Volunteer with a trusted adult at a nursing home. How will you spread cheer? Collect first-aid materials and donate them to a shelter or school. What items are most needed?\n\nThank frontline workers by hanging appreciation flyers in your community. Where will you put them? Make art to decorate waiting rooms at medical offices. What will brighten someone’s day?\n\nHoliday Challenge It’s a great time for giving, whether you’re donating items to a toy drive or time to a food pantry or a friend in need. This holiday season, how will you give? Gather friends and classmates, and make a plan to make a difference. As a special extra challenge, think of someone who helped you this year. Is it a teacher?\n\nA friend? Someone in your community? Find a way to thank them. Write a note. Draw a picture. Tell them directly. There are endless ways to express gratitude. Choose the one that’s best for you. Need help getting started? Talk to an adult or pair up with a friend to find an idea that feels right for you. Tell Us About It! We want to hear all about your efforts! com for a chance to be featured in TIME for Kids.",
+  "summary": "",
+  "words": [
+   {
+    "word": "difference",
+    "meaning": "차이",
+    "example": "You don’t have to become a surgeon or develop a lifesaving medicine to make a big difference to someone in need."
+   },
+   {
+    "word": "community",
+    "meaning": "지역 사회, 공동체",
+    "example": "Join a community of kids who are making the world a better and brighter place."
+   },
+   {
+    "word": "challenge",
+    "meaning": "도전; 도전하다",
+    "example": "Holiday Challenge It’s a great time for giving, whether you’re donating items to a toy drive or time to a food pantry or a friend in need."
+   },
+   {
+    "word": "feature",
+    "meaning": "특징; 특별히 포함하다",
+    "example": "We want to feature kids who are helping others feel better."
+   },
+   {
+    "word": "collect",
+    "meaning": "모으다, 수집하다",
+    "example": "Collect toys and donate them to a children’s hospital."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "com for a chance to be featured in TIME for Kids.",
+    "focus": "be featured"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "Join a community of kids who are making the world a better and brighter place.",
+    "focus": "kids who are"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "TFK Service Stars know that even the smallest actions can make a big impact.",
+    "focus": "can make"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-03",
+  "terms": [],
+  "created_at": "2026-12-02T17:23:55.708Z"
+ },
+ {
+  "id": "rss-0eb7e48440c5",
+  "title": "Miles of History",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g56/miles-of-history-g5/",
+  "published_at": "2026-10-01",
+  "category": "문화",
+  "level": "LEVEL 2",
+  "cover_color": "lilac",
+  "reading_minutes": 6,
+  "excerpt": "Picture this: You’re driving on the open road. The windows are down, and you’re singing along with the radio as hills, mountains, and deserts fly by. Road-trippers can experience this on Route 66.",
+  "content": "Picture this: You’re driving on the open road. The windows are down, and you’re singing along with the radio as hills, mountains, and deserts fly by. Road-trippers can experience this on Route 66. It’s one of the most famous roads in the United States. Route 66 spans 2,400 miles. It stretches between Chicago, Illinois, and Santa Monica, California.\n\nThe route was established in 1926. This year marks its centennial, or 100th anniversary. Although the official birthday is November 11, communities along Route 66 have been celebrating all year. Connecting the Country When Route 66 was created, cars were fairly new. Roads in America, many of which were originally Native American trails, were mostly made of dirt. They were largely not connected, making it difficult to drive long distances.\n\nRoute 66 connected a lot of them. By 1938, the entirety of Route 66 had been paved for easy driving. By the 1950s, traveling via Route 66 was a popular choice for tourists. Families used it for sightseeing. ”). Today, Route 66 is considered a historic road. S. numbered highway system, which includes newer, faster interstate highways. Certain sections of it are closed, but visitors are still able to drive on much of Route 66 and enjoy the rambling ride.\n\nDriving Tourism Cities along Route 66 are hosting festivals and parties to celebrate its 100th birthday. Springfield, Missouri, hosted the National Route 66 Centennial Kickoff Celebration in April. The city calls itself the “birthplace of Route 66.” The road was officially named there, says Mark Hecquet. He leads Visit Springfield, Missouri, an organization that promotes tourism. Hecquet told TIME for Kids that he hopes Route 66 travelers will stop and spend some time in Springfield before driving on.\n\n“We have a lot of other cool things to experience,” he says. In May, Tulsa, Oklahoma, hosted a classic car parade along the route. With 3,596 drivers participating, it was the largest classic car parade in history. “Route 66 is such a big part of who Tulsa is as a city and our identity,” Jonathan Huskey told TFK. He’s senior director of communications for Tulsa Regional Tourism.\n\nIf Springfield is the route’s birthplace, Huskey says, Tulsa is the route’s “capital.” That’s because Cyrus Avery, one of the people who created Route 66, was born in Tulsa. From rolling prairie to rugged desert, varied landscapes await those who travel on Route 66. Throughout the year, tourists and locals alike will be celebrating the road’s impact. S. Route 66 Centennial Commission.\n\nHe wants people to remember the road’s history. “This road is everybody’s road,” he told TFK. “It has connected all of us.” Pull Over! Roadside attractions are a big part of what makes Route 66 special. Whether strange, silly, or historic, these attractions are a treat for drivers in need of a break. The Blue Whale of Catoosa is a popular attraction.\n\nIt’s 20 feet tall and 80 feet long. Completed in 1972, this quirky Route 66 landmark is located in Catoosa, Oklahoma. Visitors can snap photos, enjoy a picnic in the surrounding park, and even walk into the whale’s head.",
+  "summary": "",
+  "words": [
+   {
+    "word": "experience",
+    "meaning": "경험",
+    "example": "Road-trippers can experience this on Route 66."
+   },
+   {
+    "word": "celebrate",
+    "meaning": "축하하다",
+    "example": "Although the official birthday is November 11, communities along Route 66 have been celebrating all year."
+   },
+   {
+    "word": "historic",
+    "meaning": "역사적인",
+    "example": "Today, Route 66 is considered a historic road."
+   },
+   {
+    "word": "connect",
+    "meaning": "연결하다",
+    "example": "Connecting the Country When Route 66 was created, cars were fairly new."
+   },
+   {
+    "word": "popular",
+    "meaning": "인기 있는",
+    "example": "By the 1950s, traveling via Route 66 was a popular choice for tourists."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "“It has connected all of us.”",
+    "focus": "has connected"
+   },
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "The route was established in 1926.",
+    "focus": "was established"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "Roads in America, many of which were originally Native American trails, were mostly made of dirt.",
+    "focus": "of which were"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-03",
+  "terms": [
+   {
+    "term": "Native American",
+    "ko": "아메리카 원주민",
+    "note": "유럽인이 오기 전부터 아메리카 대륙에 살던 사람들과 그 후손이에요."
+   }
+  ],
+  "created_at": "2026-12-02T17:23:55.708Z"
+ },
+ {
   "id": "rss-6e922af40d0b",
   "title": "Strong El Niño Weather Pattern Has Global Effects",
   "title_ko": "",
