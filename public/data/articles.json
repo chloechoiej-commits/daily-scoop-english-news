@@ -1,5 +1,336 @@
 [
  {
+  "id": "rss-634bd12363d6",
+  "title": "Scorpion hairs inspired a device that detects breathing problems",
+  "title_ko": "",
+  "source": "Science News Explores",
+  "source_url": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
+  "published_at": "2026-12-04",
+  "category": "과학",
+  "level": "LEVEL 2",
+  "cover_color": "blue",
+  "reading_minutes": 11,
+  "excerpt": "By copying the ultrasensitive hairs that help scorpions hunt in darkness, this sensor can pick up signs of lung disease from a single breath.",
+  "content": "Imagine trying to hunt in complete darkness. You have no flashlight or night-vision goggles. You also can’t smell your prey or hear its footsteps. How do you find it? If you’re a scorpion, you use special hairs to pick up tiny changes in airflow that signal movement. Inspired by those hairs, engineers have now designed a super-sensitive device that might someday catch signs of lung disease.\n\nScorpions have two large, pincer-like front appendages. Called pedipalps (PEH-dih-palps), they’re covered in dozens of tiny hairs. Those hairs have their own special name: trichobothria (Try-koh-BOTH-ree-uh). Each hair sits in a cup-shaped socket and can bend in only one direction. When a nearby creature — such as a moth — moves, it sends a small puff of air wafting by. The scorpion’s hairs bend in response, letting it sense the motion.\n\n“If you blow something from one direction, one set of hairs gets [bent most], while others are less so,” explains Douglas Gaffin at the University of Oklahoma in Oklahoma City. “If you were looking under the microscope, you could just breathe and see [those hairs] move.” A biologist, he wasn’t a part of the new research. But he is an expert on how scorpions sense the world.\n\nBy having hairs that bend in different directions, “you can get a really good [idea] of where the moth is,” Gaffin explains. And a scorpion’s hairs are very sensitive.\n\nThe new device is an artificial version of those hairs. “Our sensor acts like a bionic hair that can ‘feel’ the faintest air currents and movements,” says Bo Li. He’s a sensor design engineer at Jilin University in China. “We were fascinated by how nature optimized these hair structures to ‘see’ the world through wind.” Another benefit: They use almost no energy.\n\nA hair out of place\n\nLi’s team calls its device a BNAS. That’s short for biomimetic neuromorphic airflow sensor. Biomimetic (BY-oh-mih-MET-ik) means it mimics a living thing. Neuromorphic (Noo-roh-MOR-fik) means it works like a neuron. That’s the type of cell carrying signals through the nervous system.\n\nTraditional sensors — such as a heart rate monitor or a thermostat — are always watching or listening. They check for signals over and over again, thousands of times per second. That approach wastes energy. The new sensor works differently. Like a real nerve cell, it stays idle until it detects something. Only then does it send a quick electrical pulse — again, much like a nerve cell firing a signal to the brain.\n\nIn a real nervous system, neurons only fire off signals to the brain when they get a sensory input stronger than some threshold, explains Yiran Chen. This engineer designs sensors at Duke University in Durham, N.C. Think of a nerve cell like a light switch. Nothing happens until you push hard enough to flip it.\n\nBy working the same way, the new sensor is faster, more efficient and far more sensitive than other airflow sensors (such as the chest straps and acoustic monitors that clinics use today). The sensor is about the size of a pencil eraser. A hairlike shaft connects to a flexible base that’s filled with a gel. That goo conducts electricity.\n\nLi’s team arranged 12 of these eraser-sized sensors in a grid. When a puff of air bends a hair from any direction, its base squeezes the gel. This compresses ions — charged particles — close together inside the gel. That triggers a short electrical burst, which then travels to the flexible circuit board on which the sensor sits. From there, the signal feeds into an AI algorithm that runs on a connected computer.\n\nHuffing and puffing\n\nTo test the sensor’s potential to detect breathing issues, Li’s group built it into a face mask. The sensor sits really close to the wearer’s nose and mouth.\n\nSix people breathed into it. Three had been diagnosed with COPD, short for chronic obstructive pulmonary disease. This illness narrows the lung’s airways. The other three volunteers were healthy. That group of three breathed into the sensor both at rest and while jogging on a treadmill.\n\nEach condition left a slightly different signature in the air. COPD breathing is more labored and turbulent than a healthy resting breath. A healthy person running produces a different pattern.\n\nBetween the six participants, the sensor collected a total of 105 breathing samples. The researchers used those signals to train an AI algorithm. It learned to classify all three types of breathing with 95.56 percent accuracy.\n\nThe findings appeared August 20 in Proceedings of the National Academy of Sciences.\n\nA breath of fresh air\n\nThe researchers haven’t tested whether their sensor would work as well at a greater distance (such as without a mask holding it close to the nose and mouth). But they hope that someday this tech might let people monitor their breathing at home.\n\nImagine wearing a face mask that wirelessly sends data about your breathing to your phone. It would alert you or your doctor when something looks amiss.\n\nCurrent monitors rely on indirect signals to track breath. For instance, chest straps can pick up the rise and fall of your ribs. But they often miss the turbulence hidden inside each breath that can warn of early disease.\n\nUnlike other monitors, the new one captures subtle, slow-moving patterns of airflow in breath, Li says. That could offer an early, non-invasive way to detect conditions such as COPD and asthma. To transform a medical device from a lab prototype to real-world tool typically requires years of testing.\n\nThe researchers already plan to shrink their sensor and build the AI directly into it. Instead of sending data to a phone or computer, it could make sense of your breathing on its own — and issue a warning when needed.\n\n“Nature is the greatest engineer on Earth,” Li says. “Millions of years of evolution have solved complex problems in physics and sensing that we are only beginning to decode. If you stay curious and look closely at biology — whether it’s a scorpion hunting in the dark or a lotus leaf repelling water — you will find endless inspiration.”",
+  "summary": "",
+  "words": [
+   {
+    "word": "researcher",
+    "meaning": "연구원",
+    "example": "The researchers used those signals to train an AI algorithm."
+   },
+   {
+    "word": "direction",
+    "meaning": "방향",
+    "example": "Each hair sits in a cup-shaped socket and can bend in only one direction."
+   },
+   {
+    "word": "condition",
+    "meaning": "상태, 조건",
+    "example": "Each condition left a slightly different signature in the air."
+   },
+   {
+    "word": "movement",
+    "meaning": "움직임, 운동",
+    "example": "If you’re a scorpion, you use special hairs to pick up tiny changes in airflow that signal movement."
+   },
+   {
+    "word": "engineer",
+    "meaning": "기술자, 엔지니어",
+    "example": "Inspired by those hairs, engineers have now designed a super-sensitive device that might someday catch signs of lung disease."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "“Millions of years of evolution have solved complex problems in physics and sensing that we are only beginning to decode.",
+    "focus": "have solved"
+   },
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "“We were fascinated by how nature optimized these hair structures to ‘see’ the world through wind.”",
+    "focus": "were fascinated"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "That triggers a short electrical burst, which then travels to the flexible circuit board on which the sensor sits.",
+    "focus": "burst, which then"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-05",
+  "terms": [
+   {
+    "term": "biologist",
+    "ko": "생물학자",
+    "note": "살아 있는 생물을 연구하는 과학자예요."
+   },
+   {
+    "term": "algorithm",
+    "ko": "알고리즘",
+    "note": "컴퓨터가 문제를 풀기 위해 따르는 단계별 규칙이에요."
+   },
+   {
+    "term": "Proceedings of the National Academy of Sciences",
+    "ko": "미국국립과학원회보(PNAS)",
+    "note": "과학자들이 새 연구 결과를 발표하는 유명한 과학 학술지예요."
+   },
+   {
+    "term": "prototype",
+    "ko": "시제품",
+    "note": "본격적으로 만들기 전에 시험해 보려고 처음 만든 모형이에요."
+   }
+  ],
+  "created_at": "2026-12-05T03:36:05.688Z"
+ },
+ {
+  "id": "rss-213fb56ca073",
+  "title": "Star Power: Declan Chang",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g34/service-stars-star-power-declan-chang/",
+  "published_at": "2026-12-04",
+  "category": "생활",
+  "level": "LEVEL 2",
+  "cover_color": "peach",
+  "reading_minutes": 3,
+  "excerpt": "Meet Service Star Declan Chang, 13. Declan uses his involvement with tae kwon do to serve his community. TFK Kid Reporter Adam Sadi spoke with Declan about his ongoing efforts.",
+  "content": "Meet Service Star Declan Chang, 13. Declan uses his involvement with tae kwon do to serve his community. TFK Kid Reporter Adam Sadi spoke with Declan about his ongoing efforts. When did you start tae kwon do, and what do you love about it? I started when I was 4 years old. What I enjoy most is the community and the opportunity to learn valuable life skills like discipline, respect, perseverance, and confidence.\n\nHow do you combine tae kwon do and community service? I volunteer at Kicking for Miracles, a fundraising event that supports the Valley Health Foundation, in San Jose, California. The money raised helps provide better medical equipment, technology, and resources for the patients there, especially the women and children’s department at the Santa Clara Valley Medical Center. I wanted to get involved because it gave me the chance to use something I love to make a positive difference in my community.\n\nI’ve participated in Kicking for Miracles for the past nine years, and we’ve raised more than $100,000. It’s really incredible to see how much of an impact our community can make by working together. How do you help out during Kicking for Miracles events? During the event, tae kwon do students kick as many boards as they can. I volunteer my time by holding boards for the students and helping them with their board-breaking technique.\n\nWhat advice would you give other young people who want to give back? I would tell them to always bring positive energy, and always be willing to lend a hand. If they have a skill or a talent, they should use it. You never know how much of an impact you can have. This interview has been edited for length and clarity.",
+  "summary": "",
+  "words": [
+   {
+    "word": "community",
+    "meaning": "지역 사회, 공동체",
+    "example": "Declan uses his involvement with tae kwon do to serve his community."
+   },
+   {
+    "word": "volunteer",
+    "meaning": "자원봉사자; 자원봉사하다",
+    "example": "I volunteer at Kicking for Miracles, a fundraising event that supports the Valley Health Foundation, in San Jose, California."
+   },
+   {
+    "word": "positive",
+    "meaning": "긍정적인",
+    "example": "I wanted to get involved because it gave me the chance to use something I love to make a positive difference in my community."
+   },
+   {
+    "word": "impact",
+    "meaning": "영향",
+    "example": "It’s really incredible to see how much of an impact our community can make by working together."
+   },
+   {
+    "word": "skill",
+    "meaning": "기술, 능력",
+    "example": "What I enjoy most is the community and the opportunity to learn valuable life skills like discipline, respect, perseverance, and confidence."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "This interview has been edited for length and clarity.",
+    "focus": "has been"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "What advice would you give other young people who want to give back?",
+    "focus": "people who want"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "It’s really incredible to see how much of an impact our community can make by working together.",
+    "focus": "can make"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-05",
+  "terms": [],
+  "created_at": "2026-12-05T03:36:05.688Z"
+ },
+ {
+  "id": "rss-dd0fb609b726",
+  "title": "Packed with Care",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g34/service-stars-packed-with-care-g3/",
+  "published_at": "2026-10-16",
+  "category": "환경",
+  "level": "LEVEL 1",
+  "cover_color": "sage",
+  "reading_minutes": 5,
+  "excerpt": "Stuffed animals. Fidget spinners. Sunglasses. These are a few of the items in an LGM bag. LGM stands for Ledger Greyson Mann. He’s the Virginia 9-year-old who created the bags.",
+  "content": "Stuffed animals. Fidget spinners. Sunglasses. These are a few of the items in an LGM bag. LGM stands for Ledger Greyson Mann. He’s the Virginia 9-year-old who created the bags. The bags are clear backpacks. They hold items to calm a child with autism. Ledger gives these bags to police officers and other first responders. Ledger’s dad, J.T. Mann, is a sergeant with Virginia’s Prince George County Police Department. Last fall, he got a call about an autistic child who had gone missing. The child was found safe a few hours later. When Sergeant Mann told Ledger what had happened, Ledger’s idea was born.\n\nLedger and his dad have packed and distributed more than 450 bags. At first, the bags went to first responders in Prince George County and nearby. Now father and son have delivered them to Florida, Maryland, and West Virginia. The bags have gone to police officers. They’ve gone to firefighters and paramedics. Ledger’s motivation is simple: “To help other children,” he told TIME for Kids. “And I have autism myself.”\n\nHelpful Items\n\nIn the United States, one in 31 children has been diagnosed with autism spectrum disorder, or ASD. The condition can affect how a person learns, behaves, and communicates.\n\n“Autism doesn’t look like any one thing,” Ledger’s mom, Amanda, says. Some kids are sensitive to loud noises. Some are sensitive to bright lights. Others are sensitive to touch. So LGM bags have headphones, sunglasses, and blankets. Kids might be nonverbal. Dry erase boards are included.\n\nWhat’s Ledger’s favorite item in the bags? “Oh, definitely stuffed animals,” he says. “I have, like, a ginormous pile of them.” What’s comforting to Ledger helps other kids too.\n\nBags of Hope\n\nLedger used $100 from his piggy bank to make the first bags. Then people learned about the project. They stepped up to support it. Organizations sent money. Today, the Mann family’s garage is filled with items donated by community members.\n\nSports and school keep Ledger busy. But “every day, between football and doing jiujitsu and all that, we go and try to make five or 10 bags,” Ledger’s dad says. “Ledger is quality control,” his mom says. “If I do it and it’s out of order, I hear about it!”\n\nOfficials in Ulster County, New York, heard about Ledger’s bags. Now there’s one for every ambulance in the county. “His leadership at such a young age is truly inspiring,” Jen Metzger said last May. She’s the Ulster County Executive.\n\nWhat’s next on Ledger’s service journey? His goal is crystal clear: “Do all America, baby! Inspired? Let Ledger’s story inspire you to promote health and wellness in your community. Click below for ideas on how you can make a positive difference.",
+  "summary": "",
+  "words": [
+   {
+    "word": "community",
+    "meaning": "지역 사회, 공동체",
+    "example": "Today, the Mann family’s garage is filled with items donated by community members."
+   },
+   {
+    "word": "inspire",
+    "meaning": "영감을 주다",
+    "example": "“His leadership at such a young age is truly inspiring,” Jen Metzger said last May."
+   },
+   {
+    "word": "communicate",
+    "meaning": "의사소통하다",
+    "example": "The condition can affect how a person learns, behaves, and communicates."
+   },
+   {
+    "word": "difference",
+    "meaning": "차이",
+    "example": "Click below for ideas on how you can make a positive difference."
+   },
+   {
+    "word": "condition",
+    "meaning": "상태, 조건",
+    "example": "The condition can affect how a person learns, behaves, and communicates."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "Ledger and his dad have packed and distributed more than 450 bags.",
+    "focus": "have packed"
+   },
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "The child was found safe a few hours later.",
+    "focus": "was found"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "He’s the Virginia 9-year-old who created the bags.",
+    "focus": "old who created"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-05",
+  "terms": [],
+  "created_at": "2026-12-05T03:36:05.688Z"
+ },
+ {
+  "id": "rss-64e8b1be57e0",
+  "title": "Pokémon Fans Unite",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g34/pokemon-fans-unite/",
+  "published_at": "2026-09-30",
+  "category": "문화",
+  "level": "LEVEL 2",
+  "cover_color": "lilac",
+  "reading_minutes": 4,
+  "excerpt": "In August, TFK Kid Reporter Adam Sadi attended the Pokémon World Championships at the Moscone Center, in San Francisco, California. Read about his experience, in his own words, below.",
+  "content": "In August, TFK Kid Reporter Adam Sadi attended the Pokémon World Championships at the Moscone Center, in San Francisco, California. Read about his experience, in his own words, below. Pokémon is hard to miss. You have probably played the card or video games, seen the show, or spotted the T-shirts and backpacks. At the Pokémon World Championships (Worlds, for short), in San Francisco, all of these were on view.\n\nThe street leading up to the convention center was rebranded Rayquaza Road, after a legendary Pokémon character. Giant Pokémon welcomed the 50,000 visitors into a road transformed with colorful decorations, food stands, and giant Lego sets. Music and cheering filled the air as Pokémon characters paraded through the crowd. Inside the Moscone Center, the excitement was intense, with serious battles underway.\n\nSome used video games, while others played with cards across a table. For novices of the Trading Card Game like myself, Pokémon Professors were there to teach the rules, while kids who had practiced for years competed against some of the best players in the world. I met Haruki Okunishi, a top junior player and champion who had traveled from Malaysia.\n\nHis strategy for reaching his level was simple: “I just practice and practice!” Haruki told me that some matches entail an hour of battling through difficult opponents, but he also reminded me that it was a lot of fun. Competition was only part of what made Worlds feel special. One fan, dressed as Umbreon, drove seven hours to get there.\n\nAnother, dressed as Absol, told me Pokémon “brings together people of all backgrounds and all ages.” Looking around at children, teenagers, parents, competitors, and cosplayers, it was easy to see that. Downstairs, I found two Pokémon unlike any others: the Honda Koraidon and the Toyota Miraidon. These are full-size, futuristic, rideable motorcycle Pokémon. As I watched, Koraidon blinked at me!\n\nPokémon is now 30 years old, but at Worlds, it did not feel old at all. The world behind the cards and screens suddenly felt alive and huge, full of people still imagining it together.",
+  "summary": "",
+  "words": [
+   {
+    "word": "championship",
+    "meaning": "선수권 대회",
+    "example": "In August, TFK Kid Reporter Adam Sadi attended the Pokémon World Championships at the Moscone Center, in San Francisco, California."
+   },
+   {
+    "word": "character",
+    "meaning": "등장인물, 성격",
+    "example": "The street leading up to the convention center was rebranded Rayquaza Road, after a legendary Pokémon character."
+   },
+   {
+    "word": "practice",
+    "meaning": "연습하다; 연습",
+    "example": "For novices of the Trading Card Game like myself, Pokémon Professors were there to teach the rules, while kids who had practiced for years competed against some of the best players in the world."
+   },
+   {
+    "word": "competition",
+    "meaning": "대회, 경쟁",
+    "example": "Competition was only part of what made Worlds feel special."
+   },
+   {
+    "word": "experience",
+    "meaning": "경험",
+    "example": "Read about his experience, in his own words, below."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "The street leading up to the convention center was rebranded Rayquaza Road, after a legendary Pokémon character.",
+    "focus": "was rebranded"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "For novices of the Trading Card Game like myself, Pokémon Professors were there to teach the rules, while kids who had practiced for years competed against some of the best players in the world.",
+    "focus": "kids who had"
+   },
+   {
+    "title": "과거시제",
+    "explanation": "이미 끝난 과거의 일을 말할 때 동사의 과거형을 써요. 규칙 동사는 -ed를 붙이고, 불규칙 동사는 형태가 바뀌어요.",
+    "example": "In August, TFK Kid Reporter Adam Sadi attended the Pokémon World Championships at the Moscone Center, in San Francisco, California.",
+    "focus": "Sadi attended"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-05",
+  "terms": [],
+  "created_at": "2026-12-05T03:36:05.688Z"
+ },
+ {
+  "id": "rss-60719492e4ef",
+  "title": "Telling Time",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/k1/telling-time-k1/",
+  "published_at": "2026-10-23",
+  "category": "세상",
+  "level": "LEVEL 1",
+  "cover_color": "coral",
+  "reading_minutes": 2,
+  "excerpt": "There are many ways to measure time. Time can be counted in seconds, minutes, and hours. It can be counted in days, months, and years. See how we measure time. A New Day Good morning!",
+  "content": "There are many ways to measure time. Time can be counted in seconds, minutes, and hours. It can be counted in days, months, and years. See how we measure time.\n\nA New Day\n\nGood morning! It is time to wake up. Another day has begun. A day is 24 hours long. Each hour is 60 minutes.\n\nWeek by Week\n\nA week is made up of seven days. Kids go to school on most of them. Can you name the days of the week?\n\nMonth to Month\n\nThere are four weeks in a month. A month has 28 to 31 days. Which month is your birthday in? Happy New Year!\n\nThere are 12 months in a year. January is the first. December is the last. There are 365 days in a year.",
+  "summary": "",
+  "words": [
+   {
+    "word": "measure",
+    "meaning": "측정하다",
+    "example": "There are many ways to measure time."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "Another day has begun.",
+    "focus": "has begun"
+   },
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "Time can be counted in seconds, minutes, and hours.",
+    "focus": "be counted"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "It can be counted in days, months, and years.",
+    "focus": "can be"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-05",
+  "terms": [],
+  "created_at": "2026-12-05T03:36:05.688Z"
+ },
+ {
   "id": "rss-ff44ccb9532a",
   "title": "World’s Largest Wildlife Crossing Bridge Opens",
   "title_ko": "",
