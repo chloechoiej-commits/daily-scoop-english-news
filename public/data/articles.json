@@ -1,5 +1,281 @@
 [
  {
+  "id": "rss-853158a4449d",
+  "title": "Insect Insider",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/k1/insect-insider-k1/",
+  "published_at": "2026-10-09",
+  "category": "환경",
+  "level": "LEVEL 1",
+  "cover_color": "sage",
+  "reading_minutes": 2,
+  "excerpt": "Insects are animals. They have six legs. They have three body parts. Insects are living things. They move and eat. They grow and reproduce. Insects move. They fly or crawl. Many have wings.",
+  "content": "Insects are animals. They have six legs. They have three body parts. Insects are living things. They move and eat. They grow and reproduce. Insects move.\n\nThey fly or crawl. Many have wings. This is a grasshopper. Its powerful legs help it jump. Insects need energy. They eat or drink their food. This moth drinks nectar. Its mouth acts like a straw. Insects grow.\n\nSome change a lot. This is a dragonfly. It is born without wings. When it grows, it sheds its skin. An adult dragonfly comes out. Insects reproduce.\n\nMost insects lay eggs. This ladybug lays yellow eggs. See the small black insect? That is a baby ladybug.",
+  "summary": "",
+  "words": [
+   {
+    "word": "insect",
+    "meaning": "곤충",
+    "example": "Insects are living things."
+   },
+   {
+    "word": "powerful",
+    "meaning": "강력한",
+    "example": "Its powerful legs help it jump."
+   },
+   {
+    "word": "adult",
+    "meaning": "어른, 성인",
+    "example": "An adult dragonfly comes out."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "It is born without wings.",
+    "focus": "is born"
+   },
+   {
+    "title": "접속사 because / when / if",
+    "explanation": "because는 이유(~ 때문에), when은 때(~할 때), if는 조건(만약 ~라면)을 나타내며 두 문장을 이어 줘요.",
+    "example": "When it grows, it sheds its skin.",
+    "focus": "When it"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-06",
+  "terms": [],
+  "created_at": "2026-12-06T03:11:14.457Z"
+ },
+ {
+  "id": "rss-6183dbee1d48",
+  "title": "Lunar Crater Found",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g34/lunar-crater-found/",
+  "published_at": "2026-09-29",
+  "category": "과학",
+  "level": "LEVEL 3",
+  "cover_color": "blue",
+  "reading_minutes": 1,
+  "excerpt": "On September 16, scientists announced the discovery of a new moon crater.",
+  "content": "On September 16, scientists announced the discovery of a new moon crater. “This event constitutes a statistically rare, effectively once-in-a-lifetime observation,” the study authors wrote in the journal Science Advances. The crater is extremely large: It measures more than 700 feet wide and nearly 150 feet deep. Scientists estimate that the crater was made in spring 2024, when a meteorite must have crashed into the lunar surface.",
+  "summary": "",
+  "words": [
+   {
+    "word": "scientist",
+    "meaning": "과학자",
+    "example": "On September 16, scientists announced the discovery of a new moon crater."
+   },
+   {
+    "word": "discovery",
+    "meaning": "발견",
+    "example": "On September 16, scientists announced the discovery of a new moon crater."
+   },
+   {
+    "word": "announce",
+    "meaning": "발표하다",
+    "example": "On September 16, scientists announced the discovery of a new moon crater."
+   },
+   {
+    "word": "science",
+    "meaning": "과학",
+    "example": "“This event constitutes a statistically rare, effectively once-in-a-lifetime observation,” the study authors wrote in the journal Science Advances."
+   },
+   {
+    "word": "measure",
+    "meaning": "측정하다",
+    "example": "The crater is extremely large: It measures more than 700 feet wide and nearly 150 feet deep."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "Scientists estimate that the crater was made in spring 2024, when a meteorite must have crashed into the lunar surface.",
+    "focus": "have crashed"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-06",
+  "terms": [
+   {
+    "term": "journal",
+    "ko": "학술지",
+    "note": "연구 결과를 싣는 전문 잡지예요. 다른 과학자들의 검토를 거쳐 실려요."
+   }
+  ],
+  "created_at": "2026-12-06T03:11:14.457Z"
+ },
+ {
+  "id": "rss-78dc052c105b",
+  "title": "Our Resolutions",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g34/service-stars-our-resolutions/",
+  "published_at": "2026-10-16",
+  "category": "생활",
+  "level": "LEVEL 2",
+  "cover_color": "peach",
+  "reading_minutes": 2,
+  "excerpt": "People often make resolutions at the start of a new year. But you can resolve to help your community at any time. We want to know how you’ll make the world a brighter place.",
+  "content": "People often make resolutions at the start of a new year. But you can resolve to help your community at any time. We want to know how you’ll make the world a brighter place. com. Check out examples below from TFK Kid Reporters. Molly Zhang I care about healthcare access. I resolve to help out with free health fairs because I want everyone in my community, no matter their background, to be able to be healthy.\n\nLeonardo Popovic I care about world affairs and peace. I resolve to join Model United Nations because I want to learn different perspectives and how we can work together for global justice. Bevy Lustig I care about keeping the Earth clean. I resolve to be better about picking up garbage and recycling, because these actions make the Earth healthier, cleaner, and more beautiful.\n\nHarlem Phipps I care about every kid having the same academic opportunities. I resolve to help students find teams and competitions to join, because talent is everywhere.",
+  "summary": "",
+  "words": [
+   {
+    "word": "community",
+    "meaning": "지역 사회, 공동체",
+    "example": "But you can resolve to help your community at any time."
+   },
+   {
+    "word": "opportunity",
+    "meaning": "기회",
+    "example": "Harlem Phipps I care about every kid having the same academic opportunities."
+   },
+   {
+    "word": "competition",
+    "meaning": "대회, 경쟁",
+    "example": "I resolve to help students find teams and competitions to join, because talent is everywhere."
+   },
+   {
+    "word": "healthy",
+    "meaning": "건강한",
+    "example": "I resolve to help out with free health fairs because I want everyone in my community, no matter their background, to be able to be healthy."
+   },
+   {
+    "word": "justice",
+    "meaning": "정의",
+    "example": "I resolve to join Model United Nations because I want to learn different perspectives and how we can work together for global justice."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "But you can resolve to help your community at any time.",
+    "focus": "can resolve"
+   },
+   {
+    "title": "to부정사 (동사 + to + 동사원형)",
+    "explanation": "want, need, hope, plan, try 같은 동사 뒤에 to + 동사원형이 와서 \"~하기를, ~하는 것을\"이라는 뜻이 돼요.",
+    "example": "We want to know how you’ll make the world a brighter place.",
+    "focus": "want to know"
+   },
+   {
+    "title": "접속사 because / when / if",
+    "explanation": "because는 이유(~ 때문에), when은 때(~할 때), if는 조건(만약 ~라면)을 나타내며 두 문장을 이어 줘요.",
+    "example": "I resolve to help out with free health fairs because I want everyone in my community, no matter their background, to be able to be healthy.",
+    "focus": "because I"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-06",
+  "terms": [
+   {
+    "term": "United Nations",
+    "ko": "국제연합(UN)",
+    "note": "세계 평화와 협력을 위해 190여 개 나라가 모인 국제기구예요."
+   }
+  ],
+  "created_at": "2026-12-06T03:11:14.457Z"
+ },
+ {
+  "id": "rss-7d2ce90ccbe4",
+  "title": "8 Questions for Aaron Blabey",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g56/8-questions-for-aaron-blabey-g5/",
+  "published_at": "2026-09-30",
+  "category": "문화",
+  "level": "LEVEL 1",
+  "cover_color": "lilac",
+  "reading_minutes": 6,
+  "excerpt": "Aaron Blabey is best known for his book series The Bad Guys. The first book in his new series, Game of Pets, came out on September 29.",
+  "content": "Aaron Blabey is best known for his book series The Bad Guys. The first book in his new series, Game of Pets, came out on September 29. TFK Kid Reporter Shaiyar Dhillon spoke with the Australian author.\n\n1. What are the book’s themes?\n\nThe book is about a kid who gets a pet axolotl. Unfortunately, the axolotl can talk. The kid doesn’t much like what the axolotl has to say. It tells him that pets are not what they seem. They’re actually part of an intergalactic game show. They’re avatars that are talking to all of us without our knowing and getting us to make terrible ecological choices to destroy our planet. So there’s an underlying environmental message in the middle of a pretty chaotic action-adventure story. 2. What made you want to write about pets?\n\nI had a series called Pig the Pug for little kids. I like that he looks cute but is actually diabolical. I thought it would be fun to play with the idea. We all love our pets, obviously. I thought it would be fun to give them something sneaky that they’ve been up to the whole time. 3. How did you think up the idea of pets that spy?\n\nI’m not really sure, to be honest. My brain does things I don’t fully understand. It’s a bit like Lego pieces that don’t belong together, but if you click them together in a certain way, they suddenly make sense. Ideas can be like that for me. I was thinking about pets. I was thinking about the environment. Somewhere from my brain came “intergalactic TV game show.” I don’t know how I got from here to there. And it struck me as funny that the cuter the animals are and the more dastardly the thing they’re up to, the funnier it is. 4. You use a lot of humor. Why does it work for kids?\n\nI have a sign in my studio that says “Don’t be boring.” I think that’s really important when you’re writing for kids. Keep it as entertaining as possible, even if it has a big message about something serious, like saving the planet. That makes it fun to read, you know? 5. Is there a character based on your cat, Maude?\n\nMaude inspired her own series, Cat on the Run. But we also have a little puppy now, Dorothy. She’s a Pomeranian who’s like a ball of fluff with tiny legs. She hasn’t made an appearance [in a book] yet. She might get a role at some point in the future. 6. Will there be more Bad Guys books?\n\nNo, all done. All done. I sort of knew how it was going to finish, years ago. So I was just leading my way there. It took 10 years to do all the Bad Guys books. 7. Did you get a chance to voice a character in the Bad Guys movies?\n\nNo, no. I was very happy for good actors to do that. 8. What will you be working on next?\n\nThere will be more Game of Pets. And I have another middle-grade series that I’m looking forward to, called the Awfuls. It’s really gross. This interview has been edited for length and clarity.",
+  "summary": "",
+  "words": [
+   {
+    "word": "character",
+    "meaning": "등장인물, 성격",
+    "example": "Is there a character based on your cat, Maude?"
+   },
+   {
+    "word": "actually",
+    "meaning": "실제로",
+    "example": "They’re actually part of an intergalactic game show."
+   },
+   {
+    "word": "message",
+    "meaning": "메시지",
+    "example": "So there’s an underlying environmental message in the middle of a pretty chaotic action-adventure story."
+   },
+   {
+    "word": "series",
+    "meaning": "시리즈, 연속",
+    "example": "Aaron Blabey is best known for his book series The Bad Guys."
+   },
+   {
+    "word": "planet",
+    "meaning": "행성",
+    "example": "They’re avatars that are talking to all of us without our knowing and getting us to make terrible ecological choices to destroy our planet."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "This interview has been edited for length and clarity.",
+    "focus": "has been"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "The book is about a kid who gets a pet axolotl.",
+    "focus": "kid who gets"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "Unfortunately, the axolotl can talk.",
+    "focus": "can talk"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-06",
+  "terms": [],
+  "created_at": "2026-12-06T03:11:14.457Z"
+ },
+ {
+  "id": "rss-7b82d69b06bf",
+  "title": "Shapes at Play",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/k1/shapes-at-play-k1/",
+  "published_at": "2026-10-23",
+  "category": "세상",
+  "level": "LEVEL 1",
+  "cover_color": "coral",
+  "reading_minutes": 2,
+  "excerpt": "Slide! Swing! Climb! Play your way through the playground. You will see lots of shapes. Take a close look. What shapes can you find? Circle A circle has no sides. It has no corners. It is round.",
+  "content": "Slide! Swing! Climb! Play your way through the playground. You will see lots of shapes. Take a close look. What shapes can you find?\n\nCircle\n\nA circle has no sides. It has no corners. It is round. This boy is zooming down the slide. Its opening is a circle. Whee!\n\nTriangle\n\nA triangle has three sides. It has three corners. This girl is swinging from triangles. She can make her way across. Square A square has four sides and four corners. The sides are the same length. This boy is climbing a ladder of squares.\n\nRectangle\n\nA rectangle has four sides and four corners. Opposite sides are the same. How many rectangle planks can you count?",
+  "summary": "",
+  "words": [],
+  "grammar": [
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "What shapes can you find?",
+    "focus": "can you"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-06",
+  "terms": [],
+  "created_at": "2026-12-06T03:11:14.457Z"
+ },
+ {
   "id": "rss-634bd12363d6",
   "title": "Scorpion hairs inspired a device that detects breathing problems",
   "title_ko": "",
