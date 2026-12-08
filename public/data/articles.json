@@ -1,5 +1,380 @@
 [
  {
+  "id": "rss-2c411cd07c10",
+  "title": "Meet the ‘fire amoeba,’ which thrives in record-breaking heat",
+  "title_ko": "",
+  "source": "Science News Explores",
+  "source_url": "https://www.snexplores.org/article/fire-amoeba-heat-record",
+  "published_at": "2026-12-08",
+  "category": "환경",
+  "level": "LEVEL 2",
+  "cover_color": "sage",
+  "reading_minutes": 5,
+  "excerpt": "Able to reproduce at 145 °F, the amoeba breaks the heat-tolerance record for eukaryotes — a domain of life that also includes plants, animals and fungi.",
+  "content": "A single-celled blob living in a California hot spring has set a new heat-survival record for any and all life with nuclei and organelles. This group, called eukaryotes, also includes all plants, animals and fungi.\n\nThe new record holder is an amoeba. It can grow at 63° Celsius (145° Fahrenheit). Any other known eukaryote (You-KARE-ee-oat) would die in that heat.\n\nExplainer: Prokaryotes and Eukaryotes\n\nLittle had been known about how single-celled eukaryotes have adapted to extreme heat. So from 2023 to 2025, a team of scientists collected water from hot springs at California’s Lassen Volcanic National Park. Back in a lab at Syracuse University in New York, the team tried to grow any amoeba they’d found in that water. They also studied the microbes’ DNA.\n\nThe hottest temperature they initially tried was 57 °C (135 °F). Why? “Because that is the highest temperature previously described for an amoeba,” explains Beryl Rappaport. A microbiologist at Syracuse, she’s the lead author of the new study on the amoebas’ heat tolerance.\n\nOne species actually thrived at that temp. But it didn’t look like the previous amoeba record holder. So the team cranked up the heat even more.\n\nAnd this mystery microbe continued to grow and thrive — even at a blistering 63 °C (145 °F). This was three degrees hotter than the previous eukaryote record set by some algae and fungi. And by entering a dormant state, this resilient amoeba could survive even up to 70 °C (158 °F).\n\nRappaport and her co-workers shared these findings in the October 1 Cell. They also gave the microbe a long, scientific name which means “fire amoeba from the Cascades.” That last part is a nod to the mountain range in which they found it.\n\nSome take it hotter still\n\nCertain bacteria and archaea (Ar-KEE-uh) tolerate even higher temperatures. For instance, the heat record for all life is an archaeon that can grow at a truly scalding 122 °C (252 °F).\n\nThe fire amoeba seems to share some heat adaptations with such simpler microbes. One of those features is chemicals on the outside of its proteins. They limit the harmful clumping that usually occurs when proteins get too hot.\n\nFire amoebas also can pivot between two body shapes. That might help them cope as heat levels rapidly vary in the hot springs where they live. One shape “seems suited to foraging,” Rappaport says. A speedier shape, she notes, might help it escape temperatures it doesn’t like.\n\nEven more heat-tolerant eukaryotes may exist. “As far as we know, there is no reason why 63° [C] is the hard limit,” says Angela Oliverio at Syracuse. A microbiologist, she’s another author of the new fire-amoeba research. She points out: “We don’t really know what the upper temperature limits are.”",
+  "summary": "",
+  "words": [
+   {
+    "word": "temperature",
+    "meaning": "온도",
+    "example": "The hottest temperature they initially tried was 57 °C (135 °F)."
+   },
+   {
+    "word": "previous",
+    "meaning": "이전의",
+    "example": "But it didn’t look like the previous amoeba record holder."
+   },
+   {
+    "word": "record",
+    "meaning": "기록; 기록하다",
+    "example": "A single-celled blob living in a California hot spring has set a new heat-survival record for any and all life with nuclei and organelles."
+   },
+   {
+    "word": "author",
+    "meaning": "작가",
+    "example": "A microbiologist at Syracuse, she’s the lead author of the new study on the amoebas’ heat tolerance."
+   },
+   {
+    "word": "limit",
+    "meaning": "제한; 제한하다",
+    "example": "They limit the harmful clumping that usually occurs when proteins get too hot."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "A single-celled blob living in a California hot spring has set a new heat-survival record for any and all life with nuclei and organelles.",
+    "focus": "has set"
+   },
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "Little had been known about how single-celled eukaryotes have adapted to extreme heat.",
+    "focus": "been known"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "They also gave the microbe a long, scientific name which means “fire amoeba from the Cascades.”",
+    "focus": "name which means"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-09",
+  "terms": [
+   {
+    "term": "single-celled",
+    "ko": "단세포의",
+    "note": "몸 전체가 세포 하나로 이루어진 생물을 말해요."
+   },
+   {
+    "term": "amoeba",
+    "ko": "아메바",
+    "note": "모양이 계속 바뀌는, 눈에 보이지 않을 만큼 작은 단세포 생물이에요."
+   },
+   {
+    "term": "Celsius",
+    "ko": "섭씨(°C)",
+    "note": "우리나라에서 쓰는 온도 단위예요. 물은 0°C에서 얼고 100°C에서 끓어요."
+   },
+   {
+    "term": "Fahrenheit",
+    "ko": "화씨(°F)",
+    "note": "미국에서 쓰는 온도 단위예요. 물은 32°F에서 얼고 212°F에서 끓어요. (0°C = 32°F)"
+   },
+   {
+    "term": "national park",
+    "ko": "국립공원",
+    "note": "자연과 역사를 보호하기 위해 나라에서 지정해 관리하는 공원이에요."
+   },
+   {
+    "term": "microbe",
+    "ko": "미생물",
+    "note": "현미경으로만 보이는 아주 작은 생물(세균, 곰팡이 등)을 통틀어 부르는 말이에요."
+   },
+   {
+    "term": "DNA",
+    "ko": "DNA(유전 물질)",
+    "note": "생물의 생김새와 특징을 정하는 정보가 담긴 물질이에요."
+   },
+   {
+    "term": "species",
+    "ko": "종",
+    "note": "생물을 나누는 기본 단위예요. 같은 종끼리는 서로 짝을 지어 새끼를 낳을 수 있어요."
+   },
+   {
+    "term": "algae",
+    "ko": "조류(해조류)",
+    "note": "물속에서 광합성을 하는 작은 생물이에요. 바다 생태계의 먹이가 돼요."
+   },
+   {
+    "term": "bacteria",
+    "ko": "세균(박테리아)",
+    "note": "아주 작은 단세포 생물이에요. 병을 일으키는 것도 있지만 우리 몸에 이로운 것도 많아요."
+   }
+  ],
+  "created_at": "2026-12-08T15:32:14.351Z"
+ },
+ {
+  "id": "rss-19d32e10111c",
+  "title": "Let’s learn about fireworks chemistry",
+  "title_ko": "",
+  "source": "Science News Explores",
+  "source_url": "https://www.snexplores.org/article/lets-learn-about-fireworks-chemistry",
+  "published_at": "2026-12-08",
+  "category": "과학",
+  "level": "LEVEL 2",
+  "cover_color": "blue",
+  "reading_minutes": 5,
+  "excerpt": "Why are some fireworks big booms of red sparks, while others are whistling ribbons of blue? Chemistry.",
+  "content": "For many people, the New Year will start off with a bang — of fireworks. These dazzling light shows whistle, crackle and shower the post-midnight sky with a rainbow of colors. They’re big and bright and very loud. And they’re all due to a series of carefully controlled chemical reactions.\n\nOne of the most common types of firework functions similar to a rocket. The user lights a fuse, which ignites gunpowder at the base of the firework. That combustion reaction releases a lot of energy and hot gas that shoots the firework upward.\n\nSee all the entries from our Let’s Learn About series\n\nAs the firework rises, it burns through a second fuse. That fuse is designed to ignite more gunpowder when the firework reaches a certain altitude. This causes pellets packed within the firework, called stars, to explode outward. Stars made of different chemicals give rise to fireworks’ signature effects.\n\nDifferent types of metals in those stars create various colors. That’s because metals release energy at different wavelengths of light when they are heated. Stars with strontium, for instance, glow red. Barium-containing stars paint the sky green. Stars that contain copper burn blue.\n\nOther aspects of a firework’s design affect how it sounds. If a firework contains a small opening for gas to exit when it ignites, it can whistle as it flies high. But if that gas is trapped in a small space with nowhere to go, it’ll burst out with a big boom.\n\nWant to know more? We’ve got some stories to get you started:\n\nKABOOM! How to study the science of explosions Better understanding explosions’ powerful bursts of energy could help protect people — and answer deep questions about the universe. (12/3/2026) Readability: 7.2\n\nFireworks shower the skies with science Filling the night sky with fireworks requires the help of chemists, electrical engineers and people who can choreograph theatrical shows. (6/27/2019) Readability: 7.4\n\nHoliday fireworks can bring extreme pollution, India finds Fireworks bring sparkle and zing to a celebration, but they also can have a dark side — unhealthy levels of air pollution. (6/27/2019) Readability: 8.4\n\nExplore more\n\nScientists Say: Excitation\n\nScientists Say: Explosion\n\nScientists Say: Metal\n\nScientists Say: Wavelength\n\nExplainer: What is a metal?\n\nExplainer: Understanding waves and wavelengths\n\nActivities\n\nWord find\n\nCheck out the Ontario Science Center’s list of firework colors and the metals that make them. When you’re next watching a firework show — perhaps this New Year’s Eve — keep an eye out for these different hues. Can you tell what the fireworks you see might be made of?",
+  "summary": "",
+  "words": [
+   {
+    "word": "pollution",
+    "meaning": "오염",
+    "example": "Holiday fireworks can bring extreme pollution, India finds Fireworks bring sparkle and zing to a celebration, but they also can have a dark side — unhealthy levels of air pollution."
+   },
+   {
+    "word": "chemical",
+    "meaning": "화학 물질; 화학의",
+    "example": "And they’re all due to a series of carefully controlled chemical reactions."
+   },
+   {
+    "word": "release",
+    "meaning": "풀어 주다, 발표하다",
+    "example": "That combustion reaction releases a lot of energy and hot gas that shoots the firework upward."
+   },
+   {
+    "word": "contain",
+    "meaning": "포함하다",
+    "example": "Barium-containing stars paint the sky green."
+   },
+   {
+    "word": "science",
+    "meaning": "과학",
+    "example": "How to study the science of explosions Better understanding explosions’ powerful bursts of energy could help protect people — and answer deep questions about the universe."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "That fuse is designed to ignite more gunpowder when the firework reaches a certain altitude.",
+    "focus": "is designed"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "The user lights a fuse, which ignites gunpowder at the base of the firework.",
+    "focus": "fuse, which ignites"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "If a firework contains a small opening for gas to exit when it ignites, it can whistle as it flies high.",
+    "focus": "can whistle"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-09",
+  "terms": [],
+  "created_at": "2026-12-08T15:32:14.351Z"
+ },
+ {
+  "id": "rss-be0ab85dca43",
+  "title": "A Library of Memories",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g34/a-library-of-memories/",
+  "published_at": "2026-12-08",
+  "category": "문화",
+  "level": "LEVEL 2",
+  "cover_color": "lilac",
+  "reading_minutes": 3,
+  "excerpt": "TFK Kid Reporter Rosalie Barham read Trunk No. 3 and interviewed its author, Allie Millington. Read Rosalie’s thoughts below.",
+  "content": "TFK Kid Reporter Rosalie Barham read Trunk No. 3 and interviewed its author, Allie Millington. Read Rosalie’s thoughts below. Earl Grey is an 11-year-old girl who lives with her adoptive father, Oswald. They live in the Repertorium, a library of objects that hold the memories of their former owners. Cleo is a 12-year-old boy who just moved to town with his mother and sister.\n\nEarl Grey and Cleo both need a friend. In Trunk No. 3, Allie Millington tells the story of how two lonely kids are brought together by a magical suitcase. As they become friends, they discover the answers to questions that lie deep in their hearts. Millington told TFK about the characters’ friendship. “Whether or not we realize it—whether we think really differently than someone, or grew up differently, or live in a completely different place—there’s always something that we can find that we have in common with other people,” she says.\n\n“It’s important to be open-minded.” That’s what I appreciate about Trunk No. 3. It shows how two people can connect through something ordinary in a fun, magical way. Millington says she wrote the book as “a love letter to libraries.  . and to anyone who’s feeling like they don’t belong, and they’re looking for a friend to understand them.” I recommend Trunk No. 3 to everyone who’s ever felt that way. Which is probably all kids.",
+  "summary": "",
+  "words": [
+   {
+    "word": "library",
+    "meaning": "도서관",
+    "example": "They live in the Repertorium, a library of objects that hold the memories of their former owners."
+   },
+   {
+    "word": "appreciate",
+    "meaning": "감사하다, 진가를 알다",
+    "example": "That’s what I appreciate about Trunk No."
+   },
+   {
+    "word": "discover",
+    "meaning": "발견하다",
+    "example": "As they become friends, they discover the answers to questions that lie deep in their hearts."
+   },
+   {
+    "word": "ordinary",
+    "meaning": "평범한",
+    "example": "It shows how two people can connect through something ordinary in a fun, magical way."
+   },
+   {
+    "word": "probably",
+    "meaning": "아마",
+    "example": "Which is probably all kids."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "3, Allie Millington tells the story of how two lonely kids are brought together by a magical suitcase.",
+    "focus": "are brought"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "Earl Grey is an 11-year-old girl who lives with her adoptive father, Oswald.",
+    "focus": "girl who lives"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "It shows how two people can connect through something ordinary in a fun, magical way.",
+    "focus": "can connect"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-09",
+  "terms": [],
+  "created_at": "2026-12-08T15:32:14.351Z"
+ },
+ {
+  "id": "rss-0b32c8c57e1f",
+  "title": "Gaza Suffers Despite Year-Old Ceasefire",
+  "title_ko": "",
+  "source": "NewsForKids.net",
+  "source_url": "https://newsforkids.net/articles/2026/12/08/gaza-suffers-despite-year-old-ceasefire/",
+  "published_at": "2026-12-08",
+  "category": "세상",
+  "level": "LEVEL 2",
+  "cover_color": "coral",
+  "reading_minutes": 1,
+  "excerpt": "Life for people living in Gaza was already incredibly difficult. Millions of people are living in tents. Hundreds of thousands have no shelter at all.",
+  "content": "Life for people living in Gaza was already incredibly difficult. Millions of people are living in tents. Hundreds of thousands have no shelter at all. Now, heavy rains and winter weather are making a bad situation worse. And Israel is making it hard for the area to get the emergency supplies that it badly needs.",
+  "summary": "",
+  "words": [
+   {
+    "word": "difficult",
+    "meaning": "어려운",
+    "example": "Life for people living in Gaza was already incredibly difficult."
+   },
+   {
+    "word": "emergency",
+    "meaning": "비상사태",
+    "example": "And Israel is making it hard for the area to get the emergency supplies that it badly needs."
+   },
+   {
+    "word": "million",
+    "meaning": "100만",
+    "example": "Millions of people are living in tents."
+   },
+   {
+    "word": "shelter",
+    "meaning": "피난처",
+    "example": "Hundreds of thousands have no shelter at all."
+   },
+   {
+    "word": "weather",
+    "meaning": "날씨",
+    "example": "Now, heavy rains and winter weather are making a bad situation worse."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "과거시제",
+    "explanation": "이미 끝난 과거의 일을 말할 때 동사의 과거형을 써요. 규칙 동사는 -ed를 붙이고, 불규칙 동사는 형태가 바뀌어요.",
+    "example": "Life for people living in Gaza was already incredibly difficult.",
+    "focus": "Gaza was"
+   }
+  ],
+  "content_kind": "rss_excerpt",
+  "collection_day": "2026-12-09",
+  "terms": [],
+  "created_at": "2026-12-08T15:32:14.351Z"
+ },
+ {
+  "id": "rss-6f8d7113a8da",
+  "title": "Are Group Projects Good for Students?",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g2/are-group-projects-good-for-students-g2/",
+  "published_at": "2026-10-02",
+  "category": "생활",
+  "level": "LEVEL 1",
+  "cover_color": "peach",
+  "reading_minutes": 4,
+  "excerpt": "Astronauts in space. Bees in a hive. A baseball team. These have something in common: They involve teamwork. Group projects can help students learn teamwork. These projects can be fun.",
+  "content": "Astronauts in space. Bees in a hive. A baseball team. These have something in common: They involve teamwork. Group projects can help students learn teamwork. These projects can be fun. But working together has its challenges. The work might be unequal. Some kids might learn more than others. Are group projects good for students? We asked TFK Kid Reporters for their thoughts. Shaiyar Dhillon, 12 Jersey City, New Jersey Group projects can help students form new bonds. Each person has a role to play. But they must also work together. Everyone gets to use their individual strengths. That will help each person develop leadership skills.\n\nSome people might not like group projects. But these projects help strengthen social skills, teamwork, and leadership. Group projects are a great way for students to learn to work together. Plus, they can be fun! Rosalie Barham, 9 Chattanooga, Tennessee Group projects are not good for students. Most of the time, one or two students take over. This prevents others from learning.\n\nAccording to Psychology Today, kids do not know how to work in a group unless they are taught how. But often, teachers expect students to figure it out on their own. There can be conflict about who is doing what. This is frustrating. Instead, students can work together on other activities. Sports, theater, and recess are some examples. Leonardo Popovic, 11 Glendale, California People often say, “Two heads are better than one.” But anyone who has worked in a group has heard complaints.\n\nHowever, teamwork is valuable. According to a 2024 article published by the Boys & Girls Clubs of America, group work “improves communication skills.” Group work can help us understand other people’s ideas, too. The real-world skills gained from group projects make the difficulty worth the effort. Harlem Phipps, 11 Orlando, Florida Grr! Smash! Those are the sounds of kids being overwhelmed during group projects.\n\nStudents might have disagreements during group projects. This can lead to stress. I have experienced group projects that have been overwhelming. They have also been eye-opening. Group projects can help increase responsibility. But teachers need to help. They need to assign roles to reduce stress. *Submissions have been edited only for length and clarity. They are not intended to reflect the views of TIME for Kids. Ages are accurate as of the time of submission.",
+  "summary": "",
+  "words": [
+   {
+    "word": "project",
+    "meaning": "프로젝트, 과제",
+    "example": "Group projects can help students learn teamwork."
+   },
+   {
+    "word": "stress",
+    "meaning": "스트레스",
+    "example": "This can lead to stress."
+   },
+   {
+    "word": "skill",
+    "meaning": "기술, 능력",
+    "example": "That will help each person develop leadership skills."
+   },
+   {
+    "word": "role",
+    "meaning": "역할",
+    "example": "Each person has a role to play."
+   },
+   {
+    "word": "responsibility",
+    "meaning": "책임",
+    "example": "Group projects can help increase responsibility."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "But anyone who has worked in a group has heard complaints.",
+    "focus": "has worked"
+   },
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "According to Psychology Today, kids do not know how to work in a group unless they are taught how.",
+    "focus": "are taught"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "There can be conflict about who is doing what.",
+    "focus": "about who is"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-09",
+  "terms": [
+   {
+    "term": "astronaut",
+    "ko": "우주 비행사",
+    "note": "우주선을 타고 우주에서 일하는 사람이에요."
+   }
+  ],
+  "created_at": "2026-12-08T15:32:14.351Z"
+ },
+ {
   "id": "rss-c7c922227d20",
   "title": "Scientists Say: Buoyancy",
   "title_ko": "",
