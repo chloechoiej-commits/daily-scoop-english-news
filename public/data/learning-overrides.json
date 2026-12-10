@@ -575,5 +575,44 @@
    }
   ],
   "updated_at": "2026-12-10T02:22:37.290Z"
+ },
+ "rss-5a42f0ad61bf": {
+  "words": [
+   {
+    "word": "league",
+    "meaning": "리그, 연맹",
+    "example": "The Los Angeles Queens are the Women’s Professional Baseball League champions."
+   },
+   {
+    "word": "series",
+    "meaning": "시리즈, 연속",
+    "example": "They played a best-of-five series."
+   },
+   {
+    "word": "professional",
+    "meaning": "전문적인; 프로의",
+    "example": "The Los Angeles Queens are the Women’s Professional Baseball League champions."
+   },
+   {
+    "word": "champion",
+    "meaning": "챔피언, 우승자",
+    "example": "The Los Angeles Queens are the Women’s Professional Baseball League champions."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "It was held at Robin Roberts Stadium.",
+    "focus": "was held"
+   },
+   {
+    "title": "과거시제",
+    "explanation": "이미 끝난 과거의 일을 말할 때 동사의 과거형을 써요. 규칙 동사는 -ed를 붙이고, 불규칙 동사는 형태가 바뀌어요.",
+    "example": "They won the 2026 Championship on September 22.",
+    "focus": "They won"
+   }
+  ],
+  "updated_at": "2026-12-10T02:22:51.494Z"
  }
 }
