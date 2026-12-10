@@ -301,5 +301,33 @@
    }
   ],
   "updated_at": "2026-12-10T02:18:10.322Z"
+ },
+ "rss-6183dbee1d48": {
+  "words": [
+   {
+    "word": "discovery",
+    "meaning": "발견",
+    "example": "On September 16, scientists announced the discovery of a new moon crater."
+   },
+   {
+    "word": "announce",
+    "meaning": "발표하다",
+    "example": "On September 16, scientists announced the discovery of a new moon crater."
+   },
+   {
+    "word": "measure",
+    "meaning": "측정하다",
+    "example": "The crater is extremely large: It measures more than 700 feet wide and nearly 150 feet deep."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "Scientists estimate that the crater was made in spring 2024, when a meteorite must have crashed into the lunar surface.",
+    "focus": "have crashed"
+   }
+  ],
+  "updated_at": "2026-12-10T02:18:32.777Z"
  }
 }
