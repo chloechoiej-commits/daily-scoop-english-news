@@ -659,5 +659,50 @@
    }
   ],
   "updated_at": "2026-12-10T02:23:03.741Z"
+ },
+ "rss-3f84d850f1a4": {
+  "words": [
+   {
+    "word": "direction",
+    "meaning": "방향",
+    "example": "This is because the fins help keep the rocket stable or pointed in the same direction."
+   },
+   {
+    "word": "distance",
+    "meaning": "거리",
+    "example": "If you would like to record your rocket flight distances, be sure to launch it from the same place each time, and measure to the landing spot with a tape measure."
+   },
+   {
+    "word": "project",
+    "meaning": "프로젝트, 과제",
+    "example": "In this project you will make simple rockets out of paper and launch them by blowing into a drinking straw."
+   },
+   {
+    "word": "measure",
+    "meaning": "측정하다",
+    "example": "If you would like to record your rocket flight distances, be sure to launch it from the same place each time, and measure to the landing spot with a tape measure."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "You should have seen that your finless rocket flew straight at first but quickly spiraled out of control.",
+    "focus": "have seen"
+   },
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "If necessary, bend the fins so they are spaced out 90 degrees apart from one another.",
+    "focus": "are spaced"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "They need to stay pointed in the same direction when they fly forward, without spinning or tumbling, which could cause them to crash.",
+    "focus": "tumbling, which could"
+   }
+  ],
+  "updated_at": "2026-12-10T02:23:22.418Z"
  }
 }
