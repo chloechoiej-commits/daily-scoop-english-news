@@ -491,5 +491,50 @@
    }
   ],
   "updated_at": "2026-12-10T02:20:21.478Z"
+ },
+ "rss-62b6c062dcb5": {
+  "words": [
+   {
+    "word": "international",
+    "meaning": "국제적인",
+    "example": "Barry Sams works with the Pokémon Company International."
+   },
+   {
+    "word": "championship",
+    "meaning": "선수권 대회",
+    "example": "They attended the 2026 Pokémon World Championships."
+   },
+   {
+    "word": "celebrate",
+    "meaning": "축하하다",
+    "example": "This year, Pokémon celebrated a milestone."
+   },
+   {
+    "word": "organize",
+    "meaning": "정리하다, 조직하다",
+    "example": "The brand has organized events."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "Many kids (and adults) have become fans over the years.",
+    "focus": "have become"
+   },
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "For example, the Pokémon TCG was released in Latin American Spanish in 2025.",
+    "focus": "was released"
+   },
+   {
+    "title": "There is / There are",
+    "explanation": "\"~이 있다\"라는 뜻이에요. 뒤에 오는 명사가 단수면 is, 복수면 are를 써요.",
+    "example": "There are new cards for the Pokémon Trading Card Game (TCG).",
+    "focus": "There are"
+   }
+  ],
+  "updated_at": "2026-12-10T02:20:43.293Z"
  }
 }
