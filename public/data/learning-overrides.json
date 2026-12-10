@@ -614,5 +614,50 @@
    }
   ],
   "updated_at": "2026-12-10T02:22:51.494Z"
+ },
+ "rss-16546d86f76e": {
+  "words": [
+   {
+    "word": "conservation",
+    "meaning": "보존, 보호",
+    "example": "This conservation initiative is run in partnership with Cayetano Heredia University in Lima, the Peruvian government and American zoos."
+   },
+   {
+    "word": "temperature",
+    "meaning": "온도",
+    "example": "The recurring climate event brings months of warmer than usual sea-surface temperatures to this part of the Pacific."
+   },
+   {
+    "word": "population",
+    "meaning": "인구, 개체 수",
+    "example": "Seabird populations there crashed."
+   },
+   {
+    "word": "government",
+    "meaning": "정부",
+    "example": "This conservation initiative is run in partnership with Cayetano Heredia University in Lima, the Peruvian government and American zoos."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "She has helped run the Punta San Juan Program for more than 20 years.",
+    "focus": "has helped"
+   },
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "The first time I was in Punta San Juan, in 2012, the desert peninsula was flooded with birds.",
+    "focus": "was flooded"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "The penguins’ decline has been hard on the people who work here, too.",
+    "focus": "people who work"
+   }
+  ],
+  "updated_at": "2026-12-10T02:23:03.741Z"
  }
 }
