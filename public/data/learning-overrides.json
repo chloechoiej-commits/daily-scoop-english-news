@@ -413,5 +413,38 @@
    }
   ],
   "updated_at": "2026-12-10T02:19:45.850Z"
+ },
+ "rss-6e922af40d0b": {
+  "words": [
+   {
+    "word": "pattern",
+    "meaning": "패턴, 무늬",
+    "example": "All of these unusual events are being driven by an extremely strong \"El Niño\" weather pattern."
+   },
+   {
+    "word": "temperature",
+    "meaning": "온도",
+    "example": "Flooding in South America, high tides in California, terrible wildfires in Indonesia, cold temperatures and heavy snow in Europe."
+   },
+   {
+    "word": "wildfire",
+    "meaning": "산불",
+    "example": "Flooding in South America, high tides in California, terrible wildfires in Indonesia, cold temperatures and heavy snow in Europe."
+   },
+   {
+    "word": "continue",
+    "meaning": "계속하다",
+    "example": "Scientists expect the pattern to continue until early next year."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "All of these unusual events are being driven by an extremely strong \"El Niño\" weather pattern.",
+    "focus": "being driven"
+   }
+  ],
+  "updated_at": "2026-12-10T02:20:08.995Z"
  }
 }
