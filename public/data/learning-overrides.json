@@ -183,5 +183,33 @@
    }
   ],
   "updated_at": "2026-12-10T02:16:56.876Z"
+ },
+ "rss-0b32c8c57e1f": {
+  "words": [
+   {
+    "word": "emergency",
+    "meaning": "비상사태",
+    "example": "And Israel is making it hard for the area to get the emergency supplies that it badly needs."
+   },
+   {
+    "word": "million",
+    "meaning": "100만",
+    "example": "Millions of people are living in tents."
+   },
+   {
+    "word": "shelter",
+    "meaning": "피난처",
+    "example": "Hundreds of thousands have no shelter at all."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "과거시제",
+    "explanation": "이미 끝난 과거의 일을 말할 때 동사의 과거형을 써요. 규칙 동사는 -ed를 붙이고, 불규칙 동사는 형태가 바뀌어요.",
+    "example": "Life for people living in Gaza was already incredibly difficult.",
+    "focus": "Gaza was"
+   }
+  ],
+  "updated_at": "2026-12-10T02:17:09.780Z"
  }
 }
