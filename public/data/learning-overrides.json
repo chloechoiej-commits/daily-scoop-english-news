@@ -446,5 +446,50 @@
    }
   ],
   "updated_at": "2026-12-10T02:20:08.995Z"
+ },
+ "rss-ea692b8bd33c": {
+  "words": [
+   {
+    "word": "competition",
+    "meaning": "대회, 경쟁",
+    "example": "The image nabbed first place in the 2026 Nikon Small World competition."
+   },
+   {
+    "word": "especially",
+    "meaning": "특히",
+    "example": "He had suffered an especially painful spider bite."
+   },
+   {
+    "word": "structure",
+    "meaning": "구조",
+    "example": "The eye slice had to be stained with dye so that the scientists could more clearly see its structures."
+   },
+   {
+    "word": "capture",
+    "meaning": "포착하다, 붙잡다",
+    "example": "To capture this year’s winning photo, he built a custom printer."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "Scientists have used the organisms to better map the cosmos.",
+    "focus": "have used"
+   },
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "The droplets can be seen with the help of a microscope.",
+    "focus": "be seen"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "She especially wants to treat Parkinson’s disease, which affects the brain and nervous system.",
+    "focus": "disease, which affects"
+   }
+  ],
+  "updated_at": "2026-12-10T02:20:21.478Z"
  }
 }
