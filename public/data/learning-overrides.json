@@ -69,5 +69,29 @@
   ],
   "grammar": [],
   "updated_at": "2026-12-10T02:16:04.630Z"
+ },
+ "rss-f2a880106c65": {
+  "words": [
+   {
+    "word": "adult",
+    "meaning": "어른, 성인",
+    "example": "They grow into adults."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "They are called carnivores.",
+    "focus": "are called"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "Animals can move by themselves.",
+    "focus": "can move"
+   }
+  ],
+  "updated_at": "2026-12-10T02:16:23.650Z"
  }
 }
