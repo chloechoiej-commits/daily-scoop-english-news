@@ -211,5 +211,50 @@
    }
   ],
   "updated_at": "2026-12-10T02:17:09.780Z"
+ },
+ "rss-c7c922227d20": {
+  "words": [
+   {
+    "word": "material",
+    "meaning": "재료, 자료",
+    "example": "The density of a raw material alone does not completely explain why one object sinks and another floats."
+   },
+   {
+    "word": "imagine",
+    "meaning": "상상하다",
+    "example": "Imagine an ice cube floating in water."
+   },
+   {
+    "word": "liquid",
+    "meaning": "액체",
+    "example": "Buoyancy is the upward force a gas or liquid exerts on an object placed in it."
+   },
+   {
+    "word": "force",
+    "meaning": "힘; 강요하다",
+    "example": "Buoyancy is the upward force a gas or liquid exerts on an object placed in it."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "(Density refers to how much matter is packed in a certain amount of space.)",
+    "focus": "is packed"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "However, you can reshape that same iron into a boat that floats.",
+    "focus": "can reshape"
+   },
+   {
+    "title": "비교급 (-er / more + than)",
+    "explanation": "두 대상을 비교할 때 \"~보다 더 …한\"이라는 뜻이에요. 짧은 형용사는 -er, 긴 형용사는 more를 붙이고 than 뒤에 비교 대상이 와요.",
+    "example": "If an object’s weight is greater than the water’s upward force, the object sinks.",
+    "focus": "greater than"
+   }
+  ],
+  "updated_at": "2026-12-10T02:17:30.066Z"
  }
 }
