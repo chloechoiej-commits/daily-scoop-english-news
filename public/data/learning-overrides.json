@@ -536,5 +536,44 @@
    }
   ],
   "updated_at": "2026-12-10T02:20:43.293Z"
+ },
+ "rss-07457f45a35e": {
+  "words": [
+   {
+    "word": "achievement",
+    "meaning": "업적, 성취",
+    "example": "Despite the mishap, NASA administrator Jared Isaacman congratulated SpaceX on its “inspirational” achievement."
+   },
+   {
+    "word": "release",
+    "meaning": "풀어 주다, 발표하다",
+    "example": "While in orbit, it released 26 Starlink satellites, which provide Internet service."
+   },
+   {
+    "word": "provide",
+    "meaning": "제공하다",
+    "example": "While in orbit, it released 26 Starlink satellites, which provide Internet service."
+   },
+   {
+    "word": "leader",
+    "meaning": "지도자",
+    "example": "An engine problem prompted leaders to end the planned 10-hour mission early."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "While in orbit, it released 26 Starlink satellites, which provide Internet service.",
+    "focus": "satellites, which provide"
+   },
+   {
+    "title": "과거시제",
+    "explanation": "이미 끝난 과거의 일을 말할 때 동사의 과거형을 써요. 규칙 동사는 -ed를 붙이고, 불규칙 동사는 형태가 바뀌어요.",
+    "example": "SpaceX’s Starship reached orbit for the first time on September 28, marking a milestone for the rocket.",
+    "focus": "Starship reached"
+   }
+  ],
+  "updated_at": "2026-12-10T02:22:37.290Z"
  }
 }
