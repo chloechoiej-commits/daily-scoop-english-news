@@ -93,5 +93,50 @@
    }
   ],
   "updated_at": "2026-12-10T02:16:23.650Z"
+ },
+ "rss-19d32e10111c": {
+  "words": [
+   {
+    "word": "pollution",
+    "meaning": "오염",
+    "example": "Holiday fireworks can bring extreme pollution, India finds Fireworks bring sparkle and zing to a celebration, but they also can have a dark side — unhealthy levels of air pollution."
+   },
+   {
+    "word": "chemical",
+    "meaning": "화학 물질; 화학의",
+    "example": "And they’re all due to a series of carefully controlled chemical reactions."
+   },
+   {
+    "word": "release",
+    "meaning": "풀어 주다, 발표하다",
+    "example": "That combustion reaction releases a lot of energy and hot gas that shoots the firework upward."
+   },
+   {
+    "word": "contain",
+    "meaning": "포함하다",
+    "example": "Barium-containing stars paint the sky green."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "That fuse is designed to ignite more gunpowder when the firework reaches a certain altitude.",
+    "focus": "is designed"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "The user lights a fuse, which ignites gunpowder at the base of the firework.",
+    "focus": "fuse, which ignites"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "If a firework contains a small opening for gas to exit when it ignites, it can whistle as it flies high.",
+    "focus": "can whistle"
+   }
+  ],
+  "updated_at": "2026-12-10T02:16:47.059Z"
  }
 }
