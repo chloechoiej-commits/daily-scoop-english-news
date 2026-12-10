@@ -374,5 +374,44 @@
    }
   ],
   "updated_at": "2026-12-10T02:19:15.090Z"
+ },
+ "rss-9f276290632c": {
+  "words": [
+   {
+    "word": "information",
+    "meaning": "정보",
+    "example": "In a recent experiment, researchers proved they could move information through a solid brick wall without using any wires or radio waves."
+   },
+   {
+    "word": "experiment",
+    "meaning": "실험",
+    "example": "In a recent experiment, researchers proved they could move information through a solid brick wall without using any wires or radio waves."
+   },
+   {
+    "word": "researcher",
+    "meaning": "연구원",
+    "example": "In a recent experiment, researchers proved they could move information through a solid brick wall without using any wires or radio waves."
+   },
+   {
+    "word": "discover",
+    "meaning": "발견하다",
+    "example": "Scientists in Australia have discovered a surprising way to send messages: by using gravity."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "Scientists in Australia have discovered a surprising way to send messages: by using gravity.",
+    "focus": "have discovered"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "In a recent experiment, researchers proved they could move information through a solid brick wall without using any wires or radio waves.",
+    "focus": "could move"
+   }
+  ],
+  "updated_at": "2026-12-10T02:19:45.850Z"
  }
 }
