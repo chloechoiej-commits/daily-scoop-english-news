@@ -329,5 +329,50 @@
    }
   ],
   "updated_at": "2026-12-10T02:18:32.777Z"
+ },
+ "rss-a7ed423ab2d6": {
+  "words": [
+   {
+    "word": "tiny",
+    "meaning": "아주 작은",
+    "example": "A tiny new cat has been identified."
+   },
+   {
+    "word": "discovery",
+    "meaning": "발견",
+    "example": "The discovery is exciting."
+   },
+   {
+    "word": "identify",
+    "meaning": "확인하다, 알아보다",
+    "example": "A tiny new cat has been identified."
+   },
+   {
+    "word": "wildlife",
+    "meaning": "야생 동물",
+    "example": "He lives at Senda Verde Wildlife Sanctuary, in Bolivia."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "A tiny new cat has been identified.",
+    "focus": "has been"
+   },
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "It is called a tilcayo.",
+    "focus": "is called"
+   },
+   {
+    "title": "과거시제",
+    "explanation": "이미 끝난 과거의 일을 말할 때 동사의 과거형을 써요. 규칙 동사는 -ed를 붙이고, 불규칙 동사는 형태가 바뀌어요.",
+    "example": "Scientists introduced the species in a study on September 17.",
+    "focus": "Scientists introduced"
+   }
+  ],
+  "updated_at": "2026-12-10T02:19:15.090Z"
  }
 }
