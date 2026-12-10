@@ -1,7 +1,9 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
-import { ArrowDown, ArrowUp, PenLine, Trash2, Highlighter, ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, Check, CheckCircle2, Clock3, FlaskConical, Globe, GraduationCap, Leaf, LogIn, LogOut, Palette, Plus, School, Search, Sparkles, X } from 'lucide-react'
+import { Pause, Play, Square, Volume2, ArrowDown, ArrowUp, PenLine, Trash2, Highlighter, ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, Check, CheckCircle2, Clock3, FlaskConical, Globe, GraduationCap, Leaf, LogIn, LogOut, Palette, Plus, School, Search, Sparkles, X } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
+import { ACCENTS, loadVoices, pickVoice, readAloud, speechSupported, type Accent, type Reader } from './speech'
+import { FlagAU, FlagGB, FlagUS } from './flags'
 import { Article, demoArticles, type Grammar, type Term, type Word } from './data'
 import { fetchAuthBox, readTeacherArticles, REPO, saveAuthBox, updateJson, verifyTeacher, writeTeacherArticles } from './github'
 import { AUTH_FILE, MIN_PASSWORD, lockToken, unlockToken, type TokenBox } from './teacher-auth.mjs'
@@ -105,10 +107,20 @@ function App() {
   const [highlights, setHighlights] = useState<Record<string, Record<string, Highlight>>>(() => readStorage('scoop-highlights', {}))
   const [revealed, setRevealed] = useState<number[]>([])
   const [openWord, setOpenWord] = useState('')
+  // Read-aloud state: which accent is playing, whether paused, and the paragraph being read (-1 = title).
+  const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([])
+  const [speaking, setSpeaking] = useState<{ accent: Accent; paused: boolean } | null>(null)
+  const [speakingPara, setSpeakingPara] = useState<number | null>(null)
+  const [rate, setRate] = useState(() => readStorage('scoop-rate', 0.9))
+  const readerRef = useRef<Reader | null>(null)
 
   useEffect(() => { writeStorage('scoop-saved', saved) }, [saved])
   useEffect(() => { writeStorage('scoop-completed', completed) }, [completed])
   useEffect(() => { writeStorage('scoop-highlights', highlights) }, [highlights])
+  useEffect(() => { writeStorage('scoop-rate', rate) }, [rate])
+  useEffect(() => { loadVoices().then(setVoices); if (speechSupported()) speechSynthesis.addEventListener?.('voiceschanged', () => setVoices(speechSynthesis.getVoices())) }, [])
+  // Stop reading when the student leaves the article or the reading step.
+  useEffect(() => () => stopReading(), [selected?.id, tab])
   useEffect(() => {
     loadArticles()
     const onHash = () => { if (location.hash === '#teacher') { setSelected(null); setView('teacher') } else setView(v => v === 'teacher' ? 'home' : v) }
@@ -148,6 +160,35 @@ function App() {
   const resetFeedback = () => setOpenWord('')
   const openArticle = (article: Article, nextTab: Tab = 'article') => { resetFeedback(); setSelected(article); setTab(nextTab); setRevealed([]); window.scrollTo({ top: 0, behavior: 'smooth' }) }
   const navigate = (next: View, nextCategory = '전체') => { resetFeedback(); if (next !== 'teacher' && location.hash) history.replaceState(null, '', location.pathname + location.search); if (next === 'teacher') location.hash = 'teacher'; setView(next); setSelected(null); setCategory(nextCategory); setLevel('전체'); setSearch(''); window.scrollTo({ top: 0, behavior: 'smooth' }) }
+
+  function stopReading() { readerRef.current?.stop(); readerRef.current = null; setSpeaking(null); setSpeakingPara(null) }
+  function startReading(a: Article, accent: Accent, speed = rate) {
+    const info = ACCENTS.find(x => x.id === accent)!
+    readerRef.current?.stop()
+    const paragraphs = a.content.split(/\n+/).filter(Boolean)
+    setSpeaking({ accent, paused: false })
+    readerRef.current = readAloud(a.title, paragraphs, pickVoice(voices, info.lang), info.lang, speed, i => setSpeakingPara(i), () => { setSpeaking(null); setSpeakingPara(null) })
+  }
+  function togglePause() {
+    if (!speaking || !readerRef.current) return
+    if (speaking.paused) readerRef.current.resume(); else readerRef.current.pause()
+    setSpeaking({ ...speaking, paused: !speaking.paused })
+  }
+  const listenBar = (a: Article) => {
+    if (!speechSupported()) return <p className="listen-bar unsupported"><Volume2 size={17}/> 이 브라우저는 기사 읽어 주기를 지원하지 않아요.</p>
+    const flags = { us: FlagUS, gb: FlagGB, au: FlagAU }
+    const current = speaking && ACCENTS.find(x => x.id === speaking.accent)
+    const missing = current && voices.length > 0 && !pickVoice(voices, current.lang)
+    return <section className="listen-bar" aria-label="기사 듣기">
+      <div className="listen-head"><Volume2 size={18}/><b>기사 듣기</b><span>국기를 누르면 그 나라 발음으로 기사 전체를 읽어 줘요.</span></div>
+      <div className="listen-controls">
+        <div className="flag-buttons" role="group" aria-label="발음 선택">{ACCENTS.map(x => { const Flag = flags[x.id]; const active = speaking?.accent === x.id; return <button key={x.id} type="button" className={`flag-button ${active ? 'active' : ''}`} aria-pressed={active} aria-label={`${x.label} 발음으로 듣기`} title={`${x.label} (${x.en}) 발음으로 듣기`} onClick={() => active ? stopReading() : startReading(a, x.id)}><span className="flag"><Flag/></span><small>{x.label}</small></button> })}</div>
+        {speaking && <div className="play-controls"><button type="button" className="chip" onClick={togglePause}>{speaking.paused ? <><Play size={14}/> 이어 듣기</> : <><Pause size={14}/> 일시정지</>}</button><button type="button" className="chip" onClick={stopReading}><Square size={13}/> 정지</button></div>}
+        <label className="rate-select">속도<select value={rate} onChange={e => { const next = Number(e.target.value); setRate(next); if (speaking) startReading(a, speaking.accent, next) }}><option value={0.7}>천천히</option><option value={0.9}>보통</option><option value={1.1}>빠르게</option></select></label>
+      </div>
+      {missing && <p className="hint">이 기기에는 {current!.label} 음성이 설치되어 있지 않아 다른 영어 음성으로 읽을 수 있어요.</p>}
+    </section>
+  }
 
   const myMarks = (articleId: string) => highlights[articleId] || {}
   const toggleHighlight = (articleId: string, token: string) => setHighlights(prev => {
@@ -285,7 +326,7 @@ function App() {
       <div className="reader-top"><button className="back-button" onClick={() => { resetFeedback(); setSelected(null) }}><ArrowLeft size={17}/> 목록으로</button>{saveButton(a)}</div>
       <header className="reader-head">
         <div className="card-kicker"><span className="section-tag">{a.category} · {section.en}</span><span className="level-tag">{levelLabel(a.level)}</span></div>
-        <h1>{a.title}</h1>
+        <h1 className={speakingPara === -1 ? "speaking" : undefined}>{a.title}</h1>
         <div className="reader-meta"><span>출처 {a.source_url ? <a href={a.source_url} target="_blank" rel="noopener noreferrer">{a.source} <ArrowUpRight size={12}/></a> : a.source}</span><span>{formatDay(a.published_at)}</span><span><Clock3 size={13}/> {a.reading_minutes}분 읽기</span></div>
         {a.id.startsWith('example-') && <p className="disclaimer">예시 학습 지문 · 위 원문을 참고해 수준에 맞게 새로 작성했어요. 원문 기사는 출처 링크에서 확인하세요.</p>}
         {a.content_kind === 'rss_excerpt' && <p className="disclaimer">이 출처는 요약 기사만 제공해요. 아래는 요약 전문이고, 자세한 내용은 출처 링크에서 읽을 수 있어요. 난이도는 자동 추정치예요.</p>}
@@ -294,7 +335,7 @@ function App() {
       </header>
       <nav className="reader-steps" aria-label="학습 단계">{steps.map(([id, ko], i) => <button key={id} className={`${tab === id ? 'active' : ''} ${i < stepIndex ? 'past' : ''}`} aria-current={tab === id ? 'step' : undefined} onClick={() => goTab(id)}><span>{i + 1}</span>{ko}</button>)}</nav>
       <div className="reader-body">
-        {tab === 'article' && <><StepHead no={1} title="차근차근 읽어 볼까요?" help="모르는 단어가 나와도 괜찮아요. 전체 흐름을 먼저 잡아 보세요."/><p className="vocab-hint"><span className="vocab-mark-sample">밑줄 친 단어</span>를 누르면 뜻을, <span className="term-star sample">*</span> 표시를 누르면 전문 용어 풀이를 볼 수 있어요. 모르는 단어는 눌러서 <span className="hl-sample">형광펜</span>을 칠하고 메모해 보세요.</p>{(() => { const seen = new Set<string>(); const terms = a.terms || []; return <div className="article-copy" onClick={e => { if (!(e.target as HTMLElement).closest('.w, .term')) setOpenWord('') }}>{a.content.split(/\n+/).filter(Boolean).map((paragraph, i) => isSubhead(paragraph) ? <h3 key={i} className="article-subhead">{paragraph}</h3> : <p key={i}>{annotate(paragraph, a.words || [], terms, seen).map((piece, k) => {
+        {tab === 'article' && <><StepHead no={1} title="차근차근 읽어 볼까요?" help="모르는 단어가 나와도 괜찮아요. 전체 흐름을 먼저 잡아 보세요."/>{listenBar(a)}<p className="vocab-hint"><span className="vocab-mark-sample">밑줄 친 단어</span>를 누르면 뜻을, <span className="term-star sample">*</span> 표시를 누르면 전문 용어 풀이를 볼 수 있어요. 모르는 단어는 눌러서 <span className="hl-sample">형광펜</span>을 칠하고 메모해 보세요.</p>{(() => { const seen = new Set<string>(); const terms = a.terms || []; return <div className="article-copy" onClick={e => { if (!(e.target as HTMLElement).closest('.w, .term')) setOpenWord('') }}>{a.content.split(/\n+/).filter(Boolean).map((paragraph, i) => isSubhead(paragraph) ? <h3 key={i} className={`article-subhead ${speakingPara === i ? 'speaking' : ''}`}>{paragraph}</h3> : <p key={i} className={speakingPara === i ? 'speaking' : undefined}>{annotate(paragraph, a.words || [], terms, seen).map((piece, k) => {
             const id = `${i}-${k}`
             if (typeof piece === 'string') return <React.Fragment key={k}>{plainWords(a, piece, id)}</React.Fragment>
             if (piece.kind === 'term') return <span key={k} className={`term ${openWord === id ? 'open' : ''}`}>{piece.text.replace(/\S+$/, '')}<span className="term-tail">{piece.text.match(/\S+$/)?.[0]}<button type="button" className="term-star" aria-label={`${piece.term.term} 용어 풀이 ${piece.no}`} aria-expanded={openWord === id} onClick={() => setOpenWord(openWord === id ? '' : id)}>*{piece.no}</button></span>{openWord === id && <span className="vocab-pop term-pop" role="tooltip"><b>{piece.term.ko}</b>{piece.term.note}</span>}</span>
