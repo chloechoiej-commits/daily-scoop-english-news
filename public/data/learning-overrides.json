@@ -256,5 +256,50 @@
    }
   ],
   "updated_at": "2026-12-10T02:17:30.066Z"
+ },
+ "rss-ddf6252a2377": {
+  "words": [
+   {
+    "word": "create",
+    "meaning": "창조하다, 만들다",
+    "example": "The museum was founded by George Lucas, who created the Star Wars and Indiana Jones franchises."
+   },
+   {
+    "word": "celebrate",
+    "meaning": "축하하다",
+    "example": "Located in Los Angeles, California, the museum celebrates visual storytelling."
+   },
+   {
+    "word": "exhibit",
+    "meaning": "전시; 전시하다",
+    "example": "Exhibits range from prehistoric cave paintings to comics and movies."
+   },
+   {
+    "word": "release",
+    "meaning": "풀어 주다, 발표하다",
+    "example": "In a press release, Lucas said the museum was “created to honor humanity’s stories and the artists who illustrate them.”"
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "The museum was founded by George Lucas, who created the Star Wars and Indiana Jones franchises.",
+    "focus": "was founded"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "In a press release, Lucas said the museum was “created to honor humanity’s stories and the artists who illustrate them.”",
+    "focus": "artists who illustrate"
+   },
+   {
+    "title": "과거시제",
+    "explanation": "이미 끝난 과거의 일을 말할 때 동사의 과거형을 써요. 규칙 동사는 -ed를 붙이고, 불규칙 동사는 형태가 바뀌어요.",
+    "example": "The Lucas Museum of Narrative Art opened to the public on September 22.",
+    "focus": "Art opened"
+   }
+  ],
+  "updated_at": "2026-12-10T02:18:10.322Z"
  }
 }
