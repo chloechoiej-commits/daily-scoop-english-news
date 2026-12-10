@@ -1,0 +1,47 @@
+{
+ "rss-1b9d1182f36d": {
+  "words": [
+   {
+    "word": "especially",
+    "meaning": "특히",
+    "example": "“I find it especially amazing that an elongate animal like a snake can manage to roll,” she says."
+   },
+   {
+    "word": "researcher",
+    "meaning": "연구원",
+    "example": "Were any of these snakes able to cartwheel away from the researchers?"
+   },
+   {
+    "word": "behavior",
+    "meaning": "행동",
+    "example": "Now, videos of three Pseudorabdion species hightailing it down a racetrack in the lab have offered a closer look at this rare behavior."
+   },
+   {
+    "word": "movement",
+    "meaning": "움직임, 운동",
+    "example": "“I am very curious how such a strange and possibly demanding movement evolved,” Tingle says."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "Now, videos of three Pseudorabdion species hightailing it down a racetrack in the lab have offered a closer look at this rare behavior.",
+    "focus": "have offered"
+   },
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "Its head is lifted off the ground and facing the way it’s going.",
+    "focus": "is lifted"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "“Especially given that they do it in such an explosive way, which probably asks a lot of their muscles and bones.”",
+    "focus": "way, which probably"
+   }
+  ],
+  "updated_at": "2026-12-10T02:15:45.588Z"
+ }
+}
