@@ -73,3 +73,11 @@ export async function savePublicJson(token: string, path: string, data: unknown,
   const { sha } = await readJson<unknown>(token, path, null)
   await writeJson(token, path, data, sha, message)
 }
+
+/** Reads the latest copy of a JSON file, applies `change`, and commits it, so edits from other teachers are kept. */
+export async function updateJson<T>(token: string, path: string, fallback: T, change: (current: T) => T, message: string): Promise<T> {
+  const { data, sha } = await readJson<T>(token, path, fallback)
+  const next = change(data)
+  await writeJson(token, path, next, sha, message)
+  return next
+}

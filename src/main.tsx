@@ -1,11 +1,11 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
-import { Highlighter, ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, Check, CheckCircle2, Clock3, FlaskConical, Globe, GraduationCap, Leaf, LogIn, LogOut, Palette, Plus, School, Search, Sparkles, X } from 'lucide-react'
+import { ArrowDown, ArrowUp, PenLine, Trash2, Highlighter, ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, Check, CheckCircle2, Clock3, FlaskConical, Globe, GraduationCap, Leaf, LogIn, LogOut, Palette, Plus, School, Search, Sparkles, X } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
-import { Article, demoArticles, type Term, type Word } from './data'
-import { fetchAuthBox, readTeacherArticles, REPO, saveAuthBox, verifyTeacher, writeTeacherArticles } from './github'
+import { Article, demoArticles, type Grammar, type Term, type Word } from './data'
+import { fetchAuthBox, readTeacherArticles, REPO, saveAuthBox, updateJson, verifyTeacher, writeTeacherArticles } from './github'
 import { AUTH_FILE, MIN_PASSWORD, lockToken, unlockToken, type TokenBox } from './teacher-auth.mjs'
-import { extractGrammar, extractWords, lookupWord, withLearning, wordPattern } from './learning.mjs'
+import { extractGrammar, extractWords, lookupWord, splitSentences as splitSentencesForEditor, withLearning, wordPattern } from './learning.mjs'
 import { termPattern } from './glossary.mjs'
 import { supabase } from './supabase'
 import './style.css'
@@ -68,6 +68,10 @@ const formatTime = (iso: string) => { const d = new Date(iso); return Number.isN
 type Highlight = { word: string; memo: string; at: string }
 const WORD_SPLIT = /([A-Za-z](?:[A-Za-z’'-]*[A-Za-z])?)/
 const normWord = (token: string) => token.toLowerCase().replace(/[’']s$/, '')
+type Override = { words?: Word[]; grammar?: Grammar[]; updated_at: string }
+type Overrides = Record<string, Override>
+const OVERRIDES_FILE = 'public/data/learning-overrides.json'
+const applyOverride = (a: Article, o?: Override): Article => o ? { ...a, words: o.words ?? a.words, grammar: o.grammar ?? a.grammar, edited: true } : a
 const editionDay = (a: Article) => a.collection_day || a.published_at
 const isTeacherPick = (a: Article) => a.id.startsWith('teacher-') ? 1 : 0
 // Newest paper day first; on the same day a teacher's pick leads its section.
@@ -82,7 +86,10 @@ function Cover({ category, big = false }: { category: string; big?: boolean }) {
 }
 
 function App() {
-  const [articles, setArticles] = useState<Article[]>([])
+  const [baseArticles, setArticles] = useState<Article[]>([])
+  // Teacher edits to words/grammar, kept apart from the article files so daily collection never overwrites them.
+  const [overrides, setOverrides] = useState<Overrides>({})
+  const articles = useMemo(() => baseArticles.map(a => applyOverride(a, overrides[a.id])), [baseArticles, overrides])
   const [demo, setDemo] = useState(false)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
@@ -114,6 +121,7 @@ function App() {
     setLoading(true); setError('')
     const fetchJson = async (path: string): Promise<Article[]> => { try { const r = await fetch(`${import.meta.env.BASE_URL}${path}?v=${Date.now()}`, { cache: 'no-store' }); const data = r.ok ? await r.json() : []; return Array.isArray(data) ? data : [] } catch { return [] } }
     const [daily, teacher] = await Promise.all([fetchJson('data/articles.json'), fetchJson('data/teacher-articles.json')])
+    try { const r = await fetch(`${import.meta.env.BASE_URL}data/${OVERRIDES_FILE.split('/').pop()}?v=${Date.now()}`, { cache: 'no-store' }); if (r.ok) setOverrides(await r.json()) } catch { /* none yet */ }
     let remote: Article[] = []
     if (supabase) {
       const { data, error: fetchError } = await supabase.from('articles').select('*').order('published_at', { ascending: false })
@@ -191,7 +199,7 @@ function App() {
     </header>
 
     <main className="main">
-      {view === 'teacher' ? <TeacherPage published={articles.filter(a => a.id.startsWith('teacher-'))} onSaved={next => setArticles(prev => [...next.map(withLearning), ...prev.filter(a => !a.id.startsWith('teacher-'))])}/> : selected ? Reader() : view === 'home' ? Home() : Archive()}
+      {view === 'teacher' ? <TeacherPage allArticles={articles} overrides={overrides} onOverrides={setOverrides} published={baseArticles.filter(a => a.id.startsWith('teacher-'))} onSaved={next => setArticles(prev => [...next.map(withLearning), ...prev.filter(a => !a.id.startsWith('teacher-'))])}/> : selected ? Reader() : view === 'home' ? Home() : Archive()}
     </main>
 
     <footer className="footer"><span className="footer-mark">The Daily Scoop</span><p>기사는 공개 RSS에서 매일 수집되며 원문 저작권은 각 출처에 있어요. 저장한 기사, 학습 완료, 형광펜과 메모는 이 브라우저에만 저장되며 서버로 보내지 않아요.</p></footer>
@@ -313,7 +321,8 @@ const coverFor: Record<string, string> = { 환경: 'sage', 과학: 'blue', 생�
 const loadToken = () => { try { localStorage.removeItem(TOKEN_KEY); return sessionStorage.getItem(TOKEN_KEY) || '' } catch { return '' } }
 const seoulToday = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul' }).format(new Date())
 
-function TeacherPage({ published, onSaved }: { published: Article[]; onSaved: (articles: Article[]) => void }) {
+function TeacherPage({ published, onSaved, allArticles, overrides, onOverrides }: { published: Article[]; onSaved: (articles: Article[]) => void; allArticles: Article[]; overrides: Overrides; onOverrides: (next: Overrides) => void }) {
+  const [section, setSection] = useState<'learning' | 'articles'>('learning')
   const [token, setToken] = useState(loadToken)
   const [login, setLogin] = useState('')
   const [checking, setChecking] = useState(!!token)
@@ -438,6 +447,8 @@ function TeacherPage({ published, onSaved }: { published: Article[]; onSaved: (a
       </div>
     </div>) : <>
       <div className="teacher-bar"><span><GraduationCap size={18}/> 선생님으로 로그인했어요</span><button className="text-link" onClick={logout}><LogOut size={16}/> 로그아웃</button></div>
+      <div className="teacher-tabs" role="tablist"><button role="tab" aria-selected={section === 'learning'} className={section === 'learning' ? 'active' : ''} onClick={() => setSection('learning')}><PenLine size={16}/> 단어·문법 편집</button><button role="tab" aria-selected={section === 'articles'} className={section === 'articles' ? 'active' : ''} onClick={() => setSection('articles')}><Plus size={16}/> 기사 올리기·관리</button></div>
+      {section === 'learning' ? <LearningEditor token={token} articles={allArticles} overrides={overrides} onOverrides={onOverrides}/> : <>
       <div className="teacher-grid">
         <form ref={formRef} className="modal-form teacher-card" onSubmit={submit}>
           <h2><Plus size={20}/> 새 기사 올리기</h2>
@@ -467,8 +478,123 @@ function TeacherPage({ published, onSaved }: { published: Article[]; onSaved: (a
         </form>
         </div>
       </div>
+      </>}
     </>}
   </section>
+}
+
+// Teacher editor for an article's key words and grammar points. Saved to learning-overrides.json.
+function LearningEditor({ token, articles, overrides, onOverrides }: { token: string; articles: Article[]; overrides: Overrides; onOverrides: (next: Overrides) => void }) {
+  const [selectedId, setSelectedId] = useState(articles[0]?.id || '')
+  const [query, setQuery] = useState('')
+  const article = articles.find(a => a.id === selectedId)
+  const [words, setWords] = useState<Word[]>([])
+  const [grammar, setGrammar] = useState<Grammar[]>([])
+  const [busy, setBusy] = useState(false)
+  const [message, setMessage] = useState<{ kind: 'ok' | 'error'; text: string } | null>(null)
+  const [dirty, setDirty] = useState(false)
+
+  useEffect(() => { if (!selectedId && articles.length) setSelectedId(articles[0].id) }, [articles.length])
+  // Load the chosen article's current words/grammar into the editor.
+  const shownFor = useRef('')
+  useEffect(() => {
+    if (!article) return
+    setWords((article.words || []).map(w => ({ ...w })))
+    setGrammar((article.grammar || []).map(g => ({ ...g })))
+    setDirty(false)
+    // Keep the "saved" message when the same article reloads after a save.
+    if (shownFor.current !== article.id) setMessage(null)
+    shownFor.current = article.id
+  }, [selectedId, article?.edited])
+
+  const filtered = articles.filter(a => `${a.title} ${a.category} ${a.source}`.toLowerCase().includes(query.toLowerCase())).slice(0, 60)
+  const edit = <T,>(set: React.Dispatch<React.SetStateAction<T[]>>, i: number, patch: Partial<T>) => { set(prev => prev.map((x, j) => j === i ? { ...x, ...patch } : x)); setDirty(true) }
+  const remove = <T,>(set: React.Dispatch<React.SetStateAction<T[]>>, i: number) => { set(prev => prev.filter((_, j) => j !== i)); setDirty(true) }
+  const move = <T,>(set: React.Dispatch<React.SetStateAction<T[]>>, i: number, d: number) => { set(prev => { const next = [...prev]; const j = i + d; if (j < 0 || j >= next.length) return prev; [next[i], next[j]] = [next[j], next[i]]; return next }); setDirty(true) }
+
+  // Typing a word fills in the dictionary meaning and an example sentence from the article when they are empty.
+  function fillWord(i: number) {
+    if (!article) return
+    setWords(prev => prev.map((w, j) => {
+      if (j !== i || !w.word.trim()) return w
+      const meaning = w.meaning || lookupWord(w.word.trim())?.meaning || ''
+      const pattern = wordPattern(w.word.trim())
+      const example = w.example || splitSentencesForEditor(article.content).find(s => pattern.test(s)) || ''
+      return { ...w, word: w.word.trim(), meaning, example }
+    }))
+  }
+
+  async function save(kind: 'save' | 'reset') {
+    if (!article) return
+    const cleanWords = words.map(w => ({ word: w.word.trim(), meaning: w.meaning.trim(), example: w.example.trim() })).filter(w => w.word && w.meaning)
+    const cleanGrammar = grammar.map(g => ({ title: g.title.trim(), explanation: g.explanation.trim(), example: g.example.trim(), ...(g.focus?.trim() ? { focus: g.focus.trim() } : {}) })).filter(g => g.title && g.explanation)
+    if (kind === 'save' && (cleanWords.length < words.length || cleanGrammar.length < grammar.length) && !confirm('비어 있는 칸(단어·뜻 또는 문법 제목·설명)이 있는 줄은 빼고 저장할까요?')) return
+    setBusy(true); setMessage(null)
+    try {
+      const next = await updateJson<Overrides>(token, OVERRIDES_FILE, {}, current => {
+        const copy = { ...current }
+        if (kind === 'reset') delete copy[article.id]
+        else copy[article.id] = { words: cleanWords, grammar: cleanGrammar, updated_at: new Date().toISOString() }
+        return copy
+      }, `${kind === 'reset' ? 'Reset' : 'Edit'} words/grammar: ${article.title}`)
+      onOverrides(next)
+      if (kind === 'reset') { setMessage({ kind: 'ok', text: '자동 생성된 단어·문법으로 되돌렸어요. 1~2분 뒤 학생 화면에 반영돼요.' }) }
+      else { setWords(cleanWords); setGrammar(cleanGrammar); setMessage({ kind: 'ok', text: '저장했어요. 1~2분 뒤 학생 화면에 반영돼요.' }) }
+      setDirty(false)
+    } catch (error) { setMessage({ kind: 'error', text: error instanceof Error ? error.message : '저장하지 못했어요.' }) }
+    finally { setBusy(false) }
+  }
+
+  function regenerate() {
+    if (!article || (dirty && !confirm('지금 고친 내용 대신 본문에서 새로 골라 올까요?'))) return
+    setWords(extractWords(article.content)); setGrammar(extractGrammar(article.content)); setDirty(true)
+    setMessage({ kind: 'ok', text: '본문에서 새로 골랐어요. 확인하고 "저장"을 눌러 주세요.' })
+  }
+
+  if (!articles.length) return <div className="empty-state">편집할 기사가 아직 없어요.</div>
+  return <div className="learning-editor">
+    <aside className="teacher-card editor-list">
+      <label className="search-box"><Search size={16}/><input aria-label="기사 검색" placeholder="기사 검색" value={query} onChange={e => setQuery(e.target.value)}/></label>
+      <ul>{filtered.map(a => <li key={a.id}><button className={`${a.id === selectedId ? 'active' : ''} tone-${sectionOf(a.category).tone}`} onClick={() => { if (dirty && a.id !== selectedId && !confirm('저장하지 않은 변경이 있어요. 다른 기사로 이동할까요?')) return; setSelectedId(a.id) }}>
+        <span className="card-kicker"><span className="section-tag">{a.category}</span><span className="level-tag">{formatDay(editionDay(a))}</span>{overrides[a.id] && <span className="teacher-tag">수정됨</span>}</span>
+        <b>{a.title}</b></button></li>)}</ul>
+    </aside>
+    {article && <div className="teacher-card editor-main">
+      <div className="editor-head"><div><span className="card-kicker"><span className={`section-tag tone-${sectionOf(article.category).tone}`}>{article.category}</span>{overrides[article.id] && <span className="teacher-tag">선생님 수정</span>}</span><h2>{article.title}</h2></div>
+        <details className="editor-article"><summary>기사 본문 보기</summary><div>{article.content.split(/\n+/).map((p, i) => <p key={i}>{p}</p>)}</div></details></div>
+      {message && <p className={`teacher-message ${message.kind}`} role="status">{message.kind === 'ok' ? <CheckCircle2 size={17}/> : <X size={17}/>} {message.text}</p>}
+
+      <section className="editor-section"><h3>주요 단어 <span className="nav-count">{words.length}</span></h3>
+        <p className="hint">단어를 입력하고 다른 칸을 누르면 사전 뜻과 기사 속 예문을 자동으로 채워요. 필요하면 고쳐 주세요.</p>
+        {words.map((w, i) => <div className="editor-row" key={i}>
+          <input aria-label="단어" placeholder="단어" value={w.word} onChange={e => edit(setWords, i, { word: e.target.value })} onBlur={() => fillWord(i)}/>
+          <input aria-label="뜻" placeholder="뜻 (한국어)" value={w.meaning} onChange={e => edit(setWords, i, { meaning: e.target.value })}/>
+          <textarea aria-label="예문" placeholder="예문 (기사 속 문장)" rows={2} value={w.example} onChange={e => edit(setWords, i, { example: e.target.value })}/>
+          <span className="row-tools"><button className="icon-button" aria-label="위로" onClick={() => move(setWords, i, -1)} disabled={i === 0}><ArrowUp size={14}/></button><button className="icon-button" aria-label="아래로" onClick={() => move(setWords, i, 1)} disabled={i === words.length - 1}><ArrowDown size={14}/></button><button className="icon-button" aria-label={`${w.word || '단어'} 삭제`} onClick={() => remove(setWords, i)}><Trash2 size={14}/></button></span>
+        </div>)}
+        <button className="chip add-row" onClick={() => { setWords(prev => [...prev, { word: '', meaning: '', example: '' }]); setDirty(true) }}><Plus size={14}/> 단어 추가</button>
+      </section>
+
+      <section className="editor-section"><h3>문법 포인트 <span className="nav-count">{grammar.length}</span></h3>
+        <p className="hint">"강조할 표현"을 적으면 예문에서 그 부분을 형광펜으로 표시해요.</p>
+        {grammar.map((g, i) => <div className="editor-row grammar-row" key={i}>
+          <input aria-label="문법 제목" placeholder="문법 제목 (예: 현재완료)" value={g.title} onChange={e => edit(setGrammar, i, { title: e.target.value })}/>
+          <input aria-label="강조할 표현" placeholder="강조할 표현 (예: has been)" value={g.focus || ''} onChange={e => edit(setGrammar, i, { focus: e.target.value })}/>
+          <textarea aria-label="설명" placeholder="설명" rows={2} value={g.explanation} onChange={e => edit(setGrammar, i, { explanation: e.target.value })}/>
+          <textarea aria-label="예문" placeholder="예문 (기사 속 문장)" rows={2} value={g.example} onChange={e => edit(setGrammar, i, { example: e.target.value })}/>
+          <span className="row-tools"><button className="icon-button" aria-label="위로" onClick={() => move(setGrammar, i, -1)} disabled={i === 0}><ArrowUp size={14}/></button><button className="icon-button" aria-label="아래로" onClick={() => move(setGrammar, i, 1)} disabled={i === grammar.length - 1}><ArrowDown size={14}/></button><button className="icon-button" aria-label={`${g.title || '문법'} 삭제`} onClick={() => remove(setGrammar, i)}><Trash2 size={14}/></button></span>
+        </div>)}
+        <button className="chip add-row" onClick={() => { setGrammar(prev => [...prev, { title: '', explanation: '', example: '', focus: '' }]); setDirty(true) }}><Plus size={14}/> 문법 추가</button>
+      </section>
+
+      <div className="editor-actions">
+        <button className="primary-button" disabled={busy || !dirty} onClick={() => save('save')}><Check size={17}/> {busy ? '저장 중...' : '저장'}</button>
+        <button className="chip" disabled={busy} onClick={regenerate}><Sparkles size={14}/> 본문에서 다시 자동 생성</button>
+        {overrides[article.id] && <button className="logout-link" disabled={busy} onClick={() => confirm('선생님이 고친 내용을 지우고 자동 생성된 단어·문법으로 되돌릴까요?') && save('reset')}>자동 생성으로 되돌리기</button>}
+        {dirty && <span className="hint">저장하지 않은 변경이 있어요.</span>}
+      </div>
+    </div>}
+  </div>
 }
 
 
