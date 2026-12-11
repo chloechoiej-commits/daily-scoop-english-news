@@ -1,5 +1,163 @@
 [
  {
+  "id": "rss-8c1e46d64896",
+  "title": "A choir of ancient insects filled Jurassic rainforests with song",
+  "title_ko": "",
+  "source": "Science News Explores",
+  "source_url": "https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs",
+  "published_at": "2026-12-11",
+  "category": "환경",
+  "level": "LEVEL 2",
+  "cover_color": "sage",
+  "reading_minutes": 7,
+  "excerpt": "Sound-making structures on preserved wings reveal the ancient insects’ mating calls. This allowed scientists to re-create part of a Jurassic soundscape.",
+  "content": "A symphony of insect songs rang through the Jurassic rainforest. Scientists now have found traces of this ancient soundscape.\n\nKatydids are insects that are related to crickets. Researchers studied structures on fossilized katydid ancestors. That allowed them to reproduce the notes these insects played by strumming their wings.\n\n“Most fossils tell us about anatomy — shape, size, structure,” says Jun-Jie Gu. He’s an evolutionary biologist at Sichuan Agricultural University. That’s in Chengdu, China. But Gu says the new fossils also preserved something more short-lived: sound.\n\nThe fossils reveal wing structures that the ancient insects used to lure mates. They’re like “nature’s violin,” says Fernando Montealegre-Zapata. He’s a sensory biologist at the University of Lincoln in England.\n\nOne wing sports a row of tiny teeth. As the wings close, a scraper on the other wing hits those teeth. That makes vibrations — sounds — that are amplified by the rest of the wing. Each stroke makes what the team calls a syllable, the basic unit of sound. The song emerges as the creatures open and close their wings with a rhythm.\n\nRocks holding the remains of these ancient insects come from rural Daohugou, China. This landscape is now hills and grasslands. But it once was a hot, humid forest of giant ferns and conifers during the Jurassic Period. That was 200 million to 145 million years ago. That ancient rainforest hosted a stunning array of insects, Gu says. They included ensiferans, a group that includes katydids, crickets and another set of insects — grigs.\n\nInsect instruments\n\nThe scientists examined 20 fossils representing nine extinct species. They simulated wing sounds based on the teeth spacing, wing size and wings’ vibrating area. They used an evolutionary family tree to home in on the frequency, or pitch, of each species’ call. Working from photos of their wings, they also reproduced the calls of living katydids, crickets and grigs. This confirmed that the team could figure out the animals’ sounds from 2-D images, such as photos of fossils.\n\nHow syllables repeat isn’t clear from the fossils, Montealegre-Zapata says. So his team looked to living ensiferans.\n\nThe rhythm of their sounds relates to body shape and size. It also changes with temperature. The team trained a machine-learning model with those features. It then used the temperature of the Jurassic rainforest to simulate ancient insect calls.\n\nThe result was a chorus of katydid-ancestor calls. The researchers shared their findings August 25 in the Proceedings of the National Academy of Sciences.\n\nA Jurassic soundscape\n\nHow can a fossil tell us what an insect sounded like 165 million years ago? Scientists used details preserved in the wings of Jurassic insects to reconstruct their calls. Listen to each call while seeing the fossil used to re-create the sound.\n\nSinging with clear tones\n\nThe work is “very exciting,” says Roy Plotnick. He’s a paleobiologist at the University of Illinois Chicago. He did not take part in this research. The team that did, he notes, was “able to show that each particular species had a distinctive sound” that it could use to recognize potential mates.\n\nThese ancient insects had ears on their front legs. Scans of those ears support the idea that these insects hear sounds from their own kind.\n\nThe Jurassic insects’ sounds are clear and sound like musical notes. That’s unlike buzzing or hissing sounds, which contain many frequencies of sound.\n\nThe source of musical tones can be hard for predatory mammals to identify based on how their ears work. Single-note tones could have helped the Jurassic insects escape a predator’s notice while they were calling to potential mates, says Daniel Robert. He’s a sensory biologist at the University of Bristol in England.\n\nThere’s still much to learn about the soundscape of the Jurassic and even earlier times, Plotnick says. Researchers could search other fossils for insect body parts that make sound by rubbing together.\n\n“We often think of fossils as silent stones,” Gu says. “But our work shows that we can actually hear what 165-million-year-old animals were saying.”",
+  "summary": "",
+  "words": [
+   {
+    "word": "temperature",
+    "meaning": "온도",
+    "example": "It also changes with temperature."
+   },
+   {
+    "word": "researcher",
+    "meaning": "연구원",
+    "example": "Researchers studied structures on fossilized katydid ancestors."
+   },
+   {
+    "word": "scientist",
+    "meaning": "과학자",
+    "example": "Scientists now have found traces of this ancient soundscape."
+   },
+   {
+    "word": "structure",
+    "meaning": "구조",
+    "example": "Researchers studied structures on fossilized katydid ancestors."
+   },
+   {
+    "word": "ancient",
+    "meaning": "고대의",
+    "example": "Scientists now have found traces of this ancient soundscape."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "Scientists now have found traces of this ancient soundscape.",
+    "focus": "have found"
+   },
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "Katydids are insects that are related to crickets.",
+    "focus": "are related"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "That’s unlike buzzing or hissing sounds, which contain many frequencies of sound.",
+    "focus": "sounds, which contain"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-12",
+  "terms": [
+   {
+    "term": "fossil",
+    "ko": "화석",
+    "note": "아주 오래전 생물의 몸이나 흔적이 돌 속에 남은 것이에요."
+   },
+   {
+    "term": "biologist",
+    "ko": "생물학자",
+    "note": "살아 있는 생물을 연구하는 과학자예요."
+   },
+   {
+    "term": "extinct",
+    "ko": "멸종한",
+    "note": "한 종의 생물이 지구에서 완전히 사라진 상태예요."
+   },
+   {
+    "term": "species",
+    "ko": "종",
+    "note": "생물을 나누는 기본 단위예요. 같은 종끼리는 서로 짝을 지어 새끼를 낳을 수 있어요."
+   },
+   {
+    "term": "Proceedings of the National Academy of Sciences",
+    "ko": "미국국립과학원회보(PNAS)",
+    "note": "과학자들이 새 연구 결과를 발표하는 유명한 과학 학술지예요."
+   }
+  ],
+  "created_at": "2026-12-11T15:39:29.994Z"
+ },
+ {
+  "id": "rss-fe6919281887",
+  "title": "Star Power: Teigan Brassil",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g34/service-stars-star-power-teigan-brassil/",
+  "published_at": "2026-12-11",
+  "category": "생활",
+  "level": "LEVEL 2",
+  "cover_color": "peach",
+  "reading_minutes": 3,
+  "excerpt": "Meet Service Star Teigan Brassil, 12. Teigan started a pickle company. It raises money for people who are hoping to add children to their families, either by adoption or medical treatment.",
+  "content": "Meet Service Star Teigan Brassil, 12. Teigan started a pickle company. It raises money for people who are hoping to add children to their families, either by adoption or medical treatment. TFK Kid Reporter Harlem Phipps spoke with Teigan about his ongoing efforts. What inspired you to start giving back to your community? It makes me feel good to help people.\n\nWhen I was in sixth grade, I organized a lemonade stand for the ASPCA. I made $75 in two hours. The ASPCA later told me about the animals my fundraising helped. Why did you choose to support this cause? I was adopted. My parents tried for nine years to have a child. Then I came in, and I turned them from a couple into a family.\n\nFamilies are created in different ways. I want more people to have the opportunity to become families and fulfill their dreams. How has your community helped bring your pickle project to life? I told my teachers the story behind the project. They supported the idea and bought pickles. What does the word kindness mean to you? Kindness means using your passion to help someone else.\n\nYou don’t have to be an adult to make a difference. Even small acts of kindness can change someone’s life. What advice do you have for kids who want to give back? First, you’ve got to find something you care about. Then find your strengths, and use them. Don’t wait until you’re older to make a difference, because even one small idea can grow into something amazing. This interview has been edited for length and clarity.",
+  "summary": "",
+  "words": [
+   {
+    "word": "difference",
+    "meaning": "차이",
+    "example": "You don’t have to be an adult to make a difference."
+   },
+   {
+    "word": "community",
+    "meaning": "지역 사회, 공동체",
+    "example": "What inspired you to start giving back to your community?"
+   },
+   {
+    "word": "support",
+    "meaning": "지지하다; 지원",
+    "example": "Why did you choose to support this cause?"
+   },
+   {
+    "word": "project",
+    "meaning": "프로젝트, 과제",
+    "example": "How has your community helped bring your pickle project to life?"
+   },
+   {
+    "word": "opportunity",
+    "meaning": "기회",
+    "example": "I want more people to have the opportunity to become families and fulfill their dreams."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "This interview has been edited for length and clarity.",
+    "focus": "has been"
+   },
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "Families are created in different ways.",
+    "focus": "are created"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "It raises money for people who are hoping to add children to their families, either by adoption or medical treatment.",
+    "focus": "people who are"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-12",
+  "terms": [],
+  "created_at": "2026-12-11T15:39:29.994Z"
+ },
+ {
   "id": "rss-a8e7a580f97b",
   "title": "Using Seabirds To Track Hidden Boats",
   "title_ko": "",
