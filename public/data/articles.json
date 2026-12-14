@@ -1,5 +1,256 @@
 [
  {
+  "id": "rss-f9a058f58972",
+  "title": "A true blue rose finally exists",
+  "title_ko": "",
+  "source": "Science News Explores",
+  "source_url": "https://www.snexplores.org/article/true-blue-rose-flower-genes",
+  "published_at": "2026-12-14",
+  "category": "환경",
+  "level": "LEVEL 2",
+  "cover_color": "sage",
+  "reading_minutes": 4,
+  "excerpt": "Scientists engineered roses to make blue pigments. But it took colorless helper molecules to finally get blue blooms.",
+  "content": "“Roses are red, violets are blue,” the old poem goes. But now, thanks to science, roses can be blue, too.\n\nTrue blue roses were once thought impossible. Roses make red and yellow pigments — the molecules that give plants and animals various colors. But roses lacked the enzymes needed to make blue pigments. (Enzymes are proteins that help carry out chemical reactions.)\n\nIn 2004, researchers in Japan tried to make a blue rose. The scientists worked at the Suntory Global Innovation Center in Kyoto. With gene editing, they gave a rose an enzyme to make the blue pigment called delphinidin. But the new rose was purplish.\n\nClearly, it would take more than a blue pigment to turn the flowers blue.\n\nIrises and other naturally blue flowers make blue pigments, such as delphinidin. But they also need nearly colorless “co-pigment” molecules for their blue hue. Those helper molecules are called flavone C-glycosides. They stabilize pigments and make them appear more deeply blue.\n\nRoses don’t have the genes to make those co-pigments. So the Suntory team has now given roses the genes for those molecules, too.\n\nThe scientists inserted four genes from blue flowers into a light pink rose. One gene from Canterbury bells helped the rose make multiple blue pigments. Three genes for colorless helper molecules came from other flowers (two from wishbone flowers; a third from clustered gentian).\n\nA blue hue emerged when the roses got the blue pigment malvidin and a helper called isoorientin. And the more co-pigments in the rose petals, the bluer the flowers became. These blooms were bluer than in roses engineered only to make delphinidin.\n\nThe researchers announced their success on August 25. They shared the work at the 32nd International Horticultural Congress in Kyoto, Japan.\n\nAccording to a flower color chart, roses making the co-pigments are “violet blue.” The new rose bushes bloomed with blue flowers for seven years in greenhouse tests in Japan. And blue rose bushes in fields in Colombia grew blue flowers for three years.\n\nThe achievement is sweet. And the team hopes to further enhance the hue.",
+  "summary": "",
+  "words": [
+   {
+    "word": "researcher",
+    "meaning": "연구원",
+    "example": "In 2004, researchers in Japan tried to make a blue rose."
+   },
+   {
+    "word": "scientist",
+    "meaning": "과학자",
+    "example": "The scientists worked at the Suntory Global Innovation Center in Kyoto."
+   },
+   {
+    "word": "international",
+    "meaning": "국제적인",
+    "example": "They shared the work at the 32nd International Horticultural Congress in Kyoto, Japan."
+   },
+   {
+    "word": "achievement",
+    "meaning": "업적, 성취",
+    "example": "The achievement is sweet."
+   },
+   {
+    "word": "chemical",
+    "meaning": "화학 물질; 화학의",
+    "example": "(Enzymes are proteins that help carry out chemical reactions.)"
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "“Roses are red, violets are blue,” the old poem goes.",
+    "focus": "are red"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "But now, thanks to science, roses can be blue, too.",
+    "focus": "can be"
+   },
+   {
+    "title": "비교급 (-er / more + than)",
+    "explanation": "두 대상을 비교할 때 \"~보다 더 …한\"이라는 뜻이에요. 짧은 형용사는 -er, 긴 형용사는 more를 붙이고 than 뒤에 비교 대상이 와요.",
+    "example": "These blooms were bluer than in roses engineered only to make delphinidin.",
+    "focus": "bluer than"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-14",
+  "terms": [
+   {
+    "term": "molecule",
+    "ko": "분자",
+    "note": "물질의 성질을 가진 가장 작은 알갱이예요. 원자 여러 개가 모여 만들어져요."
+   },
+   {
+    "term": "gene",
+    "ko": "유전자",
+    "note": "부모에게서 자식에게 전해지는 특징 정보의 단위예요."
+   },
+   {
+    "term": "Congress",
+    "ko": "미국 의회",
+    "note": "미국의 법을 만드는 기관이에요. 상원과 하원으로 나뉘어요."
+   }
+  ],
+  "created_at": "2026-12-14T14:48:45.034Z"
+ },
+ {
+  "id": "rss-8305dd3a4e79",
+  "title": "TIME Person of the Year",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g56/time-person-of-the-year-2026-g5/",
+  "published_at": "2026-12-14",
+  "category": "과학",
+  "level": "LEVEL 2",
+  "cover_color": "blue",
+  "reading_minutes": 3,
+  "excerpt": "On December 10, TIME named Dario Amodei its 2026 Person of the Year. He’s CEO of the artificial intelligence (AI) company Anthropic. It created the Claude AI tools.",
+  "content": "On December 10, TIME named Dario Amodei its 2026 Person of the Year. He’s CEO of the artificial intelligence (AI) company Anthropic. It created the Claude AI tools. Amodei has spoken at length about AI’s potential to transform the world. He’s also noted the risks it poses.\n\nThis is Amodei’s second TIME Person of the Year. He was also recognized in 2025, as part of a group of AI innovators. Each year, TIME selects the person or group that most influenced the world that year. Amodei is “the man behind one of the great success stories in business history,” TIME editor in chief Sam Jacobs wrote in a piece released with the announcement.\n\nOn December 9, basketball star Jalen Brunson was named TIME’s 2026 Athlete of the Year. In June, he led the New York Knicks to their first NBA championship in more than 50 years, and was Most Valuable Player in the finals.\n\nTIME also recognized three entertainers. Puerto Rican singer Bad Bunny, who performed at the Super Bowl, is Icon of the Year. Comedian and filmmaker Nathan Fielder is Entertainer of the Year. And British singer Sienna Spiro, nominated for Best New Artist at the 2027 Grammy Awards, is Breakthrough of the Year. Stop and Think! WHY does TIME pick a Person of the Year? Why are the other winners important? Whom would you have included on the list?",
+  "summary": "",
+  "words": [
+   {
+    "word": "recognize",
+    "meaning": "인정하다, 알아보다",
+    "example": "He was also recognized in 2025, as part of a group of AI innovators."
+   },
+   {
+    "word": "championship",
+    "meaning": "선수권 대회",
+    "example": "In June, he led the New York Knicks to their first NBA championship in more than 50 years, and was Most Valuable Player in the finals."
+   },
+   {
+    "word": "influence",
+    "meaning": "영향; 영향을 주다",
+    "example": "Each year, TIME selects the person or group that most influenced the world that year."
+   },
+   {
+    "word": "valuable",
+    "meaning": "소중한, 가치 있는",
+    "example": "In June, he led the New York Knicks to their first NBA championship in more than 50 years, and was Most Valuable Player in the finals."
+   },
+   {
+    "word": "success",
+    "meaning": "성공",
+    "example": "Amodei is “the man behind one of the great success stories in business history,” TIME editor in chief Sam Jacobs wrote in a piece released with the announcement."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "Amodei has spoken at length about AI’s potential to transform the world.",
+    "focus": "has spoken"
+   },
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "On December 9, basketball star Jalen Brunson was named TIME’s 2026 Athlete of the Year.",
+    "focus": "was named"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "Puerto Rican singer Bad Bunny, who performed at the Super Bowl, is Icon of the Year.",
+    "focus": "Bunny, who performed"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-14",
+  "terms": [
+   {
+    "term": "artificial intelligence",
+    "ko": "인공지능(AI)",
+    "note": "사람처럼 배우고 판단하도록 만든 컴퓨터 기술이에요."
+   },
+   {
+    "term": "NBA",
+    "ko": "미국프로농구(NBA)",
+    "note": "미국의 프로 농구 리그예요."
+   },
+   {
+    "term": "Super Bowl",
+    "ko": "슈퍼볼",
+    "note": "미국 프로 미식축구(NFL)의 결승전이에요."
+   },
+   {
+    "term": "Grammy",
+    "ko": "그래미상",
+    "note": "미국의 가장 유명한 음악 시상식이에요."
+   }
+  ],
+  "created_at": "2026-12-14T14:48:45.034Z"
+ },
+ {
+  "id": "rss-b424fd6cda90",
+  "title": "Scientists Say: Habitat",
+  "title_ko": "",
+  "source": "Science News Explores",
+  "source_url": "https://www.snexplores.org/article/scientists-say-habitat-definition-pronunciation",
+  "published_at": "2026-12-14",
+  "category": "과학",
+  "level": "LEVEL 2",
+  "cover_color": "blue",
+  "reading_minutes": 3,
+  "excerpt": "Think of an aquarium tank or a pet tarantula's terrarium as a humanmade habitat.",
+  "content": "Habitat (noun, “HAA-beh-tat”)\n\nA habitat is the place where a life form spends its time and finds the food, shelter, water and other things it needs to survive. Different species can occupy different habitats within the same region. Animals, fungi and plants may all call the same forest home, for instance. But each may have its own habitat within that region.\n\nConsider a monkey in a rainforest. The trees, soil, rivers and even the weather make up the monkey’s environment. An environment includes the living and nonliving aspects of the area. However, to describe the monkey’s habitat, a scientist must be more specific.\n\nWhere in that forest does the monkey spend its time? Where does it get the resources that it needs? Answers to those questions help define the monkey’s habitat. Perhaps the monkey lives in the trees and forages for fruit. Scientists would describe tree-dwelling animals, such as this monkey, as arboreal.\n\nOther animals may live in the same environment but not the same habitat. Consider a termite. It may burrow underground and eat dead wood in that same rainforest — occupying a completely different habitat than the monkey.\n\nHumans also create artificial habitats, such as aquariums and terrariums. Imagine setting up a terrarium for a pet tarantula. You may add a container for it to hide in or sticks for it to climb to enhance the spider’s habitat.\n\nIn a sentence\n\nMicrobes in Earth’s most extreme habitats help guide scientists in searching for extraterrestrial life.\n\nCheck out the full list of Scientists Say.",
+  "summary": "",
+  "words": [
+   {
+    "word": "environment",
+    "meaning": "환경",
+    "example": "The trees, soil, rivers and even the weather make up the monkey’s environment."
+   },
+   {
+    "word": "scientist",
+    "meaning": "과학자",
+    "example": "However, to describe the monkey’s habitat, a scientist must be more specific."
+   },
+   {
+    "word": "consider",
+    "meaning": "고려하다",
+    "example": "Consider a monkey in a rainforest."
+   },
+   {
+    "word": "describe",
+    "meaning": "묘사하다",
+    "example": "However, to describe the monkey’s habitat, a scientist must be more specific."
+   },
+   {
+    "word": "region",
+    "meaning": "지역",
+    "example": "Different species can occupy different habitats within the same region."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "Different species can occupy different habitats within the same region.",
+    "focus": "can occupy"
+   },
+   {
+    "title": "to부정사 (동사 + to + 동사원형)",
+    "explanation": "want, need, hope, plan, try 같은 동사 뒤에 to + 동사원형이 와서 \"~하기를, ~하는 것을\"이라는 뜻이 돼요.",
+    "example": "A habitat is the place where a life form spends its time and finds the food, shelter, water and other things it needs to survive.",
+    "focus": "needs to survive"
+   },
+   {
+    "title": "동명사 (동사 + -ing)",
+    "explanation": "enjoy, keep, stop, finish 같은 동사 뒤에는 -ing 형태(동명사)가 와서 \"~하는 것\"이라는 뜻이 돼요.",
+    "example": "Imagine setting up a terrarium for a pet tarantula.",
+    "focus": "Imagine setting"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-14",
+  "terms": [
+   {
+    "term": "habitat",
+    "ko": "서식지",
+    "note": "어떤 생물이 자연 속에서 먹고 자며 살아가는 곳이에요."
+   },
+   {
+    "term": "species",
+    "ko": "종",
+    "note": "생물을 나누는 기본 단위예요. 같은 종끼리는 서로 짝을 지어 새끼를 낳을 수 있어요."
+   },
+   {
+    "term": "microbe",
+    "ko": "미생물",
+    "note": "현미경으로만 보이는 아주 작은 생물(세균, 곰팡이 등)을 통틀어 부르는 말이에요."
+   }
+  ],
+  "created_at": "2026-12-14T14:48:45.034Z"
+ },
+ {
   "id": "rss-8c1e46d64896",
   "title": "A choir of ancient insects filled Jurassic rainforests with song",
   "title_ko": "",
