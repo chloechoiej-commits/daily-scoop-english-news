@@ -1,5 +1,327 @@
 [
  {
+  "id": "rss-44b9df1e935f",
+  "title": "Come On Over",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g34/come-on-over/",
+  "published_at": "2026-12-15",
+  "category": "환경",
+  "level": "LEVEL 3",
+  "cover_color": "sage",
+  "reading_minutes": 1,
+  "excerpt": "Officials and donors open the Wallis Annenberg Wildlife Crossing, the world’s largest wildlife bridge, on December 2, in Agoura Hills, California.",
+  "content": "Come On Over Officials and donors open the Wallis Annenberg Wildlife Crossing, the world’s largest wildlife bridge, on December 2, in Agoura Hills, California. You can read about it in TFK’s November 6 story “Wildlife Crossing.”",
+  "summary": "",
+  "words": [
+   {
+    "word": "wildlife",
+    "meaning": "야생 동물",
+    "example": "Come On Over Officials and donors open the Wallis Annenberg Wildlife Crossing, the world’s largest wildlife bridge, on December 2, in Agoura Hills, California."
+   },
+   {
+    "word": "official",
+    "meaning": "공무원; 공식적인",
+    "example": "Come On Over Officials and donors open the Wallis Annenberg Wildlife Crossing, the world’s largest wildlife bridge, on December 2, in Agoura Hills, California."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "You can read about it in TFK’s November 6 story “Wildlife Crossing.”",
+    "focus": "can read"
+   }
+  ],
+  "content_kind": "rss_excerpt",
+  "collection_day": "2026-12-16",
+  "terms": [],
+  "created_at": "2026-12-15T15:59:46.137Z"
+ },
+ {
+  "id": "rss-5b22187d0dd7",
+  "title": "Milky Way Mapped",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g34/milky-way-mapped/",
+  "published_at": "2026-12-15",
+  "category": "과학",
+  "level": "LEVEL 2",
+  "cover_color": "blue",
+  "reading_minutes": 1,
+  "excerpt": "A new 3D map of the Milky Way reveals trillions of galactic treasures, including stars, black holes, and possible planets. The European Space Agency released the map on December 2.",
+  "content": "A new 3D map of the Milky Way reveals trillions of galactic treasures, including stars, black holes, and possible planets. The European Space Agency released the map on December 2. The data was collected by Gaia, a space observatory. Gaia was launched in 2013 and completed its mission in 2025. In a statement, ESA scientist Johannes Sahlmann called the map a “data goldmine” that could “reveal the story of our cosmic home.”",
+  "summary": "",
+  "words": [
+   {
+    "word": "reveal",
+    "meaning": "드러내다",
+    "example": "A new 3D map of the Milky Way reveals trillions of galactic treasures, including stars, black holes, and possible planets."
+   },
+   {
+    "word": "data",
+    "meaning": "자료, 데이터",
+    "example": "The data was collected by Gaia, a space observatory."
+   },
+   {
+    "word": "statement",
+    "meaning": "성명, 진술",
+    "example": "In a statement, ESA scientist Johannes Sahlmann called the map a “data goldmine” that could “reveal the story of our cosmic home.”"
+   },
+   {
+    "word": "scientist",
+    "meaning": "과학자",
+    "example": "In a statement, ESA scientist Johannes Sahlmann called the map a “data goldmine” that could “reveal the story of our cosmic home.”"
+   },
+   {
+    "word": "possible",
+    "meaning": "가능한",
+    "example": "A new 3D map of the Milky Way reveals trillions of galactic treasures, including stars, black holes, and possible planets."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "The data was collected by Gaia, a space observatory.",
+    "focus": "was collected"
+   },
+   {
+    "title": "과거시제",
+    "explanation": "이미 끝난 과거의 일을 말할 때 동사의 과거형을 써요. 규칙 동사는 -ed를 붙이고, 불규칙 동사는 형태가 바뀌어요.",
+    "example": "The European Space Agency released the map on December 2.",
+    "focus": "Agency released"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-16",
+  "terms": [],
+  "created_at": "2026-12-15T15:59:46.137Z"
+ },
+ {
+  "id": "rss-61f870babf07",
+  "title": "Splash of Color",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g34/splash-of-color/",
+  "published_at": "2026-12-15",
+  "category": "세상",
+  "level": "LEVEL 2",
+  "cover_color": "coral",
+  "reading_minutes": 1,
+  "excerpt": "Pantone’s Color of the Year for 2027 will be Aqua Splash. It’s a shade of bright blue-green. The color company announced the pick in a press release on December 1.",
+  "content": "Pantone’s Color of the Year for 2027 will be Aqua Splash. It’s a shade of bright blue-green. The color company announced the pick in a press release on December 1. Pantone referred to the shade as “uplifting.”\n\nSince 2000, Pantone has announced annual colors meant to capture “the mood of the moment.” Per the Pantone website, Aqua Splash represents “freedom, change, and natural movement,” like diving into a pool.",
+  "summary": "",
+  "words": [
+   {
+    "word": "announce",
+    "meaning": "발표하다",
+    "example": "The color company announced the pick in a press release on December 1."
+   },
+   {
+    "word": "represent",
+    "meaning": "대표하다, 나타내다",
+    "example": "Per the Pantone website, Aqua Splash represents “freedom, change, and natural movement,” like diving into a pool."
+   },
+   {
+    "word": "movement",
+    "meaning": "움직임, 운동",
+    "example": "Per the Pantone website, Aqua Splash represents “freedom, change, and natural movement,” like diving into a pool."
+   },
+   {
+    "word": "release",
+    "meaning": "풀어 주다, 발표하다",
+    "example": "The color company announced the pick in a press release on December 1."
+   },
+   {
+    "word": "capture",
+    "meaning": "포착하다, 붙잡다",
+    "example": "Since 2000, Pantone has announced annual colors meant to capture “the mood of the moment.”"
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "Since 2000, Pantone has announced annual colors meant to capture “the mood of the moment.”",
+    "focus": "has announced"
+   },
+   {
+    "title": "과거시제",
+    "explanation": "이미 끝난 과거의 일을 말할 때 동사의 과거형을 써요. 규칙 동사는 -ed를 붙이고, 불규칙 동사는 형태가 바뀌어요.",
+    "example": "Pantone referred to the shade as “uplifting.”",
+    "focus": "Pantone referred"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-16",
+  "terms": [],
+  "created_at": "2026-12-15T15:59:46.137Z"
+ },
+ {
+  "id": "rss-b5a271af04ee",
+  "title": "A newfound compound may fight a deadly brain-eating amoeba",
+  "title_ko": "",
+  "source": "Science News Explores",
+  "source_url": "https://www.snexplores.org/article/compound-fight-brain-eating-amoeba",
+  "published_at": "2026-12-15",
+  "category": "과학",
+  "level": "LEVEL 2",
+  "cover_color": "blue",
+  "reading_minutes": 6,
+  "excerpt": "A molecule from deep-sea bacteria slowed the amoeba’s growth in lab tests, raising hope for a new treatment.",
+  "content": "A new compound may help fight a brain-eating amoeba that leaves almost no survivors.\n\nThe compound comes from deep-sea bacteria. Scientists tested it in lab dishes with brain-eating amoebas and human cells. In those experiments, the new compound protected human cells better than the leading treatment for the amoeba.\n\nResearchers shared the findings October 26 in Marine Drugs.\n\nThe brain-eating amoeba’s scientific name is Naegleria fowleri. This deadly microbe lives in warm freshwater. Swimmers can get infected when contaminated water gets up their nose. People also get infections from rinsing their sinuses with amoeba-tainted water. N. fowleri travels through the nose to the brain, where it destroys tissue.\n\nN. fowleri infections are rare. The United States sees fewer than 10 confirmed cases per year. Yet “it’s very tragic because it mainly affects children,” says Anjan Debnath. This microbiologist works at the University of California, San Diego. Most brain-eating amoeba infections occur in boys ages 10 to 14. That’s probably because young people are more likely to swim in warm lakes and ponds where the amoeba thrives.\n\nThe infection is ferocious. More than 97 percent of people who are infected with N. fowleri die within 18 days. Most die around five days after infection. That’s the case even when they get amphotericin B, the best known treatment.\n\nMolecule vs. amoeba\n\nResearchers discovered the new compound thanks to the expeditions of William Fenical. He’s a marine chemist at Scripps Institution of Oceanography in La Jolla, Calif. Over more than 18 years, Fenical collected 17,500 strains of deep-sea bacteria. Debnath’s team then screened those bacteria for promising compounds.\n\nThe immune system of one of them held a compound brand new to science. It’s called rutamycin B.\n\nThe team tested rutamycin B against N. fowleri and human cells in dishes. The new compound cut the infection’s growth by more than half within four hours. It took amphotericin B about four times as long to slow the infection that much.\n\nRutamycin B appears to attack the enzyme that gives the amoeba its fuel. This halts the amoeba’s ability to multiply and spread in the brain. The effect: stopping an infection in its tracks.\n\nThat’s all promising, says Debnath. But many potential treatments for N. fowleri fail once they are tested in animals.\n\nOne major concern is whether the compound might harm the human body in some way. The full effects of a drug aren’t easy to see when studying tissue in the lab, notes Arindam Mitra. He’s a microbiologist at RV University in Bengaluru, India. It’s also unknown how rutamycin B would mix with the other drugs often given to infected patients.\n\nWhile scientists hunt for new treatments, there are other ways to protect people from this deadly infection. A big one is raising awareness around not swimming in warm freshwater, says Mitra.\n\nEven in these early stages, rutamycin B is fodder for hope. At the end of the tunnel, “you can see a light, maybe, but you have to carry that light,” Mitra says.",
+  "summary": "",
+  "words": [
+   {
+    "word": "researcher",
+    "meaning": "연구원",
+    "example": "Researchers shared the findings October 26 in Marine Drugs."
+   },
+   {
+    "word": "scientist",
+    "meaning": "과학자",
+    "example": "Scientists tested it in lab dishes with brain-eating amoebas and human cells."
+   },
+   {
+    "word": "treatment",
+    "meaning": "치료",
+    "example": "In those experiments, the new compound protected human cells better than the leading treatment for the amoeba."
+   },
+   {
+    "word": "protect",
+    "meaning": "보호하다",
+    "example": "In those experiments, the new compound protected human cells better than the leading treatment for the amoeba."
+   },
+   {
+    "word": "deadly",
+    "meaning": "치명적인",
+    "example": "This deadly microbe lives in warm freshwater."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "More than 97 percent of people who are infected with N.",
+    "focus": "are infected"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "A new compound may help fight a brain-eating amoeba that leaves almost no survivors.",
+    "focus": "may help"
+   },
+   {
+    "title": "비교급 (-er / more + than)",
+    "explanation": "두 대상을 비교할 때 \"~보다 더 …한\"이라는 뜻이에요. 짧은 형용사는 -er, 긴 형용사는 more를 붙이고 than 뒤에 비교 대상이 와요.",
+    "example": "In those experiments, the new compound protected human cells better than the leading treatment for the amoeba.",
+    "focus": "better than"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-16",
+  "terms": [
+   {
+    "term": "amoeba",
+    "ko": "아메바",
+    "note": "모양이 계속 바뀌는, 눈에 보이지 않을 만큼 작은 단세포 생물이에요."
+   },
+   {
+    "term": "bacteria",
+    "ko": "세균(박테리아)",
+    "note": "아주 작은 단세포 생물이에요. 병을 일으키는 것도 있지만 우리 몸에 이로운 것도 많아요."
+   },
+   {
+    "term": "microbe",
+    "ko": "미생물",
+    "note": "현미경으로만 보이는 아주 작은 생물(세균, 곰팡이 등)을 통틀어 부르는 말이에요."
+   },
+   {
+    "term": "infection",
+    "ko": "감염",
+    "note": "세균이나 바이러스가 몸에 들어와 병을 일으키는 것이에요."
+   },
+   {
+    "term": "molecule",
+    "ko": "분자",
+    "note": "물질의 성질을 가진 가장 작은 알갱이예요. 원자 여러 개가 모여 만들어져요."
+   },
+   {
+    "term": "immune system",
+    "ko": "면역 체계",
+    "note": "세균·바이러스 같은 병원체로부터 몸을 지키는 기능이에요."
+   }
+  ],
+  "created_at": "2026-12-15T15:59:46.137Z"
+ },
+ {
+  "id": "rss-ece8358e9f65",
+  "title": "This teen measured potentially harmful chemicals in menstrual pads",
+  "title_ko": "",
+  "source": "Science News Explores",
+  "source_url": "https://www.snexplores.org/article/phthalates-chemicals-menstrual-pads",
+  "published_at": "2026-12-15",
+  "category": "과학",
+  "level": "LEVEL 2",
+  "cover_color": "blue",
+  "reading_minutes": 5,
+  "excerpt": "Drugstore brand pads contain more hormone-disrupting phthalates than organic pads, her experiment showed.",
+  "content": "When Samhitha Maddu, 15, read an article about toxic metals in menstrual products, she wondered what other harmful chemicals might lurk in pads and tampons. So, she investigated the amounts of phthalates in menstrual pads. Phthalates are a type of plasticizer — a chemical used to make products flexible and durable. But they also can leach into the body and interfere with hormones.\n\nScientists Say: Menstruation\n\nSamhitha tested two drugstore brands of pads, CVS Health and Carefree, and two pad brands labeled as organic, Sparkle and Pinkie Tween & Teen. First, she cut three samples from each pad. Then, she soaked her samples in ethanol to extract the phthalates. Using chemicals and heat, she turned those phthalates into a greenish yellow dye. The vividness of each dye reflected the amount of phthalates in the original pad.\n\nAll of the tested pads contained phthalates. But some had more than others. CVS-brand pads contained the most, followed by Carefree. The two organic brands contained the least. Samhitha hopes her results might help people choose pads that best serve their health.\n\nSamhitha did this project as an eighth grader at The Globe Academy in Atlanta, Ga. Her work earned her a finalist spot at the 2026 Thermo Fisher Scientific Junior Innovators Challenge. That competition is run by Society for Science, which publishes Science News Explores. In this interview, Samhitha shares her research experiences and advice.\n\nWhat was the biggest challenge?\n\n“Not knowing if my experiment would work,” Samhitha says. “The best way to measure phthalates is through gas chromatography–mass spectrometry.” GC–MS, for short. “But that’s a really fancy lab machine that I didn’t have access to.” Samhitha emailed researchers for a month asking if anyone would let her use their GC–MS machine. No one would. That was discouraging, she says. When she read more studies, she learned about the dye method she used in her project.\n\nWhat was your reaction when you saw the results?\n\nAt first, “I was pretty thrilled,” Samhitha says. She knew her experiment worked when some pads had more phthalates than others. But then, “it’s kind of scary to know what’s in the products you’re using as well,” she adds. “I don’t use the CVS pads [anymore].”\n\nAny advice for science fair newbies?\n\n“Stay confident,” Samhitha says. When you see all the amazing projects at a science fair, self-doubt might creep in. Suddenly, “you’re like, ‘OK, my project is kind of hot garbage compared to this,’ ” she says. But remember: “All the work and effort that you’ve put into your project is something worth sharing.”\n\nThough intimidating, presenting at her science fair was Samhitha’s favorite part of the project. “The amount of women that came up to me and were genuinely interested in my project,” she says. “I had a lot of inner joy when it came to explaining my project to them.”",
+  "summary": "",
+  "words": [
+   {
+    "word": "experiment",
+    "meaning": "실험",
+    "example": "“Not knowing if my experiment would work,” Samhitha says."
+   },
+   {
+    "word": "challenge",
+    "meaning": "도전; 도전하다",
+    "example": "Her work earned her a finalist spot at the 2026 Thermo Fisher Scientific Junior Innovators Challenge."
+   },
+   {
+    "word": "chemical",
+    "meaning": "화학 물질; 화학의",
+    "example": "When Samhitha Maddu, 15, read an article about toxic metals in menstrual products, she wondered what other harmful chemicals might lurk in pads and tampons."
+   },
+   {
+    "word": "contain",
+    "meaning": "포함하다",
+    "example": "All of the tested pads contained phthalates."
+   },
+   {
+    "word": "project",
+    "meaning": "프로젝트, 과제",
+    "example": "Samhitha did this project as an eighth grader at The Globe Academy in Atlanta, Ga."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "That competition is run by Society for Science, which publishes Science News Explores.",
+    "focus": "is run"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "When Samhitha Maddu, 15, read an article about toxic metals in menstrual products, she wondered what other harmful chemicals might lurk in pads and tampons.",
+    "focus": "might lurk"
+   },
+   {
+    "title": "비교급 (-er / more + than)",
+    "explanation": "두 대상을 비교할 때 \"~보다 더 …한\"이라는 뜻이에요. 짧은 형용사는 -er, 긴 형용사는 more를 붙이고 than 뒤에 비교 대상이 와요.",
+    "example": "She knew her experiment worked when some pads had more phthalates than others.",
+    "focus": "more phthalates than"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-16",
+  "terms": [],
+  "created_at": "2026-12-15T15:59:46.137Z"
+ },
+ {
   "id": "rss-f9a058f58972",
   "title": "A true blue rose finally exists",
   "title_ko": "",
