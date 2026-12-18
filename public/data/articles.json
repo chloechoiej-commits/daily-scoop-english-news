@@ -1,5 +1,264 @@
 [
  {
+  "id": "rss-0afd2afe5e1a",
+  "title": "A planet beyond our solar system may glow like Earth’s northern lights",
+  "title_ko": "",
+  "source": "Science News Explores",
+  "source_url": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
+  "published_at": "2026-12-17",
+  "category": "환경",
+  "level": "LEVEL 2",
+  "cover_color": "sage",
+  "reading_minutes": 6,
+  "excerpt": "Radio waves from the distant gas giant may hint at its auroral glow — and the superstrong magnetic field behind it.",
+  "content": "For the first time, scientists have spotted radio waves from a planet outside our solar system. This could be the first clear sign of an aurora on an exoplanet. It may also be the first direct detection of an exoplanet’s magnetic field.\n\nResearchers shared this finding September 15 on arXiv.org. Studies posted to that site have not yet been reviewed by other scientists. But if the study holds up to peer review, it’s “incredibly exciting,” says Joe Callingham. He’s an astronomer at the University of Amsterdam in the Netherlands who did not take part in the research. “It would be a fantastic result.”\n\nExplainer: How auroras light up the sky\n\nAuroras are the source of Earth’s northern and southern lights. They also show up on other planets in the solar system, including Saturn, Jupiter and Mars. They’re caused by electrically charged particles circling in a planet’s magnetic field. Those charged particles then excite molecules in the atmosphere to glow.\n\nAs these charged particles circle, they give off radio waves. Auroras emit radio waves that are circularly polarized. That is, the orientation of the waves rotates in a circle. And that’s what the researchers saw from an exoplanet called Beta Pictoris b.\n\nTuning in to radio waves\n\nScientists used the MeerKAT radio telescope in South Africa to observe radio waves from Beta Pictoris b. It’s a gas giant that orbits a young star about 63 light-years away. Importantly, the researchers were able to trace the radio waves they picked up to the exoplanet itself, rather than the star that it orbits.\n\n“We can say that it’s from this one particular planet,” says Yvette Cendes. That’s been a major hurdle for past efforts to find radio waves from exoplanets. Cendes is an astronomer who led the new research at the University of Oregon in Eugene.\n\nAuroras depend on magnetism. So measuring the radio waves from them can reveal clues to a planet’s magnetic field. Beta Pictoris b, the team found, has a magnetic field of more than 1,000 gauss. For comparison, Earth’s is about half a gauss. Beta Pictoris b has “an incredibly, incredibly strong magnetic field,” Cendes says. “Much stronger than anything in our solar system.”\n\nThat’s not surprising for such a large planet. Beta Pictoris b has a mass 10 times that of Jupiter. It’s close in size to brown dwarfs — objects that are too big to be planets and too small to be stars. Scientists have seen auroras on brown dwarfs before. And those glows hinted that the brown dwarfs had magnetic fields in the thousands of gauss. So, such a whopping magnetic field on a large planet is not unexpected.\n\nTo confirm whether Beta Pictoris b’s radio waves do come from auroras, Callingham says, you’d want to see the radio waves pulsate — strengthen and weaken over time. That’s because the exoplanet’s auroras should rotate in and out of view as the planet spins. On Beta Pictoris b, this would happen roughly once every eight hours.\n\nIn short, the source of this radio signal is not yet totally clear, but it is compelling, Callingham says. “It’s probably auroral.”",
+  "summary": "",
+  "words": [
+   {
+    "word": "researcher",
+    "meaning": "연구원",
+    "example": "Researchers shared this finding September 15 on arXiv."
+   },
+   {
+    "word": "scientist",
+    "meaning": "과학자",
+    "example": "For the first time, scientists have spotted radio waves from a planet outside our solar system."
+   },
+   {
+    "word": "research",
+    "meaning": "연구",
+    "example": "He’s an astronomer at the University of Amsterdam in the Netherlands who did not take part in the research."
+   },
+   {
+    "word": "planet",
+    "meaning": "행성",
+    "example": "For the first time, scientists have spotted radio waves from a planet outside our solar system."
+   },
+   {
+    "word": "system",
+    "meaning": "체계, 시스템",
+    "example": "For the first time, scientists have spotted radio waves from a planet outside our solar system."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "For the first time, scientists have spotted radio waves from a planet outside our solar system.",
+    "focus": "have spotted"
+   },
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "Studies posted to that site have not yet been reviewed by other scientists.",
+    "focus": "been reviewed"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "He’s an astronomer at the University of Amsterdam in the Netherlands who did not take part in the research.",
+    "focus": "Netherlands who did"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-18",
+  "terms": [
+   {
+    "term": "molecule",
+    "ko": "분자",
+    "note": "물질의 성질을 가진 가장 작은 알갱이예요. 원자 여러 개가 모여 만들어져요."
+   },
+   {
+    "term": "telescope",
+    "ko": "망원경",
+    "note": "멀리 있는 것을 크게 보여 주는 도구예요."
+   },
+   {
+    "term": "orbit",
+    "ko": "궤도",
+    "note": "행성이나 위성이 다른 천체 주위를 도는 길이에요."
+   }
+  ],
+  "created_at": "2026-12-18T01:27:10.807Z"
+ },
+ {
+  "id": "rss-b673d25772ec",
+  "title": "Experiment: Which materials block a Wi-Fi signal?",
+  "title_ko": "",
+  "source": "Science News Explores",
+  "source_url": "https://www.snexplores.org/article/materials-block-wi-fi-signal",
+  "published_at": "2026-12-17",
+  "category": "과학",
+  "level": "LEVEL 2",
+  "cover_color": "blue",
+  "reading_minutes": 17,
+  "excerpt": "Spotty Wi-Fi can be a big pain. Try testing different materials to see if they block internet connectivity.",
+  "content": "Objective: Measure how much different materials affect the signal strength of a wireless router.\n\nAreas of Science: Computer Science\n\nDifficulty: Intermediate Easy\n\nTime required: Short (2-5 days)\n\nPrerequisites: None\n\nMaterial availability: This science project requires a wireless router and a smartphone, tablet, or computer with a Wi-Fi connection. See the Materials and Equipment list for details.\n\nCost: Very Low (under $20)\n\nSafety: No issues\n\nCredits: Ben Finio, Ph.D., Science Buddies\n\nOdds are that you have probably accessed the Internet with a wireless device like a smartphone, tablet or laptop. Have you ever been frustrated by a poor-quality or slow connection? In this science project, you will learn about one aspect of getting good reception: materials that can physically block Wi-Fi signals. Before you start, you will need to learn a little more background information about Wi-Fi.\n\nExplainer: What is the internet?\n\nWi-Fi is the common name for a type of communication that allows electronic devices to exchange data or connect to the Internet wirelessly, meaning they do not need to connect to each other with cables. Wi-Fi devices do this using radio waves, which are a type of electromagnetic radiation. You are already very familiar with one type of electromagnetic radiation: visible light!\n\nVisible light and radio waves are just different parts of the electromagnetic spectrum (see Figure 1). Each part of the electromagnetic spectrum has a different frequency, or number of waves per second. Frequency is measured in hertz (Hz), so one hertz (1 Hz) is one cycle per second. 4 or 5 gigahertz (GHz). Giga is the metric prefix for one billion (1,000,000,000, or 109).\n\nElectromagnetic radiation can be attenuated, or weakened, when it passes through different materials. Think of visible light as an example. Some materials, like air or clear glass, let visible light pass through with hardly any attenuation at all. Other materials, like water or tinted glass, will only let some light through; and others like wood or metal will completely block visible light. Do you think the same thing applies to radio waves? Will some materials weaken or totally block radio waves, while other materials let them pass through? In this science project, you will find out by testing the ability of different materials to block Wi-Fi signals from your wireless router.\n\nTechnical note\n\nWireless signal strength is measured in units called decibel-milliwatts, or dBm. Decibel-milliwatts are different from the regular metric units you are probably used to working with like meters, grams and seconds. Decibel-milliwatts measure the power level of a signal relative to a base level of 1 milliwatt (mW), which is equal to 0 dBm. So, positive dBm values have a power greater than 1 mW, and negative dBm values have a power less than 1 mW.\n\nThe dBm values you measure for this project will most likely be negative. It is important to note that a value that is closer to zero means a stronger signal than a value that is farther away from zero. For example, a signal strength of -15 dBm is a fairly strong signal, whereas a signal strength of -90 dBm is a very weak signal. For more detailed information about dBm, see the reference in the Bibliography.\n\nTerms and concepts\n\n• Wi-Fi\n\n• Wireless\n\n• Radio waves\n\n• Electromagnetic radiation\n\n• Electromagnetic spectrum\n\n• Frequency\n\n• Hertz (Hz)\n\n• Gigahertz (GHz)\n\n• Giga\n\n• Attenuated\n\nQuestions\n\n• What is the electromagnetic spectrum?\n\n• Which part of the electromagnetic spectrum does Wi-Fi use?\n\n• What materials do you think will block a Wi-Fi signal? What materials do you think will let a Wi-Fi signal pass through? (Hint: Look at some of the references in Resources and do your own background research.)\n\n• What is a decibel-milliwatt? Which is a stronger signal: -20 dBm or -80 dBm?\n\nResources\n\n• Brain, M., Wilson, T., and Johnson, B. (n.d.). How WiFi Works. HowStuffWorks.com. Retrieved December 15, 2026.\n\n• Bertolucci, J. (2011, May 16). Six Things That Block Your Wi-Fi, and How to Fix Them. PCWorld. Retrieved December 15, 2026.\n\n• Wikipedia contributors. (2014, March 19). dBm. Retrieved December 15, 2026.\n\nMaterials and equipment\n\n• Wireless router\n\n• Wi-Fi enabled device like a smartphone, tablet, laptop or desktop with Wi-Fi adapter\n\n• Program or app to analyze the strength of the wireless signal (preferably in dBm). You will need to find one that works with your wireless device and operating system. Try searching for things like “wifi analyzer” or “wifi strength meter.”\n\n• Blocking materials to test. Note: While it may not be possible with all materials, ideally you should test sheets/pieces of material that are all approximately the same size. While it is obviously not possible to cut up steel or glass baking pans, you can use scissors or a utility knife to cut materials like aluminum foil, cardboard, or plastic so each test sheet is the same size. Some material suggestions include:\n\n• Aluminum foil\n\n• Steel baking pans\n\n• Glass baking pans\n\n• Cardboard\n\n• Plastic\n\n• Large container filled with water\n\n• Human body\n\n• Lab notebook\n\nExperimental procedure\n\n1. Make sure you do your background research and formulate a hypothesis about which materials will attenuate a Wi-Fi signal.\n\n2. Download and install an app or program for your wireless device that can measure the signal strength of a Wi-Fi connection. Some programs will provide a “signal quality” rating on a scale of 0–100, but ideally you should use a program that provides measurements in dBm. Ask an adult if you need help installing the program.\n\n3. Familiarize yourself with how to use the program before you start your experiment. Try walking around your house and using the program to take signal strength measurements in different locations. Do you understand how to read a measurement in dBm? Do you see changes in signal strength? Once you are comfortable using the program, move on to the next step.\n\n4. Create a data table like Table 1 in your lab notebook. You will use this to record your results.\n\n5. Pick a location in which to place your wireless device for each test. It is important to keep this location consistent for each trial. Ideally, this location should:\n\n1. Be in the same room as your wireless router, several meters away from it.\n\n2. Be at the same height off the floor as your wireless router (this will depend on whether your router is on the floor or on a table/desk).\n\n3. Not have any other barriers, such as furniture or people, between your wireless device and the router.\n\n4. Allow you to see the screen of the wireless device (to take a signal strength reading) without standing in between the device and the router.\n\n5. It is also important to keep the orientation of your wireless device consistent between each trial. For example, do not rotate a smartphone from a horizontal to a vertical position between trials. Pick one orientation and keep it the same for each trial.\n\n6. Determine how you will arrange your test materials for each trial. The most important thing is to keep your setup the same for each trial of the experiment.\n\n6. Determine how you will arrange your test materials for each trial. The most important thing is to keep your setup the same for each trial of the experiment.\n\n1. Make sure the test materials are as close as possible to the router, without touching it. You do not want to accidentally bump the router, as moving it could cause a change in signal strength.\n\n2. You could have a volunteer stand off to the side (not in front of the router) and hold the materials up. Or, you could use textbooks, duct tape, or other household materials to hold the test materials up in front of the router. Remember to keep whatever support structures you use off to the side (just holding the edges of your test material) so they do not contribute to blocking the router’s signal.\n\n3. See Figure 2 for a diagram of an example experimental setup.\n\n7. Start out by measuring the signal strength with no blocking material. This is your experiment’s control. Measure the signal strength in dBm and enter this value under “Trial 1” in the first row of your data table. Repeat this two more times, for a total of three trials.\n\n8. Now, set up your first blocking material. Record three separate signal strength readings in your data table. Remember not to move the blocking material or wireless device in between trials.\n\n9. Repeat step 8 for each of your remaining blocking materials.\n\n10. For each blocking material (and your control case with no material), calculate an average signal strength in dBm and enter this value in your data table.\n\n11. Calculate the attenuation of the signal for each material by subtracting the signal strength with the material from the signal strength without the material (your control case) and enter this value in your data table. For example, say that for your control, you measured an average signal strength of -15 dBm, and for a certain material (we’ll call it Material A), you measured an average signal strength of -40 dBm. The attenuation for Material A would be (-15 dBm) – (-40 dBm) = 25 dBm. Be careful to keep track of the negative signs!\n\n12. Create a bar graph with material type on the horizontal line (x-axis) and attenuation in dBm on the vertical line (y-axis). Remember to label the axes of your graph. Which materials attenuated the Wi-Fi signal the most? The least? Do your results line up with your predictions based on your background research?\n\nThis activity is brought to you in partnership with Science Buddies. Find the original activity on the Science Buddies website.",
+  "summary": "",
+  "words": [
+   {
+    "word": "information",
+    "meaning": "정보",
+    "example": "Before you start, you will need to learn a little more background information about Wi-Fi."
+   },
+   {
+    "word": "experiment",
+    "meaning": "실험",
+    "example": "Familiarize yourself with how to use the program before you start your experiment."
+   },
+   {
+    "word": "equipment",
+    "meaning": "장비",
+    "example": "See the Materials and Equipment list for details."
+   },
+   {
+    "word": "calculate",
+    "meaning": "계산하다",
+    "example": "For each blocking material (and your control case with no material), calculate an average signal strength in dBm and enter this value in your data table."
+   },
+   {
+    "word": "material",
+    "meaning": "재료, 자료",
+    "example": "Objective: Measure how much different materials affect the signal strength of a wireless router."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "Have you ever been frustrated by a poor-quality or slow connection?",
+    "focus": "been frustrated"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "Wi-Fi devices do this using radio waves, which are a type of electromagnetic radiation.",
+    "focus": "waves, which are"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "In this science project, you will learn about one aspect of getting good reception: materials that can physically block Wi-Fi signals.",
+    "focus": "can physically"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-18",
+  "terms": [],
+  "created_at": "2026-12-18T01:27:10.807Z"
+ },
+ {
+  "id": "rss-12f22b87c3d3",
+  "title": "A Place for Puppets",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g56/a-place-for-puppets-g5/",
+  "published_at": "2026-12-17",
+  "category": "문화",
+  "level": "LEVEL 2",
+  "cover_color": "lilac",
+  "reading_minutes": 6,
+  "excerpt": "There’s a place where you can peek into a drawer full of eyes. You can take pictures with beloved monsters. You can watch an actor transform her hand into a character using a simple prop.",
+  "content": "There’s a place where you can peek into a drawer full of eyes. You can take pictures with beloved monsters. You can watch an actor transform her hand into a character using a simple prop. Welcome to Jim Henson’s Creature Shop, in New York City. The workshop makes puppets for movies, TV shows, and the stage. Puppeteer Jim Henson was the creator of the Muppets. He opened his first New York workshop in 1963. After moving to different places around the city, the shop has been at its current location in Queens since 2009.\n\nIn early 2026, the Creature Shop opened its doors for public tours. This fall, TIME for Kids popped by to meet a master puppet builder and learn how puppets come alive.\n\nInside the Workshop The first stop on the tour is a room filled with recognizable puppets and props. Oscar the Grouch is in his trash can, surrounded by mounds of “trash.” A full-size Junior Gorg, from the show Fraggle Rock, looms overhead. Visitors snap selfies with their favorite characters. In the workshop room, there are workstations and gathering places amid bins of fabric and colorful fur and rows of materials on shelves. Some puppets are complete. Others are still in pieces. Builders use the pieces to construct new characters. And they make adjustments and repairs to familiar characters to keep them in good shape.\n\nOn the day TFK visited the shop, puppet builder Jim Kroupa showed tourgoers puppet mechs, or mechanisms. These hidden parts allow a performer to do things like make a puppet blink or open its mouth.\n\nKroupa started out in 1983 as a performer. He remembers working alongside Henson. Long before that, though, he made his own characters. “I was building foam puppets in fifth grade,” he told TIME for Kids. Kroupa says his skills as an actor and as a builder now go hand in hand. “Knowing how a puppet is put together makes me a better performer,” he says.\n\nCreature Feature Jennifer Barnhart, who performs as Zoe on Sesame Street, provided a puppetry lesson on the day TFK visited the shop. She used a pair of eyes to turn her hand into a puppet. While watching a monitor, Barnhart changed the puppet’s movements to convey a variety of emotions. Sometimes, a puppet can emote with barely any movement: “I love stillness with puppetry,” Barnhart says.\n\nPeople often ask Barnhart how she comes up with voices for her puppets. To her, the voice is just one piece of the puppet’s performance. “Hopefully, it’s not just a voice,” she adds. “Hopefully, [the voice is] just one aspect of a fully rounded character.”\n\nA puppeteer’s choices give the puppet its personality. Two performers might see different possibilities in the same puppet. Once a puppet has been assembled, “it is my job then to give this character life and voice,” Barnhart says. “A different puppeteer would do something totally different with this character. And that’s a great thing, because there’s no right or wrong.”",
+  "summary": "",
+  "words": [
+   {
+    "word": "character",
+    "meaning": "등장인물, 성격",
+    "example": "You can watch an actor transform her hand into a character using a simple prop."
+   },
+   {
+    "word": "creature",
+    "meaning": "생물",
+    "example": "Welcome to Jim Henson’s Creature Shop, in New York City."
+   },
+   {
+    "word": "movement",
+    "meaning": "움직임, 운동",
+    "example": "While watching a monitor, Barnhart changed the puppet’s movements to convey a variety of emotions."
+   },
+   {
+    "word": "performance",
+    "meaning": "공연, 성과",
+    "example": "To her, the voice is just one piece of the puppet’s performance."
+   },
+   {
+    "word": "material",
+    "meaning": "재료, 자료",
+    "example": "In the workshop room, there are workstations and gathering places amid bins of fabric and colorful fur and rows of materials on shelves."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have/has + 과거분사)",
+    "explanation": "과거에 시작된 일이 지금까지 이어지거나, 과거의 일이 현재와 관련 있을 때 써요. \"~해 왔다, ~했다\"로 해석해요.",
+    "example": "After moving to different places around the city, the shop has been at its current location in Queens since 2009.",
+    "focus": "has been"
+   },
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "“Knowing how a puppet is put together makes me a better performer,” he says.",
+    "focus": "is put"
+   },
+   {
+    "title": "관계대명사 who / which",
+    "explanation": "앞의 명사(선행사)를 뒤에서 꾸며 줘요. 사람이면 who, 사물·동물이면 which를 쓰고 \"~하는 (명사)\"로 해석해요.",
+    "example": "Creature Feature Jennifer Barnhart, who performs as Zoe on Sesame Street, provided a puppetry lesson on the day TFK visited the shop.",
+    "focus": "Barnhart, who performs"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-18",
+  "terms": [
+   {
+    "term": "Oscar",
+    "ko": "아카데미상(오스카)",
+    "note": "미국의 가장 유명한 영화 시상식이에요."
+   }
+  ],
+  "created_at": "2026-12-18T01:27:10.807Z"
+ },
+ {
+  "id": "rss-6e70acf6392d",
+  "title": "2026 Year in Review: History and Arts Stories",
+  "title_ko": "",
+  "source": "NewsForKids.net",
+  "source_url": "https://newsforkids.net/articles/2026/12/17/2026-year-in-review-history-and-arts-stories/",
+  "published_at": "2026-12-17",
+  "category": "문화",
+  "level": "LEVEL 2",
+  "cover_color": "lilac",
+  "reading_minutes": 1,
+  "excerpt": "To recap 2026, NewsForKids.net is taking a look back at some of the most interesting stories we’ve covered this year. Today we’re looking at some of the best stories connected to history and the arts.",
+  "content": "To recap 2026, NewsForKids.net is taking a look back at some of the most interesting stories we’ve covered this year. Today we’re looking at some of the best stories connected to history and the arts.",
+  "summary": "",
+  "words": [
+   {
+    "word": "connect",
+    "meaning": "연결하다",
+    "example": "Today we’re looking at some of the best stories connected to history and the arts."
+   },
+   {
+    "word": "history",
+    "meaning": "역사",
+    "example": "Today we’re looking at some of the best stories connected to history and the arts."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "최상급 (the -est / the most)",
+    "explanation": "셋 이상 중에서 \"가장 ~한\"을 나타내요. the와 함께 -est 또는 most를 써요.",
+    "example": "net is taking a look back at some of the most interesting stories we’ve covered this year.",
+    "focus": "the most interesting"
+   }
+  ],
+  "content_kind": "rss_excerpt",
+  "collection_day": "2026-12-18",
+  "terms": [],
+  "created_at": "2026-12-18T01:27:10.807Z"
+ },
+ {
   "id": "rss-61fa901c9df1",
   "title": "2026 Year in Review: Super Sports Stories",
   "title_ko": "",
