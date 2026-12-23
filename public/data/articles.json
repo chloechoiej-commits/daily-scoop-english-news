@@ -1,5 +1,116 @@
 [
  {
+  "id": "rss-b7ca2918b154",
+  "title": "Merry and Bright",
+  "title_ko": "",
+  "source": "TIME for Kids",
+  "source_url": "https://www.timeforkids.com/g34/merry-and-bright/",
+  "published_at": "2026-12-22",
+  "category": "과학",
+  "level": "LEVEL 1",
+  "cover_color": "blue",
+  "reading_minutes": 2,
+  "excerpt": "Humans won’t be the only ones giving presents this Christmas week. The skies will be too. The cosmic gift will come in the form of a supermoon, and you can unwrap it on December 23, at 8:28 p.m.",
+  "content": "Humans won’t be the only ones giving presents this Christmas week. The skies will be too. The cosmic gift will come in the form of a supermoon, and you can unwrap it on December 23, at 8:28 p.m. eastern time. That’s when the full moon will reach peak illumination. It will still be visible on Christmas Eve. A supermoon appears bigger and brighter than other full moons. It is caused by the moon’s irregular orbit around the Earth. On average, the moon’s distance from our planet is about 239,000 miles. The supermoon that will occur this Christmas week will be 221,668 miles from Earth. The closer a full moon is to Earth, the bigger and brighter it appears. This will be the closest supermoon since 2018. And it has a nickname: the Cold Moon. The supermoon will be visible worldwide from anywhere with a clear sky. If there are clouds covering the sky in your region, you may not see it. Don’t worry: You won’t have to wait long to see another one. There will be another supermoon on January 22.",
+  "summary": "",
+  "words": [
+   {
+    "word": "appear",
+    "meaning": "나타나다",
+    "example": "A supermoon appears bigger and brighter than other full moons."
+   },
+   {
+    "word": "worldwide",
+    "meaning": "전 세계적인",
+    "example": "The supermoon will be visible worldwide from anywhere with a clear sky."
+   },
+   {
+    "word": "distance",
+    "meaning": "거리",
+    "example": "On average, the moon’s distance from our planet is about 239,000 miles."
+   },
+   {
+    "word": "present",
+    "meaning": "발표하다; 현재의",
+    "example": "Humans won’t be the only ones giving presents this Christmas week."
+   },
+   {
+    "word": "average",
+    "meaning": "평균의; 평균",
+    "example": "On average, the moon’s distance from our planet is about 239,000 miles."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 (be동사 + 과거분사)",
+    "explanation": "주어가 동작을 \"당하는\" 입장일 때 써요. \"~되다, ~받다\"로 해석하고, 행위자는 by 뒤에 나와요.",
+    "example": "It is caused by the moon’s irregular orbit around the Earth.",
+    "focus": "is caused"
+   },
+   {
+    "title": "조동사 can / might / should / must",
+    "explanation": "동사 앞에서 가능(can), 추측(might, may), 충고(should), 의무(must) 같은 뜻을 더해요. 조동사 뒤에는 항상 동사원형이 와요.",
+    "example": "The cosmic gift will come in the form of a supermoon, and you can unwrap it on December 23, at 8:28 p.",
+    "focus": "can unwrap"
+   },
+   {
+    "title": "비교급 (-er / more + than)",
+    "explanation": "두 대상을 비교할 때 \"~보다 더 …한\"이라는 뜻이에요. 짧은 형용사는 -er, 긴 형용사는 more를 붙이고 than 뒤에 비교 대상이 와요.",
+    "example": "A supermoon appears bigger and brighter than other full moons.",
+    "focus": "brighter than"
+   }
+  ],
+  "content_kind": "rss_full",
+  "collection_day": "2026-12-23",
+  "terms": [
+   {
+    "term": "orbit",
+    "ko": "궤도",
+    "note": "행성이나 위성이 다른 천체 주위를 도는 길이에요."
+   }
+  ],
+  "created_at": "2026-12-23T02:12:11.161Z"
+ },
+ {
+  "id": "rss-9b921f9caee2",
+  "title": "2026 Year in Review: Look What They Built!",
+  "title_ko": "",
+  "source": "NewsForKids.net",
+  "source_url": "https://newsforkids.net/articles/2026/12/22/2026-year-in-review-look-what-they-built/",
+  "published_at": "2026-12-22",
+  "category": "과학",
+  "level": "LEVEL 2",
+  "cover_color": "blue",
+  "reading_minutes": 1,
+  "excerpt": "To recap 2026, NewsForKids.net is taking a look back at some of the most interesting stories we’ve covered this year.",
+  "content": "To recap 2026, NewsForKids.net is taking a look back at some of the most interesting stories we’ve covered this year. Today we’re looking at some of the incredible things that humans have been building and creating.",
+  "summary": "",
+  "words": [
+   {
+    "word": "create",
+    "meaning": "창조하다, 만들다",
+    "example": "Today we’re looking at some of the incredible things that humans have been building and creating."
+   },
+   {
+    "word": "human",
+    "meaning": "인간",
+    "example": "Today we’re looking at some of the incredible things that humans have been building and creating."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "최상급 (the -est / the most)",
+    "explanation": "셋 이상 중에서 \"가장 ~한\"을 나타내요. the와 함께 -est 또는 most를 써요.",
+    "example": "net is taking a look back at some of the most interesting stories we’ve covered this year.",
+    "focus": "the most interesting"
+   }
+  ],
+  "content_kind": "rss_excerpt",
+  "collection_day": "2026-12-23",
+  "terms": [],
+  "created_at": "2026-12-23T02:12:11.161Z"
+ },
+ {
   "id": "rss-e5243a5be0de",
   "title": "Math’s biggest mystery appears solved — with some help from AI",
   "title_ko": "",
