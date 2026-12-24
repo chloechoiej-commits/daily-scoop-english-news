@@ -1,5 +1,44 @@
 [
  {
+  "id": "rss-e187aa4915d3",
+  "title": "2026 Year in Review: Climate & Environment",
+  "title_ko": "",
+  "source": "NewsForKids.net",
+  "source_url": "https://newsforkids.net/articles/2026/12/23/2026-year-in-review-climate-environment/",
+  "published_at": "2026-12-23",
+  "category": "환경",
+  "level": "LEVEL 2",
+  "cover_color": "sage",
+  "reading_minutes": 1,
+  "excerpt": "To recap 2026, NewsForKids.net is taking a look back at some of the most interesting stories we’ve covered this year.",
+  "content": "To recap 2026, NewsForKids.net is taking a look back at some of the most interesting stories we’ve covered this year. Today we’re looking at some of the big stories related to climate and the environment.",
+  "summary": "",
+  "words": [
+   {
+    "word": "environment",
+    "meaning": "환경",
+    "example": "Today we’re looking at some of the big stories related to climate and the environment."
+   },
+   {
+    "word": "climate",
+    "meaning": "기후",
+    "example": "Today we’re looking at some of the big stories related to climate and the environment."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "최상급 (the -est / the most)",
+    "explanation": "셋 이상 중에서 \"가장 ~한\"을 나타내요. the와 함께 -est 또는 most를 써요.",
+    "example": "net is taking a look back at some of the most interesting stories we’ve covered this year.",
+    "focus": "the most interesting"
+   }
+  ],
+  "content_kind": "rss_excerpt",
+  "collection_day": "2026-12-24",
+  "terms": [],
+  "created_at": "2026-12-24T02:28:55.132Z"
+ },
+ {
   "id": "rss-b7ca2918b154",
   "title": "Merry and Bright",
   "title_ko": "",
